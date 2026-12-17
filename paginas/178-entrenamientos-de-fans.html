@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrenamientos de fans — El Grimorio Perdido del Venerable</title><link rel="stylesheet" href="../assets/dl-fase1/bloque-dee9df11.css"><link id="tablas-movil-v10" rel="stylesheet" href="../assets/dl-fase1/tablas-movil-v10.css"><style id="fans-v36">
+.fan-item{background:#fff;border:1.5px solid #d9b878;border-radius:12px;margin:12px 0;box-shadow:0 4px 10px rgba(107,58,18,.10);overflow:hidden}
+.fan-head{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;padding:10px 14px;cursor:pointer;text-align:left;font:inherit;color:inherit;min-height:58px}
+.fan-head:hover{background:#fff8e6}
+.fan-retrato{width:44px;height:44px;object-fit:contain;flex:none}
+.fan-head-txt{flex:1;min-width:0}
+.fan-nombre{display:block;color:#8A3B1E;font-size:17px;font-weight:800;line-height:1.25}
+.fan-meta{display:block;font-size:13.5px;color:#7a5c33;line-height:1.4}
+.fan-flecha{flex:none;font-size:18px;color:#b44a12;transition:transform .15s}
+.fan-head[aria-expanded="true"] .fan-flecha{transform:rotate(180deg)}
+.fan-body{border-top:1px dashed #d9b878;padding:10px 14px 12px}
+.fan-total{margin:0 0 6px;font-size:14.5px;color:#8A3B1E}
+.fan-body .fan-meta{margin:0 0 6px}
+.fan-compes{margin:6px 0 2px;padding-left:24px}
+.fan-compes li{margin:3px 0}
+.fan-vacio{background:#eef7d8;border:1.5px solid #a9c46a;border-radius:12px;padding:14px 16px;margin:12px 0}
+.fan-vacio p{margin:0 0 10px}
+.fan-ir{display:inline-block;background:linear-gradient(180deg,#7AC70C,#5FA80E);color:#fff;font-weight:800;text-decoration:none;padding:11px 18px;border:2px solid #e8a81c;border-radius:12px;min-height:44px}
+</style><link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="El Grimorio Perdido del Venerable"><meta property="og:title" content="Entrenamientos de fans — El Grimorio Perdido del Venerable"><meta property="og:description" content="El Grimorio Perdido del Venerable: la guía de fans de DinoRPG que preserva Dino Archivos (Ficachi, 2010–2014): mapas, competencias, personajes, misiones y trucos."><meta property="og:url" content="https://dinolegado.pages.dev/paginas/178-entrenamientos-de-fans.html"><meta property="og:image" content="https://dinolegado.pages.dev/assets/og-dinolegado.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Entrenamientos de fans — El Grimorio Perdido del Venerable"><meta name="twitter:description" content="El Grimorio Perdido del Venerable: la guía de fans de DinoRPG que preserva Dino Archivos (Ficachi, 2010–2014): mapas, competencias, personajes, misiones y trucos."><meta name="twitter:image" content="https://dinolegado.pages.dev/assets/og-dinolegado.jpg"><link rel="manifest" href="../manifest.webmanifest"><meta name="theme-color" content="#0B141C"><script id="dl72-tema-head" src="../assets/dl-fase1/dl72-tema-head.js"></script><link rel="stylesheet" href="../assets/dl-compes.css">
+</head><body>
+<div class="topbar"><a href="../">☰ MENÚ</a><span class="topnote">GUÍA DE FANS</span></div><div class="goldstrip"></div>
+<div class="wrap"><div class="logo"><a href="../" aria-label="El Grimorio Perdido del Venerable — ir al inicio" style="display:block;text-decoration:none;border:0"><img src="../assets/logo-dinolegado.webp" alt="DINO LEGADO"></a></div>
+<a class="back" href="144-entrenamiento-dinos.html">← Volver a Entrenamiento dinos</a>
+<h1>Entrenamientos de fans</h1>
+<div class="panel">
+<p>Esta es la vitrina de la comunidad: aquí se publican, con todo su detalle, los <b>entrenamientos creados por los propios jugadores</b> con el <a href="176-crea-tu-propio-entrenamiento.html">creador de entrenamientos</a> de la guía. Si armaste una build que te funciona, compártela: puede ser justo la que otro DinoMaster está buscando.</p>
+
+<h2>Cómo funciona</h2>
+<ol>
+<li><b>Crea tu entrenamiento</b> en <a href="176-crea-tu-propio-entrenamiento.html">Crea tu propio entrenamiento</a>: elige la raza de tu dino, ponle nombre y propósito, y toma las competencias en los árboles interactivos.</li>
+<li>Publícala desde el propio creador, como prefieras: con <b>«🚀 Publicar en la web»</b> tu entrenamiento aparece aquí <b>al instante</b>, o con <b>«🌟 Compartir con la comunidad»</b>, que abre tu correo con tu entrenamiento ya escrito, listo para enviar.</li>
+<li>Las builds publicadas en la web se ven enseguida, arriba de esta lista. Las enviadas por correo las <b>revisa y publica Titi a mano</b>, con el nombre del entrenamiento, su autor, la raza, el propósito y la lista ordenada de competencias, así que pueden tardar un poco más en aparecer.</li>
+</ol>
+
+<h2>Entrenamientos publicados</h2>
+<p>Toca el nombre de un entrenamiento para <b>desplegar su lista de competencias</b>; tócalo otra vez para cerrarlo.</p>
+<div id="fans-lista">
+<!-- ═══ ENTRENAMIENTOS DE FANS ═══
+     La lista es compacta y desplegable: cada build es un .fan-item con su
+     .fan-head (nombre, autor, dino con mini retrato y propósito) y su
+     .fan-body oculto con las competencias, que se despliega al tocarlo.
+     1) EN VIVO: el script del final de esta página carga en #fans-vivo las builds
+        publicadas con «Publicar en la web» desde el servicio de la comunidad
+        (Worker de Cloudflare; su URL se pone en API_BUILDS al desplegarlo),
+        pintadas con el mismo formato .fan-item.
+     2) A MANO (respaldo fijo): debajo van las builds que Titi publica a mano
+        desde el buzón, con la misma plantilla .fan-item. -->
+<div id="fans-vivo"></div>
+<div id="fans-fijas"></div>
+</div>
+
+<h2>Páginas relacionadas</h2>
+<ul>
+<li><a href="176-crea-tu-propio-entrenamiento.html">Crea tu propio entrenamiento</a>: el creador interactivo para armar tu build y compartirla con la comunidad.</li>
+<li><a href="144-entrenamiento-dinos.html">Entrenamiento dinos</a>: los entrenamientos sugeridos por raza, con papeles, métodos y porcentajes.</li>
+</ul>
+<p><i>Sección de la comunidad de DinoLegado. Los entrenamientos publicados aquí fueron creados por jugadores y se comparten tal cual los enviaron. Página elaborada para DinoLegado, guía de fans no oficial y sin fines de lucro.</i></p>
+</div></div>
+<footer>Sección de la comunidad de <b>El Grimorio Perdido del Venerable</b>: entrenamientos creados y compartidos por los propios jugadores. DinoRPG y sus imágenes pertenecen a <b>Motion Twin</b>.<br>Proyecto no oficial, sin fines comerciales. <a href="../">Volver al índice</a><p class="dl67-rev">Última revisión del proyecto: 13 de diciembre de 2026.</p><p class="dl72-aviso">Contenido original de <b>Dino Archivos</b> (Ficachi, 2010–2014): algunos datos pueden diferir del juego actual. · <a href="183-registro-de-cambios.html">Registro de cambios</a></p><p class="dl-creditos-preservacion">Guía de DinoRPG · Proyecto de fans, sin fines de lucro<br>Preservación, reconstrucción y mantenimiento: Derrck, con la asistencia de Titi.</p></footer>
+
+<link rel="stylesheet" href="../assets/dl-fase1/bloque-2f90a9ee.css">
+<button id="buzon-btn" type="button">✉️ Buzón de quejas o sugerencias</button>
+<div id="buzon-modal" role="dialog" aria-modal="true" aria-labelledby="buzon-titulo">
+ <div id="buzon-card">
+  <h2 id="buzon-titulo">Buzón de quejas o sugerencias</h2>
+  <p>¿Viste un error o tienes una idea para la guía? Escríbelo aquí y se abrirá tu correo listo para enviarlo.</p>
+  <label for="buzon-nombre">Tu nombre</label>
+  <input id="buzon-nombre" type="text" autocomplete="name" placeholder="Nombre">
+  <label for="buzon-pagina">Página o sección</label>
+  <input id="buzon-pagina" type="text">
+  <label for="buzon-texto">Corrección o sugerencia</label>
+  <textarea id="buzon-texto" rows="4" placeholder="Cuéntanos qué hay que corregir o mejorar"></textarea>
+  <button id="buzon-send" type="button">Enviar por correo</button>
+  <button id="buzon-close" type="button">Cancelar</button>
+ </div>
+</div>
+<script src="../assets/dl-fase1/bloque-9e4d6b4d.js"></script>
+
+<link rel="stylesheet" href="../assets/dl-fase1/bloque-fcf26ac5.css">
+<link rel="stylesheet" href="../assets/dl-fase1/bloque-164afa1e.css">
+
+<script>
+/* DinoLegado — lista desplegable de entrenamientos de fans.
+   Un solo listener en #fans-lista: sirve para las builds fijas y para las
+   que el script de abajo pinte en vivo dentro de #fans-vivo. */
+(function(){
+ var lista=document.getElementById("fans-lista");
+ if(!lista)return;
+ lista.addEventListener("click",function(e){
+   var h=e.target&&e.target.closest?e.target.closest(".fan-head"):null;
+   if(!h||!lista.contains(h))return;
+   var body=h.parentNode.querySelector(".fan-body");
+   var open=h.getAttribute("aria-expanded")==="true";
+   h.setAttribute("aria-expanded",open?"false":"true");
+   if(body)body.hidden=open;
+ });
+})();
+</script>
+
+<script src="../assets/dl-i18n.js"></script>
+<script src="../assets/dl-datos-compes.js"></script>
+<script src="../assets/dl-datos-builds.js"></script>
+<script src="../assets/dl-vista-build.js?v=104"></script>
+<script>
+/* DinoLegado — builds de la comunidad EN VIVO.
+   API_BUILDS debe ser la URL del Worker de Cloudflare (ver worker-builds-comunidad/LEEME-despliegue.md).
+   Las builds publicadas en la web se pintan en vivo dentro de #fans-vivo.
+   Si el servicio no responde, las publicadas a mano quedan como respaldo fijo. */
+(function(){
+ var API_BUILDS="https://dinolegado-builds.tooniiaviila.workers.dev";
+ var cont=document.getElementById("fans-vivo");
+ if(!cont||API_BUILDS.indexOf("http")!==0)return;
+ var RAZAS=["castivore","feros","gorilos","hippoclamp","kabuki","mahamuti","moueffe","nubeis","pigmou","planeala","polvoron","quetzu","rokky","sirain","teroz","tufufu","wanwan","winks","visper","smog"];
+ function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+ function slugDino(nombre){
+   var n=String(nombre||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z]/g,"");
+   return RAZAS.indexOf(n)>=0?n:null;
+ }
+ fetch(API_BUILDS.replace(/\/$/,"")+"/builds").then(function(r){
+   if(!r.ok)throw new Error("sin respuesta");
+   return r.json();
+ }).then(function(builds){
+   if(!builds||!builds.length)return;
+   var html="<h3>\uD83C\uDF10 Publicadas en la web por la comunidad</h3>";
+   builds.forEach(function(b){
+     var sl=slugDino(b.dino);
+     var img=sl?('<img class="fan-retrato" src="../img/dinos-'+sl+'-dino.webp" alt="'+esc(b.dino)+'">'):"";
+     /* v104 (regla señalada por Diego): las esféricas se aprenden con
+        esferas, no subiendo de nivel: NO entran en el total del
+        entrenamiento. El dato publicado no cambia; solo el cálculo. */
+     var ncomp=0,nesf=0,nvac=0;
+     (b.competencias||[]).forEach(function(c){
+       var mmE=/\(([^·]+)·\s*([^)]*)\)/.exec(c);
+       var arE=mmE?mmE[1].replace(/^\s+|\s+$/g,""):"";
+       var grE=mmE?mmE[2].replace(/^\s+|\s+$/g,""):"";
+       if(arE==="Esféricas")nesf++;
+       /* v105: la habilidad básica de Vacío (grupos «Dinos normales» y
+          «Dinos demon» del árbol de Vacío) es propia de la raza: no
+          cuenta en el entrenamiento, como las esféricas. */
+       else if(arE==="Vacío"&&(grE==="Dinos normales"||grE==="Dinos demon"))nvac++;
+       else ncomp++;
+     });
+     var porTierV={};
+     (b.competencias||[]).forEach(function(c){
+       var mm=/\(([^·]+)·\s*Nivel\s*(\d+)\)/.exec(c);
+       if(mm){var av=mm[1].replace(/^\s+|\s+$/g,"");var tv=+mm[2];porTierV[av]=porTierV[av]||{};porTierV[av][tv]=(porTierV[av][tv]||0)+1;}
+     });
+     var desbV=0;
+     Object.keys(porTierV).forEach(function(av){
+       var ptv=porTierV[av],mxv=0;
+       Object.keys(ptv).forEach(function(k){if(+k>mxv)mxv=+k;});
+       for(var tv2=2;tv2<=mxv;tv2++){if(ptv[tv2]||(ptv[tv2-1]||0)>=3)desbV++;}
+     });
+     html+='<div class="fan-item"><button type="button" class="fan-head" aria-expanded="false">'+img
+       +'<span class="fan-head-txt"><span class="fan-nombre">'+esc(b.nombre)+'</span>'
+       +'<span class="fan-meta">'+esc(b.autor)+' · '+esc(b.dino)+' · '+esc(b.proposito)+'</span></span>'
+       +'<span class="fan-flecha">\u25BE</span></button>'
+       +'<div class="fan-body" hidden><p class="fan-meta">Dino: <b>'+esc(b.dino)+'</b> · Propósito: <b>'+esc(b.proposito)+'</b> · Compartido por: <b>'+esc(b.autor)+'</b> · '+ncomp+' competencias'+(nesf?(' + '+nesf+' esféricas (no cuentan)'):'')+(nvac?(' + habilidad básica de Vacío (no cuenta)'):'')+'</p>'
+       +'<p class="fan-total"><b>Total: '+ncomp+' competencias + '+desbV+' desbloqueos = '+(ncomp+desbV)+'</b> — contando el desbloqueo invisible de cada Tier nuevo que la build abre en cada árbol.'+(nesf?(' Aparte lleva '+nesf+' esférica'+(nesf===1?'':'s')+': se aprenden con esferas, no cuentan en el entrenamiento.'):'')+(nvac?(' Aparte lleva su habilidad básica de Vacío: es propia de su raza, no cuenta en el entrenamiento.'):'')+'</p>'
+       +'<ol class="fan-compes">'+(b.competencias||[]).map(function(c){return "<li>"+esc(c)+"</li>";}).join("")+'</ol></div></div>';
+   });
+   cont.innerHTML=html;
+   if(window.DLVistaBuild)DLVistaBuild.convertirListas(cont,{prefijo:"../"});
+ }).catch(function(){ /* Sin servicio: quedan las publicadas a mano. */ });
+})();
+</script>
+
+
+<link id="dl67-css" rel="stylesheet" href="../assets/dl-fase1/dl67-css.css">
+<div class="dl67-pie"><a class="back" href="../">🏠 Volver al inicio</a></div>
+<button id="dl67-arriba" type="button" aria-label="Volver arriba">↑ Arriba</button>
+<script id="dl67-js" src="../assets/dl-fase1/dl67-js.js"></script>
+
+<link id="dl68-css" rel="stylesheet" href="../assets/dl-fase1/dl68-css.css">
+
+<link id="dl72-css" rel="stylesheet" href="../assets/dl-fase1/dl72-css.css">
+<link id="dl72-tema-css" rel="stylesheet" href="../assets/dl-fase1/dl72-tema-css.css"><script id="dl72-tema-js" src="../assets/dl-fase1/dl72-tema-js.js"></script><script src="../assets/dl77-datos.js"></script><script src="../assets/dl-marca.js"></script><script src="../assets/dl77-nav.js" data-dl-prefijo="../"></script>
+<script>
+/* v99: las builds fijas se pintan desde la fuente única DL_BUILDS_FIJAS
+   con el mismo componente oficial (DLVistaBuild). */
+(function(){
+  var zona=document.getElementById("fans-fijas");if(!zona||!window.DL_BUILDS_FIJAS)return;
+  DL_BUILDS_FIJAS.forEach(function(b){
+    var item=document.createElement("div");item.className="fan-item";
+    item.innerHTML='<button type="button" class="fan-head" aria-expanded="false">'+
+      '<img class="fan-retrato" src="../img/dinos-'+b.raza+'-dino.webp" alt="'+b.razaNombre+'">'+
+      '<span class="fan-head-txt"><span class="fan-nombre"></span>'+
+      '<span class="fan-meta">'+b.autor+' · '+b.razaNombre+' · '+b.enfoque+'</span></span>'+
+      '<span class="fan-flecha">▾</span></button>'+
+      '<div class="fan-body" hidden><div class="dl-fija-tabla"></div></div>';
+    item.querySelector(".fan-nombre").textContent=b.titulo;
+    /* v100: SIN listener propio en la cabecera. El despliegue lo hace el
+       ÚNICO listener delegado de #fans-lista (el mismo que sirve a las
+       builds en vivo del Worker). En v99 esta build fija tenía ADEMÁS su
+       propio listener: un clic disparaba los dos, el primero abría y el
+       delegado volvía a cerrar en el mismo clic, así que la build nunca
+       se desplegaba (fallo visto en el panel del juego y reproducible
+       fuera de él). */
+    zona.appendChild(item);
+    if(window.DLVistaBuild)DLVistaBuild.pintar(item.querySelector(".dl-fija-tabla"),DLVistaBuild.desdeStrings(b.items),{});
+  });
+})();
+</script>
+<script src="../assets/dl99-flotantes.js"></script>
+</body></html>

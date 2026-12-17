@@ -1,0 +1,6 @@
+
+/* DinoLegado v68 — menú superior fijo: overflow-x:clip no crea contenedor de
+   scroll, así el position:sticky de .topbar sigue a la ventana también en
+   móvil (con overflow-x:hidden en html/body el sticky dejaba de actuar). */
+.topbar{position:sticky;top:0;z-index:600}
+@media (max-width:640px){html,body{overflow-x:hidden;overflow-x:clip}}

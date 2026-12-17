@@ -1,0 +1,77 @@
+
+/* DinoLegado v10 — tablas legibles en móvil (pensado para 430px, válido <640px)
+   Uso: cargar DESPUÉS del <style> actual de cada página (o pegar al final de ese
+   <style>). No cambia colores ni tipografía del Modelo 3; solo el comportamiento
+   de las tablas anchas. No toca el buzón (#buzon-btn / #buzon-modal quedan como
+   están; su z-index 999/1000 sigue por encima de la columna fija, z-index 3). */
+
+@media (max-width: 640px) {
+  /* La página nunca se desplaza de lado; solo la tabla, dentro de su caja. */
+  html, body { overflow-x: hidden; overflow-x: clip; }
+  .wrap { max-width: 100%; padding-left: 10px; padding-right: 10px; }
+  .panel { padding: 14px 12px 18px; max-width: 100%; }
+  .panel img, .panel iframe, .panel video { max-width: 100%; height: auto; }
+
+  /* Caja con scroll horizontal propio + barra visible como pista de que hay más. */
+  .panel .tblwrap {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    max-width: 100%;
+    border: 1px solid #d9b878;
+    border-radius: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: #c85a17 #f0d0a0;
+  }
+  .panel .tblwrap::-webkit-scrollbar { height: 8px; }
+  .panel .tblwrap::-webkit-scrollbar-track { background: #f0d0a0; border-radius: 8px; }
+  .panel .tblwrap::-webkit-scrollbar-thumb { background: #c85a17; border-radius: 8px; }
+
+  /* Se respeta el min-width inline de cada tabla (360–720px): la tabla no se
+     aplasta, se desplaza. separate + spacing 0 para que la columna fija
+     no deje huecos entre celdas. */
+  .panel .tblwrap table {
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 13.5px;
+    line-height: 1.45;
+  }
+  .panel .tblwrap th,
+  .panel .tblwrap td {
+    padding: 7px 8px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  /* Primera columna fija al desplazar: siempre se sabe de qué fila es cada dato.
+     Los fondos ya vienen del Modelo 3 (th verde, td crema / crema oscuro en
+     filas pares), así que la celda fija tapa el texto que pasa por debajo.
+     La sombra marca el borde de la columna fija. */
+  .panel .tblwrap th:first-child,
+  .panel .tblwrap td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    max-width: 42vw;
+    box-shadow: 3px 0 0 #d9b878;
+  }
+  .panel .tblwrap th:first-child { z-index: 3; }
+
+  /* Capturas de Descripción (283px) e iconos: caben sin empujar la tabla. */
+  .panel .tblwrap td img { max-width: 64vw; height: auto; }
+  .panel .tblwrap td img.ico { width: 30px; max-width: 30px; vertical-align: middle; }
+  .panel h3 img.ico { width: 25px; vertical-align: middle; }
+
+  /* Enlaces largos dentro de celdas no rompen el ancho. */
+  .panel .tblwrap td a { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 430px) {
+  h1 { font-size: 26px; }
+  .panel { font-size: 15px; }
+  .panel .tblwrap table { font-size: 13px; }
+  .panel .tblwrap th:first-child,
+  .panel .tblwrap td:first-child { max-width: 38vw; }
+}
+

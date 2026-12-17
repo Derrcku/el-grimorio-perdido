@@ -1,0 +1,29 @@
+
+.navarboles19{box-sizing:border-box;background:linear-gradient(180deg,#f7ead0,#efdcb2);border:2px solid #a97c3f;border-radius:14px;padding:10px 12px;margin:12px 0 4px;font-family:Verdana,Geneva,system-ui,sans-serif}
+.navarboles19 *{box-sizing:border-box}
+.na19-tit{font-family:Georgia,serif;font-size:13px;font-weight:700;letter-spacing:1.5px;color:#8a5a1e;text-transform:uppercase;margin:2px 0 7px}
+.na19-tit50{margin-top:10px}
+.na19-fila{display:flex;flex-wrap:wrap;gap:7px}
+.na19-item{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:5px 11px 5px 7px;background:#fffdf4;border:1.5px solid #d9b878;border-radius:999px;color:#6b3a12;font-size:13px;font-weight:700;text-decoration:none;line-height:1}
+.na19-item img{width:26px;height:26px;object-fit:contain;display:block}
+.na19-item b{color:#c23b1b;font-weight:900}
+a.na19-item:active{background:#ffe9a8}
+.na19-actual{background:linear-gradient(180deg,#ffe9a8,#f5c451);border-color:#8a5a1e;box-shadow:0 0 0 2px #8a5a1e inset;color:#4a2f14}
+
+
+/* v20 movil compacto: chips solo con icono en 1 fila con scroll suave; el nombre queda accesible (alt y texto oculto visualmente) */
+@media (max-width:640px){
+.navarboles19{padding:7px 8px 6px;border-radius:12px;margin:10px 0 2px}
+.na19-tit{font-size:10px;letter-spacing:1.2px;margin:0 0 4px}
+.na19-tit50{margin-top:6px}
+.na19-fila{flex-wrap:nowrap;overflow-x:auto;gap:5px;padding:1px 1px 3px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.na19-fila::-webkit-scrollbar{display:none}
+.na19-item{flex:0 0 auto;min-height:0}
+.navarboles19 .na19-fila .na19-item{width:38px;height:38px;padding:5px;border-radius:50%;justify-content:center;gap:0}
+.navarboles19 .na19-fila .na19-item img{width:26px;height:26px}
+.navarboles19 .na19-fila .na19-item span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.navarboles19 .na19-tit50 + .na19-fila .na19-item{width:auto;height:32px;padding:4px 8px 4px 5px;border-radius:999px;justify-content:center;gap:3px}
+.navarboles19 .na19-tit50 + .na19-fila .na19-item img{width:22px;height:22px}
+.navarboles19 .na19-tit50 + .na19-fila .na19-item span{position:static;width:auto;height:auto;overflow:visible;clip:auto;clip-path:none;font-size:0;line-height:1}
+.navarboles19 .na19-tit50 + .na19-fila .na19-item span b{font-size:11px}
+}

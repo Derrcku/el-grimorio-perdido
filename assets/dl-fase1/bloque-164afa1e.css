@@ -1,0 +1,6 @@
+
+/* DinoLegado v23 - presentacion estilo DinoLegado (dinolegado.com): paneles pergamino
+   con filete dorado y botones placa naranja con doble borde dorado/crema.
+   Solo sombras, filetes y bordes; no cambia contenido, enlaces ni estructura. */
+.panel{box-shadow:0 10px 22px rgba(107,58,18,.16), inset 0 0 0 2px rgba(245,196,81,.38), inset 0 0 0 5px rgba(227,201,143,.35)}
+.back{box-shadow:inset 0 0 0 2px rgba(255,233,168,.55), 0 2px 0 #7a2e0e}

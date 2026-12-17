@@ -1,0 +1,26 @@
+
+#dl72-tema-btn{background:rgba(255,233,168,.12);border:1.5px solid #e8a81c;border-radius:999px;color:#ffe9a8;font-size:15px;padding:4px 10px;cursor:pointer;line-height:1}
+html[data-tema="oscuro"]:not([data-fondo="elemento"]) body{background:linear-gradient(180deg,#150d05 0%,#1d1207 55%,#100905 100%) fixed!important;color:#f3e6c4}
+html[data-tema="oscuro"] .panel{background:linear-gradient(180deg,#35250f,#2a1c0a);border-color:#b0822f;color:#f7ecd2}
+html[data-tema="oscuro"] .panel a{color:#ffd98a}
+html[data-tema="oscuro"] .links a{background:#3d2b11;color:#ffe9a8;border-color:#96702c}
+html[data-tema="oscuro"] .hubcard{background:linear-gradient(180deg,#3b2a10,#2e2010);color:#f7ecd2;border-color:#b0822f;border-bottom-color:#d26e39}
+html[data-tema="oscuro"] .hubcard small{color:#dec99c}
+html[data-tema="oscuro"] .empieza{background:linear-gradient(180deg,#35250f,#2a1c0a);border-color:#b0822f;color:#f7ecd2}
+html[data-tema="oscuro"] .glosario{background:#3d2b11;color:#f7ecd2;border-color:#96702c}
+html[data-tema="oscuro"] .glosario summary{color:#ffb27a}
+html[data-tema="oscuro"] .acceso{background:linear-gradient(180deg,#42300f,#32230c);color:#ffe9a8;border-color:#b0822f;box-shadow:inset 0 0 0 2px rgba(255,233,168,.25),0 6px 14px rgba(0,0,0,.4)}
+html[data-tema="oscuro"] .item{background:#3d2b11!important;color:#ffe9a8!important;border-color:#96702c!important}
+html[data-tema="oscuro"] .panel table td{background:#202b38;color:#ece1c6}
+html[data-tema="oscuro"] .panel table tr:nth-child(even) td{background:#2a1c0a}
+html[data-tema="oscuro"] footer{color:#b8a67e}
+html[data-tema="oscuro"] footer a{color:#ffd98a}
+html[data-tema="oscuro"] .intro{color:#b8a67e}
+html[data-tema="oscuro"] .dl72-aviso-portada{background:#2a2118;color:#ffd9a0;border-color:#c85a17}
+html[data-tema="oscuro"] .dl72-filtro{background:#241809;color:#f7ecd2;border-color:#b0822f}
+html[data-tema="oscuro"] #dl72-sug{background:#2a1c0a;border-color:#96702c}
+html[data-tema="oscuro"] #dl72-sug a{color:#ffe9a8;border-bottom-color:#54401c}
+html[data-tema="oscuro"] #buzon-card{background:#2a1c0a!important;color:#f7ecd2!important;border-color:#b0822f}
+html[data-tema="oscuro"] .res{background:#3d2b11!important;color:#ffe9a8!important;border-color:#96702c!important}
+html[data-tema="oscuro"] .res-s{color:#b8a67e!important}
+html[data-tema="oscuro"] h2{color:#8fd33a}

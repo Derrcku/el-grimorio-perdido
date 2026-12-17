@@ -1,0 +1,845 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>El Grimorio Perdido del Venerable — Dino Archivos preservado</title>
+<meta name="description" content="DinoLegado preserva Dino Archivos, el sitio no oficial de DinoRPG creado por Ficachi en 2010: mapas, competencias, personajes, misiones y trucos, en su orden original."><style>*{box-sizing:border-box}body{margin:0;font-family:Verdana,Geneva,system-ui,sans-serif}
+a{text-decoration:none}.logo{font-family:Georgia,'DejaVu Serif',serif;font-weight:900;letter-spacing:2px;white-space:nowrap}
+.gem{display:inline-block;width:.42em;height:.62em;margin:0 .14em;vertical-align:-.05em;background:linear-gradient(160deg,#bdeaff,#1E9BE0 55%,#0b6ea8);clip-path:polygon(50% 0,100% 34%,50% 100%,0 34%)}
+.topbar{background:#0B141C;color:#37c8e8;display:flex;justify-content:space-between;align-items:center;padding:11px 16px;font-size:14px;font-weight:800;letter-spacing:2px}
+.topbar .topnote{color:#ffe9a8;font-size:11px}
+.goldstrip{height:9px;background:repeating-linear-gradient(90deg,#8a5a1e 0 14px,#f5c451 14px 28px,#c85a17 28px 42px);border-bottom:2px solid #7A2E0E}
+.logo{color:#C85A17;-webkit-text-stroke:1.5px #7A2E0E}
+.search{display:flex;align-items:center;gap:8px}.search input{border:0;outline:0;background:transparent;width:100%;font:inherit}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.tabs a{flex:none;cursor:pointer}
+.feat{display:grid}.card img{object-fit:contain}.links{display:grid}.links a{display:flex;align-items:center;gap:9px}
+.links img{width:24px;height:24px;object-fit:contain}footer{text-align:center;line-height:1.5}
+body{background:#fff3d6;color:#4a2f14}
+.hero{position:relative;height:430px;overflow:hidden;background:#7ac70c}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,30,.18),transparent 38%,rgba(43,24,5,.58))}
+.hero .txt{position:absolute;z-index:2;left:0;right:0;bottom:48px;text-align:center;padding:0 14px}
+.kicker{display:inline-block;background:rgba(43,24,5,.72);color:#ffe9b0;letter-spacing:3px;font-size:11px;text-transform:uppercase;border-radius:999px;padding:7px 13px}
+.logo{font-size:39px;margin-top:12px;text-shadow:0 3px 0 #9c450b,0 7px 20px rgba(0,0,0,.55)}
+.sub{font-family:Georgia,serif;font-style:italic;font-weight:700;font-size:20px;color:#ffe9b0;margin:6px 0 0;text-shadow:0 2px 8px #000}
+.wrap{padding:0 16px 24px;position:relative;z-index:3}
+.feat{grid-template-columns:repeat(3,1fr);gap:10px;margin-top:-38px}
+.card{background:linear-gradient(180deg,#6B3A1F,#47220F);color:#FFF3D6;border:2px solid #e8a81c;border-bottom:6px solid #d26e39;border-radius:16px;padding:15px 5px 12px;text-align:center;color:#4a2f14;box-shadow:0 12px 24px rgba(107,58,18,.28)}
+.card img{width:48px;height:48px}.card strong{display:block;font-family:Georgia,serif;font-size:16px;margin-top:6px;color:#FFE9A8}
+.card small{display:block;color:#FFF3D6;font-size:12px;margin-top:3px;line-height:1.35}
+.search{background:#fff;border:3px solid #7ac70c;border-radius:999px;padding:14px 18px;margin-top:18px;color:#4d8f06;box-shadow:0 6px 16px rgba(107,58,18,.16)}
+.tabs{margin:16px -16px 2px;padding:2px 16px}
+.tabs a{font-family:Georgia,serif;font-variant:small-caps;font-weight:800;color:#FFE9A8;background:linear-gradient(180deg,#E86A3A,#C23B1B);border:2px solid #8a5a1e;box-shadow:inset 0 0 0 2px #ffe9b0;border-radius:9px;padding:10px 16px}
+.tabs a.on{background:linear-gradient(180deg,#cfec6c,#7ac70c)}
+.panel{background:#fdf3d8;border:2px solid #c9a45c;border-radius:18px;padding:6px 16px 16px;margin-top:18px}
+h2{font-family:Georgia,serif;color:#6FBF1A;font-size:32px;font-variant:small-caps;border-bottom:3px solid #e8a81c;padding-bottom:8px;margin:14px 0 12px}
+.links{grid-template-columns:1fr 1fr;gap:10px}
+.links a{background:#fffdf4;border:1.5px solid #e3c98f;border-radius:12px;padding:13px;color:#4a2f14;font-weight:700}
+footer{padding:22px 28px 30px;color:#7a5c33;font-size:13px}
+
+.wrap{max-width:900px;margin:0 auto}
+.intro{text-align:center;color:#7a5c33;line-height:1.6;max-width:680px;margin:18px auto 4px}
+.panel h2{display:flex;align-items:center;gap:10px}
+.icono-sec{width:34px;height:34px;object-fit:contain;flex:none}
+.links a{min-height:48px;word-break:break-word}
+.links a:hover,.links a:active{background:#ffedb8;border-color:#8a5a1e}
+.icono{width:26px;height:26px;object-fit:contain;flex:none}
+.oculto{display:none!important}
+footer{max-width:900px;margin:0 auto}
+footer a{color:#6b3a12;font-weight:700}
+@media(max-width:560px){.card small{display:none}.logo{font-size:34px}h2{font-size:26px}}
+.logo{text-align:center;line-height:0}.logo img{width:min(68vw,360px);height:auto;display:block;margin:0 auto} .chip-ico{width:20px;height:20px;object-fit:contain;vertical-align:-5px;margin-right:6px}
+</style><link id="tablas-movil-v10" rel="stylesheet" href="assets/dl-fase1/tablas-movil-v10.css"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png"><style id="contador-top-v37">.topright{display:flex;align-items:center;gap:10px;min-width:0}@media(max-width:560px){.topbar{padding:9px 10px;letter-spacing:1px}.topbar .topnote{font-size:9px;letter-spacing:1px}.topright{gap:7px}#contador-visitas{font-size:11px!important;padding:3px 9px!important;letter-spacing:.5px}}#contador-wrap{position:relative;display:inline-block}#contador-paises{display:none;position:absolute;top:calc(100% + 9px);right:0;z-index:200;min-width:205px;max-width:82vw;background:linear-gradient(180deg,#fdf3d8,#f7e3b0);border:2px solid #8a5a1e;border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.45),inset 0 0 0 2px #ffe9b0;padding:10px 13px;font-family:Georgia,serif;font-weight:400;font-variant:normal;letter-spacing:.2px;color:#5b3a10;text-align:left;white-space:normal;cursor:default}#contador-wrap:hover #contador-paises,#contador-wrap.abierto #contador-paises,#contador-wrap:focus-within #contador-paises{display:block}#contador-paises .cp-tit{display:block;font-weight:800;font-variant:small-caps;letter-spacing:1px;font-size:13px;color:#8a4b12;border-bottom:1px solid #d9b96a;padding-bottom:5px;margin-bottom:6px}#contador-paises .cp-fila{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13.5px;padding:2.5px 0}#contador-paises .cp-num{font-weight:800}#contador-paises .cp-otros{display:block;font-size:12px;font-style:italic;color:#7a5a22;padding-top:5px}#contador-paises .cp-vacio{display:block;font-size:13px;font-style:italic}@media(max-width:560px){#contador-paises{min-width:180px}}</style>
+<style id="portada-v44">
+/* ===== Portada estilo juego (v44): solo portada ===== */
+.topbar{position:relative;z-index:60}
+.menu-wrap{position:relative;display:inline-block}
+#menu-btn{background:none;border:0;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer;padding:2px 4px}
+#menu-btn:hover{color:#ffe9a8}
+.menu-panel{position:absolute;top:calc(100% + 10px);left:-6px;min-width:218px;background:linear-gradient(180deg,#fdf3d8,#f7e3b0);border:2px solid #8a5a1e;border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.45),inset 0 0 0 2px #ffe9b0;padding:8px;display:flex;flex-direction:column;gap:4px}
+.menu-panel[hidden]{display:none}
+.menu-panel a{font-family:Georgia,serif;font-variant:small-caps;font-weight:800;font-size:16px;letter-spacing:.5px;color:#6B3A1F;background:#fffdf4;border:1.5px solid #e3c98f;border-radius:9px;padding:9px 12px}
+.menu-panel a:hover,.menu-panel a:active{background:linear-gradient(180deg,#E86A3A,#C23B1B);color:#FFE9A8;border-color:#8a5a1e}
+.placas{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:16px}
+.placa{font-family:Georgia,serif;font-variant:small-caps;font-weight:800;font-size:18px;letter-spacing:.5px;color:#FFE9A8;background:linear-gradient(180deg,#E86A3A,#C23B1B);border:2px solid #8a5a1e;box-shadow:inset 0 0 0 2px #ffe9b0,0 6px 14px rgba(107,58,18,.30);border-radius:10px;padding:11px 20px;text-align:center}
+.placa:hover,.placa:active{background:linear-gradient(180deg,#cfec6c,#7ac70c);color:#3c5a06}
+.vitrina{margin-top:20px}
+.vitrina-marco{background:repeating-linear-gradient(90deg,#6B3A1F 0 26px,#5d3016 26px 52px);border:3px solid #e8a81c;border-radius:16px;box-shadow:0 12px 26px rgba(107,58,18,.35),inset 0 0 0 3px #47220F;padding:12px}
+.vitrina-escena{position:relative;height:172px;background:linear-gradient(180deg,#fdf3d8,#f3dfae);border-radius:10px;overflow:hidden}
+.vitrina-slide{position:absolute;inset:0;display:flex;align-items:center;gap:16px;padding:14px 20px;color:#4a2f14;opacity:0;pointer-events:none;transition:opacity .7s ease}
+.vitrina-slide.on{opacity:1;pointer-events:auto}
+.vitrina-slide img{width:118px;height:118px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 8px rgba(107,58,18,.35))}
+.vitrina-slide.on img{animation:vitrina-respira 2.8s ease-in-out infinite alternate}
+@keyframes vitrina-respira{from{transform:translateY(0) scale(1)}to{transform:translateY(-3px) scale(1.03)}}
+.vitrina-slide img.pixel{image-rendering:pixelated;background:radial-gradient(circle at 50% 42%,#eaf7ff 0%,#bfe3f7 58%,#8fc7ea 100%);border-radius:50%;padding:14px;width:104px;height:104px}
+.vitrina-txt strong{display:block;font-family:Georgia,serif;font-size:24px;color:#6B3A1F;line-height:1.15}
+.vitrina-txt small{display:block;margin-top:6px;font-size:14px;line-height:1.45;color:#7a5c33}
+.vitrina-puntos{display:flex;justify-content:center;gap:8px;padding-top:11px}
+.vitrina-puntos button{width:13px;height:13px;border-radius:50%;border:2px solid #e8a81c;background:#47220F;cursor:pointer;padding:0}
+.vitrina-puntos button.on{background:#ffe9a8}
+.creditos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:left;margin-bottom:14px}
+.credito{background:#fdf3d8;border:2px solid #c9a45c;border-radius:14px;padding:12px 14px;box-shadow:inset 0 0 0 2px #fff8e2}
+.credito h3{font-family:Georgia,serif;font-variant:small-caps;color:#C85A17;font-size:18px;margin:0 0 6px;border-bottom:2px solid #e8a81c;padding-bottom:5px}
+.credito p{margin:0;font-size:12.5px;line-height:1.55;color:#7a5c33}
+.acantilados{position:relative;height:74px;overflow:hidden}
+.acantilados span{position:absolute;left:0;right:0;bottom:0;display:block}
+.acant-lejos{height:52px;background:linear-gradient(180deg,#f0cd72,#dfa53f);clip-path:polygon(0 52%,7% 34%,14% 50%,22% 26%,31% 46%,39% 30%,48% 52%,56% 28%,64% 48%,73% 32%,81% 54%,89% 34%,96% 48%,100% 36%,100% 100%,0 100%)}
+.acant-cerca{height:38px;background:linear-gradient(180deg,#d98a2b,#a85a14);clip-path:polygon(0 40%,9% 58%,17% 34%,26% 56%,35% 30%,44% 54%,53% 36%,62% 58%,70% 32%,79% 52%,87% 36%,94% 54%,100% 42%,100% 100%,0 100%)}
+@media (max-width:640px){
+ .vitrina-escena{height:158px}
+ .vitrina-slide{gap:11px;padding:12px 13px}
+ .vitrina-slide img{width:84px;height:84px}
+ .vitrina-slide img.pixel{width:76px;height:76px}
+ .vitrina-txt strong{font-size:19px}
+ .vitrina-txt small{font-size:12.5px}
+ .creditos{grid-template-columns:1fr}
+ .placa{font-size:16px;padding:10px 14px}
+}
+@media (prefers-reduced-motion: reduce){
+  .vitrina-slide{transition:none}
+ .vitrina-slide img{animation:none}
+}
+
+.panel h2{cursor:pointer;user-select:none}
+.panel h2::after{content:"▾";margin-left:auto;color:#C85A17;font-size:24px;line-height:1;flex:none}
+.panel.cerrado h2::after{content:"▸"}
+.panel.cerrado .links{display:none}
+</style>
+
+<style>
+/* DinoLegado v63 — navegación estilo guías top: buscador protagonista, chips de
+   sección y tarjetas-hub. La lista completa de cada sección vive en su página
+   hub (carpeta secciones/). Escritorio y móvil con diseños adaptados. */
+.search.protagonista{padding:19px 24px;font-size:19px;border-width:4px;margin-top:20px;box-shadow:0 10px 24px rgba(107,58,18,.22)}
+.search.protagonista input{font-size:19px}
+.resultados{margin-top:14px;background:#fdf3d8;border:2px solid #c9a45c;border-radius:18px;padding:14px 16px 16px}
+.resultados[hidden]{display:none}
+.res-tit{font-family:Georgia,serif;font-weight:800;color:#8A3B1E;margin:2px 0 10px;font-size:17px}
+.res-vacio{margin:2px 0;color:#7a5c33;font-weight:700}
+.res-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.res{display:flex;flex-direction:column;gap:2px;background:#fffdf4;border:1.5px solid #e3c98f;border-radius:12px;padding:11px 13px;color:#4a2f14}
+.res:hover{border-color:#e8a81c;background:#fff6da}
+.res-t{font-weight:800;font-size:15px}
+.res-s{font-size:12px;color:#b44a12;font-weight:700;text-transform:uppercase;letter-spacing:.6px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 10px;margin-top:16px;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-family:Georgia,serif;font-variant:small-caps;font-weight:800;font-size:16px;color:#FFE9A8;background:linear-gradient(180deg,#E86A3A,#C23B1B);border:2px solid #8a5a1e;box-shadow:inset 0 0 0 2px #ffe9b0;border-radius:999px;padding:10px 16px}
+.hubs{margin-top:8px}
+.hubs-tit{font-family:Georgia,serif;color:#6FBF1A;font-size:30px;font-variant:small-caps;border-bottom:3px solid #e8a81c;padding-bottom:8px;margin:10px 0 14px}
+.hubgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.hubcard{position:relative;display:flex;gap:13px;align-items:flex-start;background:linear-gradient(180deg,#fffdf4,#fdf3d8);border:2px solid #c9a45c;border-bottom:6px solid #d26e39;border-radius:18px;padding:18px 46px 16px 16px;color:#4a2f14;box-shadow:0 10px 22px rgba(107,58,18,.18);min-height:118px}
+.hubcard:hover{border-color:#e8a81c;background:linear-gradient(180deg,#fffaf0,#ffeec4)}
+.hub-ico{width:52px;height:52px;object-fit:contain;flex:none;filter:drop-shadow(0 3px 4px rgba(107,58,18,.35))}
+.hub-txt strong{display:block;font-family:Georgia,serif;font-size:21px;font-variant:small-caps;color:#8A3B1E;line-height:1.1}
+.hub-txt small{display:block;margin-top:5px;font-size:13px;line-height:1.4;color:#6b4a22}
+.hub-num{position:absolute;top:10px;right:12px;background:linear-gradient(180deg,#7AC70C,#5FA80E);color:#fff;border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+@media (min-width:641px) and (max-width:1023px){.hubgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){
+ .search.protagonista{padding:16px 18px;font-size:17px}
+ .search.protagonista input{font-size:17px}
+ .res-grid{grid-template-columns:1fr}
+ .hubgrid{grid-template-columns:1fr 1fr;gap:10px}
+ .hubcard{min-height:0;padding:16px 44px 16px 14px;align-items:center}
+ .hub-ico{width:46px;height:46px}
+ .hub-txt strong{font-size:20px}
+ .hubs-tit{font-size:25px}
+}
+</style>
+<meta property="og:type" content="website"><meta property="og:site_name" content="El Grimorio Perdido del Venerable"><meta property="og:title" content="El Grimorio Perdido del Venerable — Dino Archivos preservado — El Grimorio Perdido del Venerable"><meta property="og:description" content="El Grimorio Perdido del Venerable: la guía de fans de DinoRPG que preserva Dino Archivos (Ficachi, 2010–2014): mapas, competencias, personajes, misiones y trucos."><meta property="og:url" content="https://dinolegado.pages.dev/"><meta property="og:image" content="https://dinolegado.pages.dev/assets/og-dinolegado.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="El Grimorio Perdido del Venerable — Dino Archivos preservado — El Grimorio Perdido del Venerable"><meta name="twitter:description" content="El Grimorio Perdido del Venerable: la guía de fans de DinoRPG que preserva Dino Archivos (Ficachi, 2010–2014): mapas, competencias, personajes, misiones y trucos."><meta name="twitter:image" content="https://dinolegado.pages.dev/assets/og-dinolegado.jpg"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0B141C"><script id="dl72-tema-head" src="assets/dl-fase1/dl72-tema-head.js"></script><style id="dl79-css">
+/* DinoLegado v79 — portada «libro abierto»: franja delgada de jungla con el
+   logo único centrado y tres columnas tipo páginas de libro en escritorio. */
+.dl79-franja{position:relative;background:url('assets/hero-dinoland.jpg') center 30%/cover no-repeat;border-bottom:3px solid #7A2E0E}
+.dl79-franja-in{position:relative;text-align:center;padding:10px 12px 9px;background:linear-gradient(180deg,rgba(43,24,5,.16),rgba(43,24,5,.42))}
+html[data-tema="oscuro"] .dl79-franja{background-image:url('assets/hero-dinoland-noche.jpg')}
+html[data-tema="oscuro"] .dl79-franja-in{background:linear-gradient(180deg,rgba(8,5,2,.55),rgba(8,5,2,.78))}
+/* v81: cada sección aparece una sola vez por pantalla */
+@media(min-width:1200px){html body .hubs{display:none}}
+@media(max-width:1199.98px){html body .dl79-opc-links{display:none}}
+.dl79-franja .kicker{background:rgba(43,24,5,.72)}
+.dl79-logo{display:block;line-height:0;margin-top:8px}
+.dl79-logo img{width:min(46vw,255px);height:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.dl79-sub{font-family:Georgia,serif;font-style:italic;font-weight:700;font-size:16.5px;color:#ffe9b0;margin:8px auto 0;max-width:640px;text-shadow:0 2px 8px #000;line-height:1.4}
+html body .wrap.dl79-wrap{max-width:1260px;background:linear-gradient(90deg,rgba(122,46,14,0) calc(100% - 34px),rgba(122,46,14,.22) calc(100% - 28px),rgba(122,46,14,0) calc(100% - 22px),#f1e2b6 calc(100% - 22px)),linear-gradient(180deg,#fdf6dd,#f9edd0)}
+.dl79-cols{display:block}
+.dl79-izq,.dl79-der{min-width:0}
+.dl79-centro{min-width:0}
+.dl79-centro .feat{margin-top:0}
+.dl79-centro .chips{margin-left:0;margin-right:0;padding-left:2px;padding-right:2px}
+@media(min-width:1200px){
+ .dl79-cols{display:grid;grid-template-columns:264px minmax(0,1fr) 264px;gap:16px;align-items:start}
+ .dl79-izq{position:sticky;top:64px;max-height:calc(100vh - 76px);overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#c85a17 rgba(138,90,30,.25);padding-right:4px}
+ .dl79-izq::-webkit-scrollbar{width:8px}
+ .dl79-izq::-webkit-scrollbar-thumb{background:#c85a17;border-radius:8px}
+ .dl79-izq::-webkit-scrollbar-track{background:rgba(138,90,30,.18);border-radius:8px}
+ .dl79-izq .accesos-grid{grid-template-columns:1fr}
+ .dl79-izq .acceso{font-size:15.5px;padding:10px 11px}
+ .dl79-centro .hubgrid{grid-template-columns:1fr 1fr}
+}
+.dl79-opciones{margin-top:18px}
+.dl79-opciones h2{font-size:24px;margin-top:6px}
+.dl79-opc-links{display:grid;gap:7px;margin-bottom:12px}
+.dl79-opc-links a{background:#fffdf4;border:1.5px solid #e3c98f;border-radius:10px;padding:9px 11px;color:#4a2f14;font-weight:700;font-size:14px}
+.dl79-opc-links a:hover{background:#ffedb8;border-color:#8a5a1e}
+.dl79-opciones p{font-size:13.5px;line-height:1.5;color:#7a5c33;margin:10px 0 0}
+.dl79-mapa{margin-top:18px;background:linear-gradient(180deg,#fffdf4,#fdf3d8);border:2px solid #c9a45c;border-bottom:6px solid #8a5a1e;border-radius:18px;padding:6px 16px 14px;box-shadow:0 10px 22px rgba(107,58,18,.18)}
+.dl79-mapa img{width:100%;height:auto;display:block;border-radius:10px;border:2px solid #8a5a1e}
+.dl79-mapa p{color:#7a5c33;line-height:1.55;margin:10px 0 2px}
+.dl79-mapa summary{font-family:Georgia,serif;font-variant:small-caps;font-weight:900;font-size:25px;color:#6FBF1A;cursor:pointer;padding:10px 0 6px}
+.dl79-mapa summary .dl91-ver{font-family:Verdana,sans-serif;font-variant:normal;font-weight:700;font-size:12.5px;color:#8a5a1e;letter-spacing:.2px}
+html[data-tema="oscuro"] .dl79-mapa summary{color:#8ed81f}
+html[data-tema="oscuro"] .dl79-mapa summary .dl91-ver{color:#c9a45c}
+html[data-tema="oscuro"] .dl79-opc-links a{background:#3d2b11;color:#ffe9a8;border-color:#96702c}
+html[data-tema="oscuro"] .dl79-opciones p{color:#b8a67e}
+html[data-tema="oscuro"] .dl79-mapa{background:linear-gradient(180deg,#35250f,#2a1c0a);border-color:#b0822f;border-bottom-color:#8a5a1e}
+html[data-tema="oscuro"] .dl79-mapa p{color:#b8a67e}
+html[data-tema="oscuro"] body .wrap.dl79-wrap{background:linear-gradient(90deg,rgba(0,0,0,0) calc(100% - 34px),rgba(0,0,0,.4) calc(100% - 28px),rgba(0,0,0,0) calc(100% - 22px),#1e1307 calc(100% - 22px)),linear-gradient(180deg,#2d1f0e,#251809)}
+@media(max-width:560px){.dl79-sub{font-size:14.5px}.dl79-logo img{width:min(64vw,225px)}}
+</style>
+<style id="dl82-css">
+/* ===== v82: acceso al JUEGO oficial (dinolegado.com) =====
+   Botón verde «de juego», distinto de toda la guía: tarjeta en la columna
+   izquierda de la portada y último enlace del panel ☰ MENÚ. Es el único
+   enlace externo funcional de la guía, a petición expresa de Diego.
+   Las mismas reglas van en assets/dl77-nav.js para las páginas interiores. */
+.dl82-jugar{display:block;text-decoration:none;background:linear-gradient(180deg,#93e021,#63b007);color:#fff;border:2px solid #3f7304;border-bottom:5px solid #3f7304;border-radius:12px;box-shadow:0 6px 14px rgba(63,115,4,.35),inset 0 1px 0 rgba(255,255,255,.5);text-align:center}
+a.dl82-jugar::after{content:none!important}
+.dl82-jugar:hover{background:linear-gradient(180deg,#a5ec35,#71c40a);color:#fff}
+.dl82-jugar:active{transform:translateY(2px);border-bottom-width:3px}
+.dl82-jugar-card{margin:14px 0 6px;padding:12px 14px 11px}
+.dl82-jugar-tit{display:block;font-family:Georgia,serif;font-weight:900;font-size:19px;letter-spacing:.6px;text-shadow:0 1px 2px rgba(30,60,0,.55)}
+.dl82-jugar-sub{display:block;margin-top:3px;font-size:12.5px;font-weight:700;letter-spacing:.3px;color:#eaffc4}
+a.dl82-jugar.dl92-juego{background:linear-gradient(180deg,rgba(20,40,5,.16),rgba(20,40,5,.40)),url('assets/hero-dinoland.jpg') center 38%/cover no-repeat;border-color:#3f7304}
+a.dl82-jugar.dl92-juego:hover{background:linear-gradient(180deg,rgba(20,40,5,.05),rgba(20,40,5,.28)),url('assets/hero-dinoland.jpg') center 38%/cover no-repeat;border-color:#3f7304}
+.dl92-juego-logo{display:block;width:min(88%,232px);height:auto;margin:2px auto 9px;filter:drop-shadow(0 3px 9px rgba(0,0,0,.6))}
+.dl92-juego-cta{display:inline-block;background:linear-gradient(180deg,#93e021,#63b007);color:#fff;font-family:Georgia,serif;font-weight:900;font-size:17px;letter-spacing:.6px;padding:7px 20px;border:2px solid #3f7304;border-bottom:4px solid #3f7304;border-radius:999px;text-shadow:0 1px 2px rgba(30,60,0,.55);box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.dl92-juego .dl82-jugar-sub{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.85);margin-top:8px}
+html[data-tema="oscuro"] a.dl82-jugar.dl92-juego{background:linear-gradient(180deg,rgba(5,10,2,.35),rgba(5,10,2,.55)),url('assets/hero-dinoland-noche.jpg') center 38%/cover no-repeat;border-color:#2f5c03}
+html[data-tema="oscuro"] a.dl82-jugar.dl92-juego:hover{background:linear-gradient(180deg,rgba(5,10,2,.25),rgba(5,10,2,.45)),url('assets/hero-dinoland-noche.jpg') center 38%/cover no-repeat;border-color:#2f5c03}
+.menu-panel a.dl82-jugar{margin-top:6px;background:linear-gradient(180deg,#93e021,#63b007);color:#fff;border-color:#3f7304;border-bottom:4px solid #3f7304;font-variant:normal;letter-spacing:.3px;text-shadow:0 1px 2px rgba(30,60,0,.55)}
+.menu-panel a.dl82-jugar:hover{background:linear-gradient(180deg,#a5ec35,#71c40a);color:#fff;border-color:#3f7304}
+#menu-panel{max-height:calc(100vh - 84px);overflow-y:auto}
+html[data-tema="oscuro"] .dl82-jugar{background:linear-gradient(180deg,#79c40d,#4e8a06);color:#fff;border-color:#2f5c03;border-bottom-color:#2f5c03;box-shadow:0 6px 14px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.35)}
+html[data-tema="oscuro"] .dl82-jugar:hover{background:linear-gradient(180deg,#8ed81f,#5da206);color:#fff}
+html[data-tema="oscuro"] .dl82-jugar-sub{color:#e2ffab}
+html[data-tema="oscuro"] .menu-panel a.dl82-jugar{background:linear-gradient(180deg,#79c40d,#4e8a06);color:#fff;border-color:#2f5c03;border-bottom-color:#2f5c03}
+html[data-tema="oscuro"] .menu-panel a.dl82-jugar:hover{background:linear-gradient(180deg,#8ed81f,#5da206);color:#fff;border-color:#2f5c03}
+</style></head><body><div class="topbar"><span class="menu-wrap"><button type="button" id="menu-btn" class="menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-panel">☰ MENÚ</button><nav id="menu-panel" class="menu-panel" hidden aria-label="Secciones principales de la guía"><a href="secciones/busquedas.html">Búsquedas</a>
+<a href="secciones/competencias-arboles.html">Competencias</a>
+<a href="secciones/consejos.html">Consejos</a>
+<a href="secciones/entrenamiento-dinos.html">Entrenamientos</a>
+<a href="secciones/laberintos.html">Laberintos</a>
+<a href="secciones/mapas.html">Mapas</a>
+<a href="secciones/misiones.html">Misiones</a>
+<a href="secciones/inicio-el-juego.html">El juego</a>
+<a href="secciones/enciclopedia-inventarios.html">Enciclopedia</a>
+<a href="secciones/personajes.html">Personajes</a>
+<a href="secciones/tiendas.html">Tiendas</a>
+<a href="secciones/guerras-eventos.html">Guerras / Eventos</a>
+<a href="secciones/promociones.html">Promociones</a><a class="dl82-jugar" href="https://www.dinolegado.com/" target="_blank" rel="noopener">🎮 Jugar en DinoLegado (el juego) ↗</a></nav></span><nav class="dl73-quick" aria-label="Menú corto"><a href="paginas/017-dinos.html">Dinos</a><a href="secciones/mapas.html">Mapas</a><a href="secciones/competencias-arboles.html">Competencias</a><a href="secciones/busquedas.html">Búsquedas</a><a href="secciones/consejos.html">Consejos</a><a class="dl73-vertodo" href="#explorar">Ver todo</a></nav><span class="topright"><span class="topnote">GUÍA DE FANS</span><span id="contador-wrap"><span id="contador-visitas" role="button" tabindex="0" aria-label="Visitas totales: pulsa para ver los países de origen" style="background:linear-gradient(180deg,#E86A3A,#C23B1B);color:#FFE9A8;border:2px solid #8a5a1e;box-shadow:inset 0 0 0 2px #ffe9b0,0 4px 10px rgba(0,0,0,.35);border-radius:999px;padding:5px 13px;font-family:Georgia,serif;font-weight:800;font-variant:small-caps;letter-spacing:1px;font-size:13px;white-space:nowrap;cursor:pointer">Visitas: <span id="contador-num">61</span></span><span id="contador-paises"><span class="cp-vacio">Aún sin países registrados</span></span></span></span></div><div class="goldstrip"></div><div class="dl79-franja"><div class="dl79-franja-in"><span class="kicker">Guía de fans no oficial · Sin fines comerciales</span><a class="dl79-logo" href="/" aria-label="El Grimorio Perdido del Venerable — ir al inicio"><img src="assets/logo-dinolegado.webp" alt="DINO LEGADO"></a><p class="dl-marca-presentacion" style="font-family:Georgia,serif;font-variant:small-caps;font-weight:800;letter-spacing:.05em;color:#ffe9b0;text-shadow:0 2px 8px #000;margin:12px auto 0;font-size:clamp(20px,3.6vw,28px);line-height:1.15">El Grimorio Perdido del Venerable<br><span style="font-size:.6em;font-weight:700;letter-spacing:.16em;color:#ffd98a">· Escritos ancestrales ·</span></p><p class="dl79-sub">El Grimorio Perdido del Venerable: la guía de fans de DinoRPG en español que preserva Dino Archivos — 187 páginas de mapas, competencias, personajes, misiones y trucos de Dinoland.</p><p class="dl79-lema" style="font-family:Georgia,serif;font-weight:700;font-size:13.5px;letter-spacing:.02em;color:#ffe9b0;margin:7px auto 0;text-shadow:0 2px 8px #000">Guía de DinoRPG · Proyecto de fans, sin fines de lucro</p></div></div>
+<main class="wrap dl79-wrap dl95-wrap"><div class="dl95-main"><style>
+.dl87-aviso{margin:14px auto 4px;max-width:1060px;padding:0 12px}
+.dl87-aviso-in{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:linear-gradient(180deg,#7AC70C,#5FA80E);border:2.5px solid #e8a81c;border-radius:14px;padding:12px 16px;box-shadow:0 5px 14px rgba(60,40,5,.28);color:#fff}
+.dl87-aviso-tag{background:#e8a81c;color:#4a2f14;font-weight:900;font-size:12.5px;letter-spacing:.6px;border-radius:999px;padding:4px 11px;white-space:nowrap}
+.dl87-aviso-in p{margin:0;flex:1 1 300px;font-size:14.5px;line-height:1.45;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.dl87-aviso-btn{background:#fff6da;color:#7a3c0a;font-weight:800;font-size:13.5px;text-decoration:none;border-radius:999px;padding:8px 14px;border:2px solid #e8a81c;white-space:nowrap}
+.dl87-aviso-btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.dl87-aviso-btn:active{transform:scale(.97)}
+html[data-tema="oscuro"] .dl87-aviso-in{background:linear-gradient(180deg,#4a6b12,#38520c);border-color:#c9930a}
+</style>
+<style id="dl67-empieza-css">
+.empieza{margin:18px 0 4px;background:linear-gradient(180deg,#fffdf4,#fdf3d8);border:2px solid #c9a45c;border-bottom:6px solid #5fa80e;border-radius:18px;padding:16px;box-shadow:0 10px 22px rgba(107,58,18,.18)}
+.empieza-tit{font-family:Georgia,serif;font-variant:small-caps;font-weight:900;font-size:24px;color:#5fa80e;margin:0 0 12px}
+.empieza-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.empieza-card{display:block;background:linear-gradient(180deg,#E86A3A,#C23B1B);color:#FFE9A8;text-decoration:none;border:2px solid #e8a81c;border-radius:14px;padding:14px;box-shadow:inset 0 0 0 2px rgba(255,233,168,.45),0 3px 0 #7a2e0e}
+.empieza-card strong{display:block;font-size:17.5px;margin-bottom:5px}
+.empieza-card small{display:block;font-size:13px;line-height:1.4;color:#fff3d6}
+.glosario{margin-top:14px;background:#fffdf4;border:1.5px solid #e3c98f;border-radius:12px;padding:10px 14px}
+.glosario summary{cursor:pointer;font-weight:800;color:#8A3B1E;font-size:15px}
+.glosario ul{margin:10px 0 4px;padding-left:20px;line-height:1.5;font-size:14px}
+@media (max-width:640px){.empieza-grid{grid-template-columns:1fr 1fr}}
+</style><div class="dl95-busca"><div class="search protagonista"><span>⌕</span><input id="q" type="search" aria-label="Buscar en DinoLegado" placeholder="Buscar: mapa, personaje, competencia…"></div>
+<div class="dl73-filtros" role="group" aria-label="Filtrar los resultados del buscador por tipo">
+<button type="button" class="dl73-fchip on" data-tipo="todo" aria-pressed="true">Todo</button>
+<button type="button" class="dl73-fchip" data-tipo="dinos" aria-pressed="false">🦖 Dinos</button>
+<button type="button" class="dl73-fchip" data-tipo="objetos" aria-pressed="false">🎒 Objetos</button>
+<button type="button" class="dl73-fchip" data-tipo="mapas" aria-pressed="false">🗺️ Mapas</button>
+<button type="button" class="dl73-fchip" data-tipo="misiones" aria-pressed="false">📜 Búsquedas</button>
+<button type="button" class="dl73-fchip" data-tipo="competencias" aria-pressed="false">🌟 Competencias</button>
+<button type="button" class="dl73-fchip" data-tipo="personajes" aria-pressed="false">🧑 Personajes</button>
+</div>
+<div id="resultados" class="resultados" hidden><p class="res-tit" id="res-tit"></p><div class="res-grid" id="res-grid"></div><p class="res-vacio" id="res-vacio" hidden>Sin resultados: prueba con otra palabra o explora las secciones de abajo.</p></div></div><div class="dl95-rapidos" aria-label="Accesos rápidos"><a class="dl82-jugar dl82-jugar-card dl92-juego" href="https://www.dinolegado.com/" target="_blank" rel="noopener" aria-label="Jugar en DinoLegado, el juego oficial (se abre en una pestaña nueva)"><img class="dl92-juego-logo" src="assets/logo-dinolegado.webp" alt="DinoLegado — el juego"><span class="dl92-juego-cta">▶ ¡JUEGA AHORA!</span><span class="dl82-jugar-sub">El juego oficial — dinolegado.com ↗</span></a>
+<a class="dl82-jugar dl82-jugar-card dl91-discord" href="https://discord.gg/wXQjmt3S3r" target="_blank" rel="noopener" aria-label="Únete al Discord de DinoLegado (se abre en una pestaña nueva)"><span class="dl82-jugar-tit"><svg class="dl95-disc-ico" viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true" focusable="false"><path d="M20.317 4.37a19.79 19.79 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 00.031.056 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.873-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 01.078-.011c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.007.127 12.3 12.3 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.84 19.84 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>DISCORD · DinoLegado</span><span class="dl82-jugar-sub">La comunidad: entra al servidor ↗</span></a>
+<a class="dl95-q" href="paginas/017-dinos.html"><span class="dl95-q-ico">🦖</span>Dinos</a><a class="dl95-q" href="secciones/mapas.html"><span class="dl95-q-ico">🗺️</span>Mapas</a><a class="dl95-q" href="secciones/competencias-arboles.html"><span class="dl95-q-ico">🌟</span>Competencias</a><a class="dl95-q" href="secciones/busquedas.html"><span class="dl95-q-ico">📜</span>Búsquedas</a></div><section class="empieza" aria-label="Empieza aquí">
+<p class="empieza-tit">🧭 Empieza aquí</p>
+<div class="empieza-grid">
+<a class="empieza-card" href="paginas/130-soy-nuevo.html"><strong>🌱 Soy nuevo</strong><small>Acabas de llegar a Dinoland: tus primeros pasos, explicados sin perderte.</small></a>
+<a class="empieza-card" href="paginas/131-estructurar-cuenta.html"><strong>🧱 Estructurar cuenta</strong><small>Cómo organizar tu cuenta y tus dinos desde el principio para no malgastar recursos.</small></a>
+<a class="empieza-card" href="paginas/132-que-compro.html"><strong>🛒 ¿Qué compro?</strong><small>En qué gastar primero tu oro y qué no vale la pena comprar todavía.</small></a></div><a class="empieza-card dl72-ruta" href="paginas/184-ruta-por-etapas.html"><strong>🗺️ Ruta por etapas</strong><small>El camino del jugador nuevo, en dos etapas: antes del nivel 5 y después del nivel 5.</small></a>
+<details class="glosario">
+<summary>📖 ¿Qué significan las siglas? GDC, CDC, CEF…</summary>
+<ul>
+<li><strong>GDC / GDM</strong> — Guerras de clanes y Guerras de mana: la página «GDC/GDM» es el registro de los objetos épicos entregados como premio en esas guerras.</li>
+<li><strong>CDC</strong> — Campeonatos: registro de los épicos entregados como premio en los campeonatos.</li>
+<li><strong>CEF</strong> — Centro de Entrenamiento de Fosalva, donde entrenan los dinos de nivel menor a 30.</li>
+<li><strong>Objetos de estatus</strong> — Objetos de estatus: desbloquean habilidades o zonas del mapa.</li>
+<li><strong>Objetos épicos</strong> — Objetos épicos del juego.</li>
+<li><strong>Edos en batalla</strong> — Estados en batalla: los efectos positivos y negativos que puede tener un dino durante el combate.</li>
+<li><strong>Acciones heroicas</strong> — Acciones heroicas, las competencias especiales de las guerras de clanes.</li>
+<li><strong>Concurso de Belleza</strong> — Concurso de Belleza de Dinoplaza.</li>
+</ul>
+</details>
+</section>
+<section class="hubs" id="explorar" aria-label="Secciones de la guía"><h2 class="hubs-tit">Explora la guía por secciones</h2><div class="hubgrid"><a class="hubcard" id="busquedas" href="secciones/busquedas.html"><span class="dl72-copiar" data-ancla="busquedas" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/missions.webp" alt=""><span class="hub-txt"><strong>Búsquedas</strong><small>Las grandes búsquedas de Dinoland, con el orden recomendado para jugarlas.</small></span><span class="hub-num">22 páginas</span></a><a class="hubcard" id="competencias" href="secciones/competencias-arboles.html"><span class="dl72-copiar" data-ancla="competencias" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/elements.webp" alt=""><span class="hub-txt"><strong>Competencias</strong><small>Árboles por elemento, cada uno con su +50, dobles, esféricas e invocaciones.</small></span><span class="hub-num">15 páginas</span></a><a class="hubcard" id="consejos" href="secciones/consejos.html"><span class="dl72-copiar" data-ancla="consejos" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/small_dojo.webp" alt=""><span class="hub-txt"><strong>Consejos</strong><small>Leveo, la ruta por etapas y los trucos de la comunidad.</small></span><span class="hub-num">15 páginas</span></a><a class="hubcard" id="entrenamientos" href="secciones/entrenamiento-dinos.html"><span class="dl72-copiar" data-ancla="entrenamientos" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/small_dojo.webp" alt=""><span class="hub-txt"><strong>Entrenamientos</strong><small>El entrenamiento de cada raza y las builds de la comunidad.</small></span><span class="hub-num">26 páginas</span></a><a class="hubcard" id="laberintos" href="secciones/laberintos.html"><span class="dl72-copiar" data-ancla="laberintos" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/move.webp" alt=""><span class="hub-txt"><strong>Laberintos</strong><small>Cavernas, Cloacas, Iceberg, Katatumbas, Ruinas y Templo, cada uno con su recompensa.</small></span><span class="hub-num">7 páginas</span></a><a class="hubcard" id="mapas" href="secciones/mapas.html"><span class="dl72-copiar" data-ancla="mapas" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/move.webp" alt=""><span class="hub-txt"><strong>Mapas</strong><small>El listado de lugares: las zonas de Dinoland, mapa a mapa.</small></span><span class="hub-num">11 páginas</span></a><a class="hubcard" id="misiones" href="secciones/misiones.html"><span class="dl72-copiar" data-ancla="misiones" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/missions.webp" alt=""><span class="hub-txt"><strong>Misiones</strong><small>Las misiones de cada personaje, ordenadas por el PNJ que las da.</small></span><span class="hub-num">24 páginas</span></a><a class="hubcard" id="el-juego" href="secciones/inicio-el-juego.html"><span class="dl72-copiar" data-ancla="el-juego" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/small_home.webp" alt=""><span class="hub-txt"><strong>El juego</strong><small>Preguntas frecuentes, experiencia, estados en batalla y las bases del juego.</small></span><span class="hub-num">21 páginas</span></a><a class="hubcard" id="enciclopedia" href="secciones/enciclopedia-inventarios.html"><span class="dl72-copiar" data-ancla="enciclopedia" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/gather.webp" alt=""><span class="hub-txt"><strong>Enciclopedia</strong><small>Dinos, enemigos, objetos e ingredientes de Dinoland.</small></span><span class="hub-num">18 páginas</span></a><a class="hubcard" id="personajes" href="secciones/personajes.html"><span class="dl72-copiar" data-ancla="personajes" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/missions.webp" alt=""><span class="hub-txt"><strong>Personajes</strong><small>El índice de personajes de Dinoland: quién es quién en el juego.</small></span><span class="hub-num">1 página</span></a><a class="hubcard" id="tiendas" href="secciones/tiendas.html"><span class="dl72-copiar" data-ancla="tiendas" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/small_gold.webp" alt=""><span class="hub-txt"><strong>Tiendas</strong><small>Tiendas, oficios y dónde conseguir cada objeto del juego.</small></span><span class="hub-num">10 páginas</span></a><a class="hubcard" id="guerras" href="secciones/guerras-eventos.html"><span class="dl72-copiar" data-ancla="guerras" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/fight.webp" alt=""><span class="hub-txt"><strong>Guerras / Eventos</strong><small>Guerras de clanes, campeonatos, dojos y eventos especiales.</small></span><span class="hub-num">14 páginas</span></a><a class="hubcard" id="promociones" href="secciones/promociones.html"><span class="dl72-copiar" data-ancla="promociones" role="button" tabindex="0" title="Copiar enlace directo a esta sección" aria-label="Copiar enlace directo a esta sección">🔗</span><img class="hub-ico" src="assets/ticket.webp" alt=""><span class="hub-txt"><strong>Promociones</strong><small>Promociones, duendes y recompensas del juego.</small></span><span class="hub-num">2 páginas</span></a></div></section><section class="accesos" aria-label="Más consultadas: lo más buscado de la guía">
+<p class="accesos-tit">🔥 Más consultadas · Lo más buscado</p>
+<div class="accesos-grid">
+<a class="acceso" href="paginas/141-leveo.html"><img src="img/mini-indice/141-leveo.webp" alt="">Leveo de dinos</a>
+<a class="acceso" href="paginas/176-crea-tu-propio-entrenamiento.html"><img src="img/mini-indice/176-crea-tu-propio-entrenamiento.webp" alt="">Crea tu entrenamiento</a>
+<a class="acceso" href="paginas/178-entrenamientos-de-fans.html"><img src="img/mini-indice/178-entrenamientos-de-fans.webp" alt="">Entrenamientos de fans</a>
+<a class="acceso" href="secciones/competencias-arboles.html"><img src="assets/elements.webp" alt="">Árboles de competencias</a>
+<a class="acceso" href="secciones/mapas.html"><img src="assets/move.webp" alt="">Mapas</a>
+<a class="acceso" href="paginas/106-tiendas.html"><img src="img/mini-indice/106-tiendas.webp" alt="">Tiendas</a>
+<a class="acceso" href="paginas/028-ingredientes.html"><img src="img/mini-indice/028-ingredientes.webp" alt="">Ingredientes</a>
+<a class="acceso" href="paginas/020-enemigos.html"><img src="img/mini-indice/020-enemigos.webp" alt="">Enemigos</a>
+<a class="acceso" href="paginas/134-mejor-raza.html"><img src="img/mini-indice/134-mejor-raza.webp" alt="">Mejor Raza</a>
+<a class="acceso" href="paginas/136-subir-dinos.html"><img src="img/mini-indice/136-subir-dinos.webp" alt="">Subir dinos</a>
+<a class="acceso" href="mapas/07-dinovilla.html"><img src="assets/move.webp" alt="">Dinovilla</a>
+</div>
+</section>
+
+<section class="dl73-hacer" aria-label="Por lo que quieres hacer">
+<p class="dl73-hacer-tit">🎯 Por lo que quieres hacer</p>
+<div class="dl73-hacer-grid">
+<a class="dl73-hacer-card" href="paginas/141-leveo.html"><strong>⬆️ Subir de nivel</strong><small>Leveo de dinos: la ruta del nivel 1 al 70, con dónde entrenar en cada etapa.</small></a>
+<a class="dl73-hacer-card" href="paginas/135-mejor-recoleccion.html"><strong>🌾 Farmear</strong><small>Mejor Recolección: dónde y cómo conseguir ingredientes y recursos sin dar vueltas.</small></a>
+<a class="dl73-hacer-card" href="paginas/181-dojos.html"><strong>⚔️ Competir</strong><small>Dojos: desafíos diarios, reputación y mérito para medir a tus dinos contra otros.</small></a>
+<a class="dl73-hacer-card" href="paginas/130-soy-nuevo.html"><strong>🌱 Empezar de cero</strong><small>Soy Nuevo: tus primeros pasos en Dinoland, explicados sin perderte.</small></a>
+</div>
+</section>
+<section class="dl87-aviso" aria-label="Novedad: boomer y chuck coloreados y códigos sombra originales">
+  <div class="dl87-aviso-in">
+    <span class="dl87-aviso-tag">✨ ¡NOVEDAD!</span>
+    <p><b>boomer y chuck ya tienen color, y los dinos sombra enseñan sus códigos.</b> Los dos personajes sin identificar eran máscaras sin color en los archivos de Motion Twin; la guía los ha coloreado como creación nueva, rotulado en sus fichas y con la máscara original enlazada como referencia. Y Enemigos recoge los 15 códigos <i>gfx</i> originales de los dinos sombra, tal cual constan en los datos de Motion Twin.</p>
+    <a class="dl87-aviso-btn" href="paginas/035-personajes.html">Ver a boomer y chuck</a>
+    <a class="dl87-aviso-btn alt" href="paginas/183-registro-de-cambios.html">Qué hay de nuevo (v125)</a>
+  </div>
+</section>
+<section class="vitrina" aria-label="Destacados de la guía">
+<div class="vitrina-marco">
+<div class="vitrina-escena" id="vitrina-escena">
+<a class="vitrina-slide on" href="paginas/144-entrenamiento-dinos.html"><img src="assets/wanwan.png" alt="Wanwan"><span class="vitrina-txt"><strong>Entrena a tu dino</strong><small>Papeles, métodos y porcentajes para subirlo de nivel con cabeza.</small></span></a>
+<a class="vitrina-slide" href="paginas/177-congelar-dinos.html"><img class="pixel" src="assets/mini/congel.webp" alt="Dino congelado"><span class="vitrina-txt"><strong>Congelar dinos</strong><small>Qué necesitas y el paso a paso para congelar y descongelar.</small></span></a>
+<a class="vitrina-slide" href="paginas/181-dojos.html"><img src="assets/fight.webp" alt="Escenario de combate"><span class="vitrina-txt"><strong>Dojos</strong><small>Desafíos diarios, reputación y mérito: el sistema completo.</small></span></a>
+<a class="vitrina-slide" href="paginas/176-crea-tu-propio-entrenamiento.html"><img src="assets/gorilloz.png" alt="Gorilos"><span class="vitrina-txt"><strong>Crea tu propio entrenamiento</strong><small>Arma la build de tu dino competencia a competencia y guárdala.</small></span></a>
+<a class="vitrina-slide" href="paginas/182-seguir-grupo.html"><img src="assets/sirain.png" alt="Sirain"><span class="vitrina-txt"><strong>Seguir a un dino</strong><small>El grupo al detalle: requisitos, movimiento y combate en grupo.</small></span></a>
+</div>
+<div class="vitrina-puntos" id="vitrina-puntos" role="tablist" aria-label="Cambiar destacado"></div>
+</div>
+</section>
+<details class="dl79-mapa"><summary>🗺️ Mapa de Dinoland <span class="dl91-ver">— toca para ver el mapa ▾</span></summary><a href="secciones/mapas.html"><img src="assets/mapa-dinoland-dinolegado.webp" alt="Mapa de Dinoland: las zonas del juego reunidas en un solo mapa, edición DinoLegado"></a><p>Las zonas de Dinoland tal y como se ven en el juego, reunidas en un solo mapa y etiquetadas en español. Toca el mapa para ir a la sección de Mapas y ver cada zona en detalle.</p></details><div class="dl95-notas"><p class="intro">Toda la información de <strong>Dino Archivos</strong>, la guía creada por <strong>Ficachi</strong> en 2010, adaptada al estilo de DinoLegado: mismos datos, mismos iconos del juego, en una página rápida. Toca cualquier tarjeta y abre su página guardada aquí mismo.</p><p class="dl72-aviso-portada" role="note">📜 <b>Aviso:</b> El Grimorio Perdido del Venerable conserva el contenido original de <b>Dino Archivos</b>, creado por Ficachi entre 2010 y 2014. Algunos datos pueden diferir del juego actual de DinoRPG. · <a href="paginas/183-registro-de-cambios.html">Registro de cambios</a></p>
+</div></div></main>
+<style id="dl95-css">
+/* v95 — Portada reestructurada: una sola columna centrada, estilo claro
+   tipo DinoRPG clásico. La portada enlaza; el detalle vive en las
+   páginas de sección. */
+.dl95-wrap{max-width:1020px;margin:0 auto}
+.dl95-main{display:flex;flex-direction:column;gap:20px;padding:20px 22px 26px}
+.dl95-main>section,.dl95-main>details{margin:0!important}
+/* Buscador protagonista */
+.dl95-busca{display:flex;flex-direction:column;align-items:center;gap:10px}
+.dl95-busca .search.protagonista{margin:0;width:100%;max-width:660px}
+.dl95-busca .dl73-filtros{justify-content:center;margin:0}
+.dl95-busca .resultados{width:100%;margin:0}
+/* Fila corta de accesos rápidos: 6 destinos */
+.dl95-rapidos{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.dl95-rapidos .dl82-jugar-card{margin:0;flex:1 1 190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;padding:10px 12px;min-height:78px}
+.dl95-rapidos .dl92-juego-logo{height:34px;width:auto}
+.dl95-rapidos .dl92-juego-cta{font-size:16.5px}
+.dl95-rapidos .dl82-jugar-sub{font-size:12px}
+.dl95-rapidos .dl82-jugar-tit{display:flex;align-items:center;gap:8px;font-size:16.5px}
+.dl95-disc-ico{width:26px;height:26px;flex:none}
+.dl95-q{flex:1 1 104px;display:flex;align-items:center;justify-content:center;gap:7px;min-height:78px;padding:10px 8px;border:2px solid #8a5a1e;border-bottom:5px solid #8a5a1e;border-radius:14px;background:linear-gradient(180deg,#fdf3d8,#f7e3b0);color:#6B3A1F;font-weight:800;text-decoration:none;font-size:15px;box-shadow:inset 0 0 0 2px #ffe9b0,0 6px 14px rgba(107,58,18,.18)}
+.dl95-q:hover{background:linear-gradient(180deg,#fff3cf,#f9e7ae)}
+.dl95-q-ico{font-size:19px}
+html[data-tema="oscuro"] .dl95-q{background:linear-gradient(180deg,#42300f,#32230c);color:#ffe9a8;border-color:#b0822f;box-shadow:inset 0 0 0 2px rgba(255,233,168,.25),0 6px 14px rgba(0,0,0,.4)}
+/* Empieza aquí, compacto */
+.dl95-main .empieza{padding:14px 16px}
+.dl95-main .empieza-tit{font-size:22px;margin-bottom:10px}
+.dl95-main .empieza-card{padding:11px 12px}
+.dl95-main .empieza-card strong{font-size:16px}
+.dl95-main .empieza-card small{font-size:12.5px}
+.dl95-main .glosario{margin-top:10px}
+/* Secciones: visibles y en tarjetas simples */
+html body .dl95-main .hubs{display:block}
+.dl95-main .hubs-tit{font-size:25px;margin:2px 0 12px}
+.dl95-main .hubcard{padding:12px 92px 12px 12px;gap:10px;align-items:center}
+.dl95-main .hub-ico{width:38px;height:38px}
+.dl95-main .hub-txt strong{font-size:16.5px}
+.dl95-main .hub-txt small{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:900px){.dl95-main .hubgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.dl95-main .hubgrid{grid-template-columns:1fr}.dl95-main .hub-txt small{-webkit-line-clamp:2}}
+/* Más consultadas: pastillas compactas */
+.dl95-main .accesos-tit{font-size:19px;margin:0 0 2px}
+.dl95-main .accesos-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dl95-main .acceso{padding:8px 10px;font-size:14px;gap:8px}
+.dl95-main .acceso img{width:26px;height:26px}
+@media (max-width:700px){.dl95-main .accesos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Por lo que quieres hacer: tarjetas bajas */
+.dl95-main .dl73-hacer-tit{font-size:20px}
+.dl95-main .dl73-hacer-card{padding:10px 12px}
+.dl95-main .dl73-hacer-card small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:900px){.dl95-main .dl73-hacer-grid{grid-template-columns:1fr 1fr}}
+/* Novedad: banda fina */
+.dl95-main .dl87-aviso{margin:0;padding:0;max-width:none}
+.dl95-main .dl87-aviso-in{padding:9px 13px;gap:8px 10px}
+.dl95-main .dl87-aviso-in p{font-size:13.5px}
+.dl95-main .dl87-aviso-btn{padding:6px 12px;font-size:12.5px}
+/* Vitrina: más baja */
+.dl95-main .vitrina-marco{padding:10px}
+.dl95-main .vitrina-slide img{width:82px;height:82px}
+.dl95-main .vitrina-slide img.pixel{width:74px;height:74px}
+/* Notas al pie de la portada: letra pequeña */
+.dl95-notas{border-top:2px dashed #c9a45c;padding-top:12px;font-size:13.5px;line-height:1.5;color:#6b543a}
+.dl95-notas .intro{margin:0 0 8px}
+.dl95-notas .dl72-aviso-portada{margin:0}
+html[data-tema="oscuro"] .dl95-notas{color:#d8c491;border-top-color:#8a6a2f}
+@media (min-width:641px){
+  .dl95-rapidos .dl82-jugar-sub{display:none}
+  .dl95-rapidos .dl92-juego-logo{margin-bottom:4px}
+}
+@media (max-width:640px){
+  .dl95-main{padding:14px 12px 20px;gap:16px}
+  .dl95-rapidos .dl82-jugar-card{flex:1 1 100%}
+  .dl95-q{flex:1 1 40%;min-height:56px}
+  .dl95-rapidos .dl82-jugar-card{min-height:64px}
+}
+</style>
+<footer>
+<div class="creditos">
+<div class="credito"><h3>Origen</h3><p>Basada en <strong>Dino Archivos</strong>, la guía creada por <strong>Ficachi</strong> en 2010 y preservada aquí completa, en su orden original.</p></div>
+<div class="credito"><h3>Proyecto de fans</h3><p><strong>DinoRPG</strong> es obra de <strong>Motion Twin</strong>. Esta es una guía de fans <strong>no oficial</strong>, sin fines de lucro y sin afiliación con Motion Twin.</p></div>
+<div class="credito"><h3>Fuentes consultadas</h3><p>Guía de Rianon · Infos DinoRPG · Fandom en español e inglés · Twinpedia · Guía MT, además del archivo original de Ficachi.</p></div>
+</div>
+<p><strong>Créditos y origen.</strong> Dino Archivos fue creado por <strong>Ficachi</strong> el 4 de agosto de 2010 y dejó de actualizarse en mayo de 2014. El Grimorio Perdido del Venerable es un proyecto de preservación de la comunidad, sin fines comerciales, que respeta el orden y el contenido original. Cada enlace abre su página guardada dentro del Grimorio, para que cargue rápido sin depender del archivo externo. También Infiltración abre su copia guardada dentro del sitio, recuperada de la guía de Rianon. DinoRPG es obra de Motion Twin; este sitio no es oficial ni está afiliado a Motion Twin.</p><p class="dl-creditos-preservacion">Guía de DinoRPG · Proyecto de fans, sin fines de lucro<br>Preservación, reconstrucción y mantenimiento: Derrck, con la asistencia de Titi.</p>
+<p>Original: <a href="https://web.archive.org/web/20230130185108/https://sites.google.com/site/dinoarchivos/" target="_blank" rel="noopener">Dino Archivos archivado</a></p>
+<p class="dl67-rev">Última revisión del proyecto: 14 de diciembre de 2026.</p><p class="dl72-aviso">Contenido original de <b>Dino Archivos</b> (Ficachi, 2010–2014): algunos datos pueden diferir del juego actual. · <a href="paginas/183-registro-de-cambios.html">Registro de cambios</a></p></footer>
+<div class="acantilados" aria-hidden="true"><span class="acant-lejos"></span><span class="acant-cerca"></span></div>
+<script>
+(function(){
+  // Menú desplegable de la barra superior
+  var btn=document.getElementById('menu-btn'),panel=document.getElementById('menu-panel');
+  if(btn&&panel){
+    function cerrar(){panel.hidden=true;btn.setAttribute('aria-expanded','false');}
+    btn.addEventListener('click',function(e){e.stopPropagation();var abierto=panel.hidden;panel.hidden=!abierto;btn.setAttribute('aria-expanded',String(abierto));});
+    panel.addEventListener('click',function(e){if(e.target.closest('a'))cerrar();});
+    document.addEventListener('click',function(e){if(!panel.hidden&&!panel.contains(e.target)&&e.target!==btn)cerrar();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar();});
+  }
+  // Vitrina de destacados: rota sola cada 12 s
+  var escena=document.getElementById('vitrina-escena');
+  if(escena){
+    var slides=[].slice.call(escena.querySelectorAll('.vitrina-slide'));
+    var caja=document.getElementById('vitrina-puntos'),actual=0,timer=null;
+    var puntos=slides.map(function(_,i){
+      var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Destacado '+(i+1));
+      if(i===0)b.className='on';
+      b.addEventListener('click',function(){ir(i);reiniciar();});
+      caja.appendChild(b);return b;
+    });
+    function ir(i){slides[actual].classList.remove('on');puntos[actual].classList.remove('on');actual=i;slides[actual].classList.add('on');puntos[actual].classList.add('on');}
+    function reiniciar(){if(timer)clearInterval(timer);if(!reduce)timer=setInterval(function(){ir((actual+1)%slides.length);},12000);}
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    escena.addEventListener('mouseenter',function(){if(timer)clearInterval(timer);});
+    escena.addEventListener('mouseleave',reiniciar);
+    reiniciar();
+  }
+})();
+</script>
+<script>
+const DATOS=[{"t": "Bambooz", "h": "paginas/077-bambooz.html", "s": "Búsquedas"}, {"t": "Caushemesh", "h": "paginas/087-caushemesh-busqueda.html", "s": "Búsquedas"}, {"t": ">↳ Belius y Nv+50", "h": "paginas/088-belius-nv50.html", "s": "Búsquedas"}, {"t": "Clínica", "h": "paginas/080-clinica.html", "s": "Búsquedas"}, {"t": "Kabuki", "h": "paginas/075-kabuki.html", "s": "Búsquedas", "a": "raza dino kabuki"}, {"t": "Magnetita", "h": "paginas/076-magnetita.html", "s": "Búsquedas"}, {"t": "Mahamuti", "h": "paginas/081-mahamuti.html", "s": "Búsquedas", "a": "raza dino mahamuti"}, {"t": "Misionero", "h": "paginas/079-misionero.html", "s": "Búsquedas"}, {"t": "Nimbao (Búsquedas especiales)", "h": "paginas/083-nimbao-busqueda.html", "s": "Búsquedas"}, {"t": ">↳ Diccionario", "h": "paginas/084-diccionario.html", "s": "Búsquedas"}, {"t": "Diccionario abierto", "h": "paginas/085-dicc-abierto.html", "s": "Búsquedas"}, {"t": "Objetos Perdidos", "h": "paginas/082-objetos-perdidos.html", "s": "Búsquedas"}, {"t": "Perla", "h": "paginas/073-perla.html", "s": "Búsquedas"}, {"t": "Pergamino", "h": "paginas/078-pergamino.html", "s": "Búsquedas", "a": "demonio pergamino del llave cementerio crepusculo tienda demoniaca katatumbas"}, {"t": "Pluma Sideral", "h": "paginas/074-pluma-sideral.html", "s": "Búsquedas"}, {"t": "Renacimiento (nivel 80)", "h": "paginas/166-renacimiento.html", "s": "Búsquedas"}, {"t": "Rey", "h": "paginas/089-rey.html", "s": "Búsquedas"}, {"t": "Roca de Gravedad", "h": "paginas/143-roca-de-gravedad.html", "s": "Búsquedas"}, {"t": "Búsqueda del Smog", "h": "paginas/170-busqueda-smog.html", "s": "Búsquedas"}, {"t": "Taurus", "h": "paginas/072-taurus.html", "s": "Búsquedas"}, {"t": ">↳ Trofeo Quetzu", "h": "paginas/086-trofeo-quetzu.html", "s": "Búsquedas"}, {"t": "Búsqueda del Vagabundo Desafortunado", "h": "paginas/171-busqueda-vagabundo.html", "s": "Búsquedas"}, {"t": "Agua", "h": "paginas/059-agua.html", "s": "Competencias"}, {"t": "Agua +50", "h": "paginas/068-agua-50.html", "s": "Competencias"}, {"t": "Aire", "h": "paginas/058-aire.html", "s": "Competencias"}, {"t": "Aire +50", "h": "paginas/067-aire-50.html", "s": "Competencias"}, {"t": "Fuego", "h": "paginas/060-fuego.html", "s": "Competencias"}, {"t": "Fuego +50", "h": "paginas/069-fuego-50.html", "s": "Competencias"}, {"t": "Madera", "h": "paginas/061-madera.html", "s": "Competencias"}, {"t": "Madera +50", "h": "paginas/070-madera-50.html", "s": "Competencias"}, {"t": "Rayo", "h": "paginas/062-rayo.html", "s": "Competencias"}, {"t": "Rayo +50", "h": "paginas/071-rayo-50.html", "s": "Competencias"}, {"t": "Dobles", "h": "paginas/064-dobles.html", "s": "Competencias"}, {"t": "Esféricas", "h": "paginas/065-esfericas.html", "s": "Competencias"}, {"t": "Invocaciones", "h": "paginas/066-invocaciones.html", "s": "Competencias"}, {"t": "Vacío", "h": "paginas/063-vacio.html", "s": "Competencias"}, {"t": "Clasificación", "h": "paginas/057-clasificacion.html", "s": "Competencias"}, {"t": "Leveo de dinos: ruta de nivel 1 a 70", "h": "paginas/141-leveo.html", "s": "Consejos"}, {"t": "Ruta por etapas para jugadores nuevos", "h": "paginas/184-ruta-por-etapas.html", "s": "Consejos"}, {"t": "Subir dinos del 23 al 30 en Estepas", "h": "paginas/186-subir-estepas-23-30.html", "s": "Consejos"}, {"t": "Subir dinos", "h": "paginas/136-subir-dinos.html", "s": "Consejos"}, {"t": "Trucos", "h": "paginas/129-trucos.html", "s": "Consejos"}, {"t": "Ahorrar o gastar en pociones de Lola", "h": "paginas/180-ahorrar-o-lolas.html", "s": "Consejos"}, {"t": "¿Busco Clan?", "h": "paginas/137-busco-clan.html", "s": "Consejos"}, {"t": "Estructurar Cuenta", "h": "paginas/131-estructurar-cuenta.html", "s": "Consejos"}, {"t": "Forma etérea", "h": "paginas/140-forma-eterea.html", "s": "Consejos"}, {"t": "Invocaciones (análisis)", "h": "paginas/138-invocaciones-analisis.html", "s": "Consejos"}, {"t": "Mejor Raza", "h": "paginas/134-mejor-raza.html", "s": "Consejos"}, {"t": "Mejor Recolección", "h": "paginas/135-mejor-recoleccion.html", "s": "Consejos"}, {"t": "¿Qué Compro?", "h": "paginas/132-que-compro.html", "s": "Consejos"}, {"t": "Recupera Caídas", "h": "paginas/133-recupera-caidas.html", "s": "Consejos"}, {"t": "Soy Nuevo", "h": "paginas/130-soy-nuevo.html", "s": "Consejos"}, {"t": "Entrenamiento dinos: papeles, métodos y porcentajes", "h": "paginas/144-entrenamiento-dinos.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de elementos secundarios: rutas por elemento", "h": "paginas/145-entrenamiento-elementos-secundarios.html", "s": "Entrenamientos"}, {"t": "Crea tu propio entrenamiento: crear entrenamiento a tu medida", "h": "paginas/176-crea-tu-propio-entrenamiento.html", "s": "Entrenamientos"}, {"t": "Entrenamientos de fans: builds creadas por la comunidad", "h": "paginas/178-entrenamientos-de-fans.html", "s": "Entrenamientos"}, {"t": "Entrenamiento", "h": "paginas/139-entrenamiento.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Castivore a nivel 50", "h": "paginas/146-entrenamiento-castivore.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Feros a nivel 50", "h": "paginas/147-entrenamiento-feros.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Gorilos a nivel 50", "h": "paginas/148-entrenamiento-gorilos.html", "s": "Entrenamientos", "a": "gorilloz raza"}, {"t": "Entrenamiento de Hippoclamp a nivel 50", "h": "paginas/149-entrenamiento-hippoclamp.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Kabuki a nivel 50", "h": "paginas/150-entrenamiento-kabuki.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Mahamuti a nivel 50", "h": "paginas/151-entrenamiento-mahamuti.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Moueffe a nivel 50", "h": "paginas/152-entrenamiento-moueffe.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Nubeis a nivel 50", "h": "paginas/153-entrenamiento-nubeis.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Pigmou a nivel 50", "h": "paginas/154-entrenamiento-pigmou.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Planeala a nivel 50", "h": "paginas/155-entrenamiento-planeala.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Polvoron a nivel 50", "h": "paginas/156-entrenamiento-polvoron.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Quetzu a nivel 50", "h": "paginas/157-entrenamiento-quetzu.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Rokky a nivel 50", "h": "paginas/158-entrenamiento-rokky.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Sirain a nivel 50", "h": "paginas/159-entrenamiento-sirain.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Smog a nivel 50", "h": "paginas/165-entrenamiento-smog.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Teroz a nivel 50", "h": "paginas/160-entrenamiento-teroz.html", "s": "Entrenamientos", "a": "pteroz raza"},{"t": "Entrenamiento de Tricerithumps a nivel 50", "h": "paginas/187-entrenamiento-tricerithumps.html", "s": "Entrenamientos", "a": "triceragnon triceratops raza dino"}, {"t": "Entrenamiento de Tufufu a nivel 50", "h": "paginas/161-entrenamiento-tufufu.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Visper a nivel 50", "h": "paginas/164-entrenamiento-visper.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Wanwan a nivel 50", "h": "paginas/162-entrenamiento-wanwan.html", "s": "Entrenamientos"}, {"t": "Entrenamiento de Winks a nivel 50", "h": "paginas/163-entrenamiento-winks.html", "s": "Entrenamientos"}, {"t": "Cavernas", "h": "mapas/03-cavernas.html", "s": "Laberintos"}, {"t": "Cloacas", "h": "mapas/04-cloacas.html", "s": "Laberintos"}, {"t": "Iceberg", "h": "mapas/17-iceberg.html", "s": "Laberintos"}, {"t": "Katatumbas", "h": "mapas/02-katatumbas.html", "s": "Laberintos", "a": "oro laberinto pergamino demonio"}, {"t": "Katatumbas — Nivel 1", "h": "mapas/02b-katatumbas-nivel-1.html", "s": "Laberintos"}, {"t": "Ruinas", "h": "mapas/06-ruinas.html", "s": "Laberintos"}, {"t": "Templo", "h": "mapas/05-templo.html", "s": "Laberintos"}, {"t": "Caushemesh", "h": "mapas/16-caushemesh.html", "s": "Mapas"}, {"t": "Dinovilla", "h": "mapas/07-dinovilla.html", "s": "Mapas"}, {"t": "Estepas", "h": "mapas/13-estepas.html", "s": "Mapas"}, {"t": "Islas Atlanteidas", "h": "mapas/09-islas-atlanteidas.html", "s": "Mapas"}, {"t": "Isla Monstruos", "h": "mapas/14-isla-monstruos.html", "s": "Mapas"}, {"t": "Jungla Grumhel", "h": "mapas/12-jungla-grumhel.html", "s": "Mapas"}, {"t": "Mundo Sombra", "h": "mapas/10-mundo-sombra.html", "s": "Mapas"}, {"t": "Nimbao (Mapas)", "h": "mapas/15-nimbao.html", "s": "Mapas"}, {"t": "Oeste de Dinovilla", "h": "mapas/08-oeste-de-dinovilla.html", "s": "Mapas"}, {"t": "Templo celeste", "h": "mapas/01-templo-celeste.html", "s": "Mapas", "a": "templo celeste mapa rhubarbapapa"}, {"t": "Volcán", "h": "mapas/11-volcan.html", "s": "Mapas"}, {"t": "Al Zeimuera", "h": "paginas/049-al-zeimuera.html", "s": "Misiones"}, {"t": "Amazonas", "h": "paginas/054-amazonas.html", "s": "Misiones"}, {"t": "Ana Tomia", "h": "paginas/048-ana-tomia.html", "s": "Misiones"}, {"t": "Bao Bob", "h": "paginas/042-bao-bob.html", "s": "Misiones"}, {"t": "Broc", "h": "paginas/050-broc.html", "s": "Misiones"}, {"t": "Calaveri", "h": "paginas/038-calaveri.html", "s": "Misiones"}, {"t": "Capitana", "h": "paginas/055-capitana.html", "s": "Misiones"}, {"t": "Búsquedas de Cassandre", "h": "paginas/169-misiones-cassandre.html", "s": "Misiones", "a": "misiones"}, {"t": "Chaman Lacio", "h": "paginas/039-chaman-lacio.html", "s": "Misiones"}, {"t": "Chen 1", "h": "paginas/051-chen1.html", "s": "Misiones"}, {"t": "Chen 2", "h": "paginas/052-chen-2.html", "s": "Misiones"}, {"t": "Dian Korgsey", "h": "paginas/043-dian-korgsey.html", "s": "Misiones"}, {"t": "Guardian", "h": "paginas/045-guardian.html", "s": "Misiones"}, {"t": "Gulom", "h": "paginas/053-gulom.html", "s": "Misiones"}, {"t": "Búsquedas del Profesor Henderson", "h": "paginas/168-misiones-henderson.html", "s": "Misiones", "a": "misiones"}, {"t": "Maestro Elemental", "h": "paginas/040-m-elemental.html", "s": "Misiones"}, {"t": "Merodeador", "h": "paginas/041-merodeador.html", "s": "Misiones"}, {"t": "Nicolas Mulot", "h": "paginas/044-nicolas-mulot.html", "s": "Misiones"}, {"t": "Oficina", "h": "paginas/046-oficina.html", "s": "Misiones"}, {"t": "Papy Jose", "h": "paginas/036-papy-jose.html", "s": "Misiones"}, {"t": "Rhubarbapapa", "h": "paginas/056-rhubarbapapa.html", "s": "Misiones"}, {"t": "Sra. X", "h": "paginas/037-sra-x.html", "s": "Misiones"}, {"t": "Sto. Pepper", "h": "paginas/047-sto-pepper.html", "s": "Misiones"}, {"t": "Búsquedas del Maestro Zénith", "h": "paginas/167-misiones-zenith.html", "s": "Misiones", "a": "misiones"}, {"t": "Preguntas Frecuentes", "h": "paginas/001-preguntas-frecuentes.html", "s": "El juego"}, {"t": "Home", "h": "paginas/002-home.html", "s": "El juego"}, {"t": "Soporte", "h": "paginas/003-soporte.html", "s": "El juego"}, {"t": "Aplicaciones", "h": "paginas/004-aplicaciones.html", "s": "El juego"}, {"t": "Smartphone", "h": "paginas/005-smartphone.html", "s": "El juego"}, {"t": "Pack maestro", "h": "paginas/006-pack-maestro.html", "s": "El juego"}, {"t": "Registro histórico", "h": "paginas/007-reg-historico.html", "s": "El juego"}, {"t": "Ficha de un Dino", "h": "paginas/008-ficha-de-un-dino.html", "s": "El juego"}, {"t": "Terminología", "h": "paginas/009-terminologia.html", "s": "El juego"}, {"t": "Experiencia", "h": "paginas/010-experiencia.html", "s": "El juego"}, {"t": "Edos en Batalla (estados en batalla)", "h": "paginas/011-edos-en-batalla.html", "s": "El juego"}, {"t": "Iniciativa y velocidad", "h": "paginas/172-iniciativa-y-velocidad.html", "s": "El juego"}, {"t": "Descanso y recuperación", "h": "paginas/173-descanso-y-recuperacion.html", "s": "El juego"}, {"t": "Cómo funcionan las competencias", "h": "paginas/174-funcionamiento-competencias.html", "s": "El juego"}, {"t": "Guante de Captura", "h": "paginas/175-guante-de-captura.html", "s": "El juego"}, {"t": "Congelar dinos: paso a paso", "h": "paginas/177-congelar-dinos.html", "s": "El juego"}, {"t": "Distinciones", "h": "paginas/012-distinciones.html", "s": "El juego"}, {"t": "Grupo de Dinos", "h": "paginas/013-grupo-de-dinos.html", "s": "El juego"}, {"t": "Seguir a un dino: el grupo al detalle", "h": "paginas/182-seguir-grupo.html", "s": "El juego"}, {"t": "Mutación (Dinos)", "h": "paginas/014-mutacion-dinos.html", "s": "El juego"}, {"t": "Cirugía estética", "h": "paginas/015-cirugia-estetica.html", "s": "El juego"}, {"t": "Dinos", "h": "paginas/017-dinos.html", "s": "Enciclopedia", "a": "razas wanwan moueffe gorilloz gorilos sirain pteroz teroz hippoclamp mahamuti quetzu feros winks kabuki castivore nubeis pigmou planeala polvoron rokky smog tufufu visper tricerithumps triceragnon demon"}, {"t": ">↳ Dinos raros", "h": "paginas/018-dinos-raros.html", "s": "Enciclopedia"}, {"t": ">↳ Dinos demon", "h": "paginas/019-dinos-demon.html", "s": "Enciclopedia", "a": "demonio demonios razas demon"}, {"t": "Tabla de Bonos Demon", "h": "paginas/016-tabla-bonos-d.html", "s": "Enciclopedia", "a": "demonio bonos demon"}, {"t": "Enemigos", "h": "paginas/020-enemigos.html", "s": "Enciclopedia"}, {"t": ">↳ Enemigos U", "h": "paginas/021-enemigos-u.html", "s": "Enciclopedia"}, {"t": ">↳ Colosos", "h": "paginas/022-colosos.html", "s": "Enciclopedia"}, {"t": "Monstruos difíciles y elementales", "h": "paginas/179-monstruos-dificiles.html", "s": "Enciclopedia"}, {"t": "Objetos de estatus (desbloquean zonas y habilidades)", "h": "paginas/023-obj-estatus.html", "s": "Enciclopedia"}, {"t": "Objetos épicos (objetos épicos)", "h": "paginas/024-obj-epicos.html", "s": "Enciclopedia"}, {"t": "Objetos de inventario", "h": "paginas/027-obj-inventario.html", "s": "Enciclopedia"}, {"t": "Ingredientes", "h": "paginas/028-ingredientes.html", "s": "Enciclopedia"}, {"t": ">↳ Caza (Ingredientes)", "h": "paginas/029-caza.html", "s": "Enciclopedia"}, {"t": ">↳ Fisión", "h": "paginas/030-fision.html", "s": "Enciclopedia"}, {"t": ">↳ Recolección", "h": "paginas/031-recoleccion.html", "s": "Enciclopedia"}, {"t": ">↳ Excavación", "h": "paginas/032-excavacion.html", "s": "Enciclopedia"}, {"t": ">↳ Pesca", "h": "paginas/033-pesca.html", "s": "Enciclopedia"}, {"t": ">↳ Check List", "h": "paginas/034-check-list.html", "s": "Enciclopedia"}, {"t": "Personajes", "h": "paginas/035-personajes.html", "s": "Personajes"}, {"t": "Tiendas", "h": "paginas/106-tiendas.html", "s": "Tiendas"}, {"t": "FuerzaBruta", "h": "paginas/107-fuerzabruta.html", "s": "Tiendas"}, {"t": "Mercader", "h": "paginas/108-mercader.html", "s": "Tiendas"}, {"t": "Mercado", "h": "paginas/109-mercado.html", "s": "Tiendas"}, {"t": "Pantano Pegajoso", "h": "paginas/110-pantano-pegajoso.html", "s": "Tiendas"}, {"t": "Domo Sulaflota", "h": "paginas/111-domo-sulaflota.html", "s": "Tiendas"}, {"t": "CEF (Centro de Entrenamiento de Fosalva)", "h": "paginas/112-cef.html", "s": "Tiendas"}, {"t": "Venerable", "h": "paginas/113-venerable.html", "s": "Tiendas"}, {"t": "Congelar", "h": "paginas/114-congelar.html", "s": "Tiendas"}, {"t": "CineParadino", "h": "paginas/115-cineparadino.html", "s": "Tiendas"}, {"t": "Guerras", "h": "paginas/116-guerras.html", "s": "Guerras / Eventos"}, {"t": ">↳ Mejoras", "h": "paginas/117-mejoras.html", "s": "Guerras / Eventos"}, {"t": ">↳ Acciones heroicas", "h": "paginas/118-a-heroicas.html", "s": "Guerras / Eventos"}, {"t": ">↳ Hechizos", "h": "paginas/119-hechizos.html", "s": "Guerras / Eventos"}, {"t": "Guerra de Mana", "h": "paginas/120-guerra-de-mana.html", "s": "Guerras / Eventos"}, {"t": ">↳ GDC/GDM (Guerras de clanes y de mana)", "h": "paginas/025-gdc-gdm.html", "s": "Guerras / Eventos"}, {"t": "Campeonatos", "h": "paginas/121-campeonatos.html", "s": "Guerras / Eventos"}, {"t": ">↳ CDC (Campeonatos)", "h": "paginas/026-cdc.html", "s": "Guerras / Eventos"}, {"t": "Concurso de Belleza", "h": "paginas/122-c-de-belleza.html", "s": "Guerras / Eventos"}, {"t": "Caza (Guerras / Eventos)", "h": "paginas/123-caza-evento.html", "s": "Guerras / Eventos"}, {"t": "Infiltración", "h": "paginas/142-infiltration.html", "s": "Guerras / Eventos"}, {"t": "Torneo InterDojo", "h": "paginas/125-torneo-interdojo.html", "s": "Guerras / Eventos"}, {"t": "Dojos", "h": "paginas/181-dojos.html", "s": "Guerras / Eventos"}, {"t": ">↳ Clasificar", "h": "paginas/126-clasificar.html", "s": "Guerras / Eventos"}, {"t": "Promociones", "h": "paginas/127-promociones.html", "s": "Promociones"}, {"t": ">↳ Duendes", "h": "paginas/128-duendes.html", "s": "Promociones"}, {"t": "Registro de cambios", "h": "paginas/183-registro-de-cambios.html", "s": "Proyecto DinoLegado"}];
+const q=document.getElementById('q');
+const caja=document.getElementById('resultados'),grid=document.getElementById('res-grid'),
+      tit=document.getElementById('res-tit'),vacio=document.getElementById('res-vacio');
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+
+/* DinoLegado v83 — motor de búsqueda POR PALABRAS (portada y panel 🔍):
+   una página coincide si su texto (título + sección + palabras clave)
+   contiene TODAS las palabras buscadas, en cualquier orden; las palabras
+   vacías (de, la, el…) no se exigen. Orden: 1) frase exacta en el título,
+   2) todas las palabras (primero las del título, luego las que coinciden
+   por sección o palabras clave), 3) si no hay nada, las páginas con al
+   menos una palabra, prefiriendo más palabras y la palabra más larga,
+   para casi nunca dar «0 resultados» con términos que sí existen. */
+var DL83VACIAS={de:1,la:1,el:1,en:1,y:1,con:1,para:1,los:1,las:1,un:1,una:1};
+function DL83BUSCAR(datos,consulta){
+  var frase=norm(consulta).trim().replace(/\s+/g,' ');
+  if(!frase)return [];
+  var pals=frase.split(/[^a-z0-9+]+/).filter(function(p){return !!p;});
+  var sig=pals.filter(function(p){return !DL83VACIAS[p];});
+  if(!sig.length)sig=pals;
+  if(!sig.length)return [];
+  function texto(d){return norm(d.t)+' '+norm(d.s)+' '+(d.a?norm(d.a):'');}
+  function todas(tx){return sig.every(function(p){return tx.indexOf(p)>=0;});}
+  var n1=[],n2=[],n2b=[];
+  datos.forEach(function(d){
+    if(norm(d.t).indexOf(frase)>=0){n1.push(d);return;}
+    if(todas(norm(d.t))){n2.push(d);return;}
+    if(todas(texto(d))){n2b.push(d);}
+  });
+  /* v83: resultados por CONTENIDO completo de la página (índice
+     assets/dl83-contenido.js, cargado solo al buscar): páginas cuyo
+     texto contiene TODAS las palabras buscadas como palabra entera.
+     Van tras los resultados por título; si por título no hay nada,
+     el contenido manda sobre el último recurso de «alguna palabra». */
+  var cont=[],vistos={};
+  n1.concat(n2,n2b).forEach(function(d){vistos[d.h]=1;});
+  var CI=window.DL83_CONTENIDO;
+  if(CI){
+    datos.forEach(function(d){
+      if(vistos[d.h])return;
+      var cw=CI[d.h];
+      if(!cw)return;
+      var acol=' '+cw+' ';
+      if(sig.every(function(p){return acol.indexOf(' '+p+' ')>=0;}))cont.push(d);
+    });
+  }
+  if(n1.length||n2.length||n2b.length)return n1.concat(n2,n2b,cont);
+  if(cont.length)return cont;
+  var parcial=[];
+  datos.forEach(function(d){
+    var tx=texto(d),cuantas=0,larga=0;
+    sig.forEach(function(p){if(tx.indexOf(p)>=0){cuantas++;if(p.length>larga)larga=p.length;}});
+    if(cuantas)parcial.push({d:d,c:cuantas,l:larga});
+  });
+  parcial.sort(function(a,b){return (b.c-a.c)||(b.l-a.l);});
+  return parcial.map(function(x){return x.d;});
+}
+q.addEventListener('input',()=>{
+  const t=norm(q.value.trim());
+  if(!t){caja.hidden=true;grid.innerHTML='';return;}
+  const res=DL83BUSCAR(DATOS,q.value);
+  caja.hidden=false;
+  tit.textContent=res.length?('Resultados para «'+q.value.trim()+'»: '+res.length):'';
+  vacio.hidden=res.length>0;
+  grid.innerHTML=res.map(d=>'<a class="res" href="'+d.h+'"><span class="res-t">'+d.t+'</span><span class="res-s">'+d.s+'</span></a>').join('');
+});
+</script>
+<style id="dl73-css">
+/* DinoLegado v73 — reporte final: menú corto fijo, filtros del buscador por tipo,
+   sección «Por lo que quieres hacer» y tarjetas con su número de páginas. */
+.dl73-quick{display:flex;gap:2px;align-items:center}
+.dl73-quick a{color:#cfeef7;text-decoration:none;font-size:12.5px;font-weight:800;letter-spacing:.6px;padding:5px 9px;border-radius:999px;white-space:nowrap}
+.dl73-quick a:hover{background:rgba(55,200,232,.16);color:#ffe9a8}
+.dl73-quick a.dl73-vertodo{border:1.5px solid #37c8e8;color:#ffe9a8}
+@media(max-width:1023px){
+ .topbar{flex-wrap:wrap}
+ .dl73-quick{order:3;flex-basis:100%;overflow-x:auto;scrollbar-width:none;padding-top:7px}
+ .dl73-quick::-webkit-scrollbar{display:none}
+ .dl73-quick a{font-size:12px;padding:4px 8px}
+}
+.dl73-filtros{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.dl73-fchip{font:800 13.5px Verdana,Geneva,system-ui,sans-serif;background:#fffdf4;color:#8A3B1E;border:2px solid #c9a45c;border-radius:999px;padding:7px 13px;cursor:pointer}
+.dl73-fchip:hover{border-color:#e8a81c;background:#fff6da}
+.dl73-fchip.on{background:linear-gradient(180deg,#7AC70C,#5FA80E);color:#fff;border-color:#4c8a0a}
+html[data-tema="oscuro"] .dl73-fchip{background:#3d2b11;color:#ffe9a8;border-color:#96702c}
+html[data-tema="oscuro"] .dl73-fchip.on{background:linear-gradient(180deg,#7AC70C,#5FA80E);color:#fff;border-color:#4c8a0a}
+.dl73-hacer{margin:18px 0 4px;background:linear-gradient(180deg,#fffdf4,#fdf3d8);border:2px solid #c9a45c;border-bottom:6px solid #e8a81c;border-radius:18px;padding:16px;box-shadow:0 10px 22px rgba(107,58,18,.18)}
+.dl73-hacer-tit{font-family:Georgia,serif;font-variant:small-caps;font-weight:900;font-size:24px;color:#b44a12;margin:0 0 12px}
+.dl73-hacer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.dl73-hacer-card{display:block;background:linear-gradient(180deg,#E86A3A,#C23B1B);color:#FFE9A8;text-decoration:none;border:2px solid #e8a81c;border-radius:14px;padding:14px;box-shadow:inset 0 0 0 2px rgba(255,233,168,.45)}
+.dl73-hacer-card strong{display:block;font-size:16.5px;margin-bottom:5px}
+.dl73-hacer-card small{display:block;font-size:12.5px;line-height:1.4;color:#fff3d6}
+@media(max-width:900px){.dl73-hacer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.dl73-hacer-grid{grid-template-columns:1fr}}
+html[data-tema="oscuro"] .dl73-hacer{background:linear-gradient(180deg,#35250f,#2a1c0a);border-color:#b0822f}
+.hub-num{font-size:11.5px;padding:2px 8px}
+@media(min-width:641px){.hubcard{padding-right:96px}}
+</style>
+<script id="dl73-filtros-js">
+(function(){
+  var TIPO='todo';
+  var ETIQ={todo:'Todo',dinos:'Dinos',objetos:'Objetos',mapas:'Mapas',misiones:'Búsquedas',competencias:'Competencias',personajes:'Personajes'};
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  function tipoDe(d){
+    var t=norm(d.t).replace(/^>\s*/,'').replace(/^\u21b3\s*/,''), s=d.s;
+    if(s==='Mapas'||s==='Laberintos')return 'mapas';
+    if(s==='Competencias')return 'competencias';
+    if(s==='Personajes')return 'personajes';
+    if(s==='Misiones')return 'misiones';
+    if(s==='B\u00fasquedas')return 'misiones';
+    if(s==='Enciclopedia'){
+      if(/dinos/.test(t))return 'dinos';
+      if(/objetos|ingredientes|caza|fision|recoleccion|excavacion|pesca|check list|bonos/.test(t))return 'objetos';
+      return null;
+    }
+    if(s==='Entrenamientos')return 'dinos';
+    if(s==='Consejos')return /leveo|subir|raza|ruta por etapas/.test(t)?'dinos':null;
+    if(s==='El juego')return /ficha de un dino/.test(t)?'dinos':null;
+    return null;
+  }
+  window.DL73F={tipo:'todo',tipoDe:tipoDe};
+  var q=document.getElementById('q'),caja=document.getElementById('resultados'),
+      grid=document.getElementById('res-grid'),tit=document.getElementById('res-tit'),
+      vacio=document.getElementById('res-vacio');
+  if(!q||!caja||!grid)return;
+  function pintar(){
+    var t=norm(q.value.trim());
+    if(!t&&TIPO==='todo'){caja.hidden=true;grid.innerHTML='';return;}
+    var base=DATOS;
+    if(TIPO!=='todo')base=DATOS.filter(function(d){return tipoDe(d)===TIPO;});
+    var res=!t?base:DL83BUSCAR(base,q.value);
+    caja.hidden=false;
+    tit.textContent=res.length?((t?('Resultados para \u00ab'+q.value.trim()+'\u00bb'):('P\u00e1ginas de '+ETIQ[TIPO]))+' \u00b7 '+res.length):'';
+    vacio.hidden=res.length>0;
+    if(!res.length)vacio.textContent='Sin resultados en '+ETIQ[TIPO]+': prueba con otra palabra o cambia el filtro de tipo.';
+    grid.innerHTML=res.map(function(d){return '<a class="res" href="'+d.h+'"><span class="res-t">'+d.t+'</span><span class="res-s">'+d.s+'</span></a>';}).join('');
+  }
+  q.addEventListener('input',pintar);
+  var chips=[].slice.call(document.querySelectorAll('.dl73-fchip'));
+  function activar(tipo){
+    TIPO=tipo;window.DL73F.tipo=tipo;
+    chips.forEach(function(c){
+      var on=c.getAttribute('data-tipo')===tipo;
+      c.classList.toggle('on',on);c.setAttribute('aria-pressed',String(on));
+    });
+    pintar();
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){activar(c.getAttribute('data-tipo'));});});
+  /* v83: el índice de contenido (assets/dl83-contenido.js, ~250 KB) se
+     carga SOLO cuando el visitante empieza a buscar; la portada normal
+     no lo descarga. Al llegar, se repinta con resultados de contenido. */
+  var dl83ContCargando=false;
+  function dl83CargarContenido(){
+    if(window.DL83_CONTENIDO||dl83ContCargando)return;
+    dl83ContCargando=true;
+    var sc=document.createElement('script');
+    sc.src='assets/dl83-contenido.js';
+    sc.onload=function(){pintar();};
+    sc.onerror=function(){dl83ContCargando=false;};
+    document.head.appendChild(sc);
+  }
+  q.addEventListener('focus',dl83CargarContenido);
+  q.addEventListener('input',dl83CargarContenido);
+  try{
+    var p=new URLSearchParams(location.search),tq=p.get('q');
+    /* v83: el filtro arranca SIEMPRE en «Todo». Se ignora cualquier tipo
+       preseleccionado por la URL: el buscador incrustado en el juego
+       oficial abría con un chip activo y eso anulaba los resultados. */
+    /* v84: la vía ?q= (la que usa el juego incrustado) ejecuta la MISMA
+       búsqueda completa que al teclear: se pide también el índice de
+       contenido de carga perezosa, y al llegar se repinta con todos los
+       resultados (antes ?q= buscaba solo en títulos: 1 resultado contra
+       9 al teclear la misma consulta). */
+    if(tq){q.value=tq;pintar();dl83CargarContenido();}
+  }catch(e){}
+})();
+</script>
+<link rel="stylesheet" href="assets/dl-fase1/bloque-2f90a9ee.css">
+<button id="buzon-btn" type="button">✉️ Buzón de quejas o sugerencias</button>
+<div id="buzon-modal" role="dialog" aria-modal="true" aria-labelledby="buzon-titulo">
+ <div id="buzon-card">
+  <h2 id="buzon-titulo">Buzón de quejas o sugerencias</h2>
+  <p>¿Viste un error o tienes una idea para la guía? Escríbelo aquí y se abrirá tu correo listo para enviarlo.</p>
+  <label for="buzon-nombre">Tu nombre</label>
+  <input id="buzon-nombre" type="text" autocomplete="name" placeholder="Nombre">
+  <label for="buzon-pagina">Página o sección</label>
+  <input id="buzon-pagina" type="text">
+  <label for="buzon-texto">Corrección o sugerencia</label>
+  <textarea id="buzon-texto" rows="4" placeholder="Cuéntanos qué hay que corregir o mejorar"></textarea>
+  <button id="buzon-send" type="button">Enviar por correo</button>
+  <button id="buzon-close" type="button">Cancelar</button>
+ </div>
+</div>
+<script src="assets/dl-fase1/bloque-9e4d6b4d.js"></script>
+
+<link rel="stylesheet" href="assets/dl-fase1/bloque-fcf26ac5.css">
+<style>
+/* DinoLegado v23 - presentacion estilo DinoLegado (dinolegado.com): paneles pergamino
+   con filete dorado y botones placa naranja con doble borde dorado/crema.
+   Solo sombras, filetes y bordes; no cambia contenido, enlaces ni estructura. */
+.panel{box-shadow:0 10px 22px rgba(107,58,18,.16), inset 0 0 0 2px rgba(245,196,81,.38), inset 0 0 0 5px rgba(227,201,143,.35)}
+.back{box-shadow:inset 0 0 0 2px rgba(255,233,168,.55), 0 2px 0 #7a2e0e}
+.links a img.mini-dino{width:34px;height:34px;object-fit:contain;flex:none;border-radius:6px}
+@media (max-width:640px){.links a.item-dino{flex-direction:column;justify-content:center;text-align:center;gap:6px}}
+</style>
+<style id="portada-v61">
+/* ===== Portada v61: accesos rápidos + índice compacto ===== */
+/* --- Acceso fácil: lo más buscado --- */
+.accesos{margin-top:18px}
+.accesos-tit{font-family:Georgia,serif;font-variant:small-caps;font-weight:800;font-size:19px;letter-spacing:1px;color:#C85A17;text-align:center;margin:0;text-shadow:0 1px 0 #ffe9b0}
+.accesos-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:10px}
+.acceso{display:flex;align-items:center;min-width:0;gap:10px;background:linear-gradient(180deg,#fdf3d8,#f7e3b0);border:2px solid #8a5a1e;box-shadow:inset 0 0 0 2px #ffe9b0,0 6px 14px rgba(107,58,18,.22);border-radius:12px;padding:11px 12px;color:#6B3A1F;font-family:Georgia,serif;font-variant:small-caps;font-weight:800;font-size:16.5px;line-height:1.15}
+.acceso img{width:34px;height:34px;object-fit:contain;flex:none}
+.acceso:hover,.acceso:active{background:linear-gradient(180deg,#E86A3A,#C23B1B);color:#FFE9A8}
+/* --- Índice compacto: miniatura y título en una línea, filas bajas --- */
+.panel .links{gap:7px}
+.panel .links a{padding:8px 10px;min-height:40px;border-radius:10px;font-size:14.5px;line-height:1.25;word-break:normal}
+.panel .links a.item-dino{flex-direction:row;justify-content:flex-start;text-align:left;gap:8px}
+.panel .links a img.mini-dino{width:27px;height:27px}
+.panel .links a img.icono{width:22px;height:22px}
+.panel{padding:5px 9px 12px;margin-top:14px}
+.panel h2{font-size:25px;margin:10px 0 9px;padding-bottom:6px}
+.panel h2 .icono-sec{width:28px;height:28px}
+@media (max-width:1023px){
+  .accesos-grid{grid-template-columns:repeat(2,1fr)}
+  .panel h2{font-size:21px}
+}
+@media (max-width:640px){
+  .acceso{font-size:15.5px;padding:10px;gap:8px}
+  .acceso img{width:30px;height:30px}
+  .accesos-tit{font-size:17px}
+  .panel .links{gap:6px}
+  .panel .links a{padding:7px;min-height:38px;font-size:13px}
+  .panel .links a.item-dino{gap:6px}
+  .panel .links a img.mini-dino{width:24px;height:24px}
+  .panel h2{font-size:19px}
+}
+</style>
+<script>
+(function(){
+var API='https://dinolegado-visitas.tooniiaviila.workers.dev';
+var numEl=document.getElementById('contador-num');
+var cajaEl=document.getElementById('contador-visitas');
+var tarjeta=document.getElementById('contador-paises');
+var envoltorio=document.getElementById('contador-wrap');
+var NOMBRES={MX:'México',FR:'Francia',ES:'España',AR:'Argentina',CO:'Colombia',CL:'Chile',PE:'Perú',VE:'Venezuela',EC:'Ecuador',US:'Estados Unidos',CA:'Canadá',BR:'Brasil',DE:'Alemania',IT:'Italia',PT:'Portugal',GB:'Reino Unido',BE:'Bélgica',CH:'Suiza',NL:'Países Bajos',UY:'Uruguay',PY:'Paraguay',BO:'Bolivia',GT:'Guatemala',CU:'Cuba',DO:'República Dominicana',CR:'Costa Rica',PA:'Panamá',SV:'El Salvador',HN:'Honduras',NI:'Nicaragua'};
+function bandera(cc){
+  if(!/^[A-Z]{2}$/.test(cc)||cc==='XX')return '🌐';
+  return String.fromCodePoint(127462+cc.charCodeAt(0)-65,127462+cc.charCodeAt(1)-65);
+}
+function pintarPaises(paises){
+  var claves=Object.keys(paises||{}).filter(function(c){return typeof paises[c]==='number'&&paises[c]>0;});
+  if(!claves.length){tarjeta.innerHTML='<span class="cp-vacio">Aún sin países registrados</span>';return;}
+  claves.sort(function(a,b){return paises[b]-paises[a];});
+  var html='<span class="cp-tit">Visitas por país</span>';
+  var tope=Math.min(claves.length,10);
+  for(var i=0;i<tope;i++){
+    var c=claves[i];
+    html+='<span class="cp-fila"><span class="cp-pais">'+bandera(c)+' '+(NOMBRES[c]||c)+'</span><span class="cp-num">'+paises[c].toLocaleString('es-MX')+'</span></span>';
+  }
+  if(claves.length>10)html+='<span class="cp-otros">… entre otros países</span>';
+  tarjeta.innerHTML=html;
+}
+function mostrar(total,paises){
+  if(typeof total==='number'&&isFinite(total))numEl.textContent=total.toLocaleString('es-MX');
+  if(paises)pintarPaises(paises);
+}
+function guardar(total,paises){
+  try{
+    if(typeof total==='number')localStorage.setItem('dl_visitas_total',String(total));
+    if(paises)localStorage.setItem('dl_visitas_paises',JSON.stringify(paises));
+  }catch(e){}
+}
+function respaldo(){
+  var total=61,paises=null;
+  try{
+    var g=parseInt(localStorage.getItem('dl_visitas_total'),10);
+    if(!isNaN(g))total=g;
+    var gp=localStorage.getItem('dl_visitas_paises');
+    if(gp)paises=JSON.parse(gp);
+  }catch(e){}
+  mostrar(total,paises);
+}
+respaldo();
+var registrada=false;
+try{registrada=!!sessionStorage.getItem('dl_visita_registrada');}catch(e){}
+var peticion=registrada?fetch(API+'/visitas'):fetch(API+'/visita',{method:'POST'});
+peticion.then(function(r){if(!r.ok)throw new Error('servicio');return r.json();}).then(function(d){
+  if(d&&typeof d.total==='number'){
+    mostrar(d.total,d.paises);
+    guardar(d.total,d.paises);
+    if(!registrada){try{sessionStorage.setItem('dl_visita_registrada','1');}catch(e){}}
+  }
+}).catch(function(){});
+function alternar(){envoltorio.classList.toggle('abierto');}
+cajaEl.addEventListener('click',function(e){e.stopPropagation();alternar();});
+cajaEl.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();alternar();}});
+document.addEventListener('click',function(e){if(!envoltorio.contains(e.target))envoltorio.classList.remove('abierto');});
+})();
+</script>
+
+<link id="dl67-css" rel="stylesheet" href="assets/dl-fase1/dl67-css.css">
+<button id="dl67-arriba" type="button" aria-label="Volver arriba">↑ Arriba</button>
+<script id="dl67-js" src="assets/dl-fase1/dl67-js.js"></script>
+
+<link id="dl68-css" rel="stylesheet" href="assets/dl-fase1/dl68-css.css">
+
+<link id="dl72-css" rel="stylesheet" href="assets/dl-fase1/dl72-css.css">
+<style id="dl72-anclas-css">.hubcard .dl72-copiar{position:absolute;top:8px;right:44px;font-size:15px;cursor:pointer;opacity:.75;z-index:2}.hubcard .dl72-copiar:hover{opacity:1}.hubcard.dl72-destino{outline:3px solid #7ac70c;outline-offset:2px}.dl79-opc-links a.dl72-destino{outline:3px solid #7ac70c;outline-offset:2px}</style><script id="dl72-anclas-js">
+(function(){
+ function destino(){var id=(location.hash||'').slice(1);if(!id)return;var el=document.getElementById(id);if(!el||!el.classList.contains('hubcard'))return;if(el.getClientRects().length){el.classList.add('dl72-destino');el.scrollIntoView({block:'center'});return;}var alt=document.querySelector('.dl79-opc-links a[href="'+el.getAttribute('href')+'"]');if(alt){alt.classList.add('dl72-destino');alt.scrollIntoView({block:'center'});}}
+ window.addEventListener('hashchange',destino);destino();
+ document.addEventListener('click',function(e){
+   var b=e.target.closest?e.target.closest('.dl72-copiar'):null;if(!b)return;
+   e.preventDefault();e.stopPropagation();
+   var url=location.origin+location.pathname+'#'+b.getAttribute('data-ancla');
+   function ok(){b.textContent='✅';setTimeout(function(){b.textContent='🔗';},1600);}
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(ok,ok);}else{ok();}
+ },true);
+})();
+</script><style id="dl72-sug-css">
+.search{position:relative}
+#dl72-sug{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fffdf4;border:2px solid #7ac70c;border-radius:14px;box-shadow:0 14px 30px rgba(107,58,18,.3);z-index:700;overflow:hidden;text-align:left}
+#dl72-sug[hidden]{display:none}
+#dl72-sug a{display:flex;justify-content:space-between;gap:10px;padding:11px 16px;color:#4a2f14;font-weight:700;border-bottom:1px solid #f0dfba}
+#dl72-sug a:last-child{border-bottom:0}
+#dl72-sug a:hover,#dl72-sug a:active{background:#ffedb8}
+#dl72-sug .sug-s{font-weight:400;font-size:12px;color:#7a5c33;flex:none}
+.dl72-aviso-portada{max-width:680px;margin:14px auto 0;background:#fff3d6;border:1.5px dashed #c85a17;border-radius:12px;padding:10px 14px;color:#7a2e0e;font-size:13.5px;line-height:1.55;text-align:center}
+.dl72-aviso-portada a{color:#8a3b1e;font-weight:800}
+.empieza-card.dl72-ruta{margin-top:12px;text-align:center}
+</style><script id="dl72-sug-js">
+(function(){
+ var q=document.getElementById('q');if(!q||typeof DATOS==='undefined')return;
+ var caja=document.createElement('div');caja.id='dl72-sug';caja.hidden=true;caja.setAttribute('role','listbox');
+ q.parentNode.appendChild(caja);
+ function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+ q.addEventListener('input',function(){
+   var t=norm(q.value.trim());
+   if(t.length<2){caja.hidden=true;caja.innerHTML='';return;}
+   var base=DATOS;
+   if(window.DL73F&&window.DL73F.tipo!=='todo')base=DATOS.filter(function(d){return window.DL73F.tipoDe(d)===window.DL73F.tipo;});
+   var res=DL83BUSCAR(base,q.value).slice(0,8);
+   if(!res.length){caja.hidden=true;caja.innerHTML='';return;}
+   caja.innerHTML=res.map(function(d){return '<a href="'+d.h+'"><span>'+d.t.replace(/^>\u21b3 /,'\u21b3 ')+'</span><span class="sug-s">'+d.s+'</span></a>';}).join('');
+   caja.hidden=false;
+ });
+ q.addEventListener('keydown',function(e){if(e.key==='Escape'){caja.hidden=true;}});
+ document.addEventListener('click',function(e){if(!caja.contains(e.target)&&e.target!==q)caja.hidden=true;});
+})();
+</script><link id="dl72-tema-css" rel="stylesheet" href="assets/dl-fase1/dl72-tema-css.css"><script id="dl72-tema-js" src="assets/dl-fase1/dl72-tema-js.js"></script><script id="dl72-pwa-js">if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script><style id="dl75-css">
+/* DinoLegado v75 — logo arriba de todo en la portada y fondo sin dinos inventados */
+.logobanner{background:#fff3d6;text-align:center;padding:18px 12px 12px;line-height:0}
+.logobanner a{display:inline-block;border:0;text-decoration:none}
+.logobanner img{width:min(80vw,420px);height:auto;display:block;margin:0 auto}
+</style>
+<!-- DinoLegado: conteo anónimo de usos de la portada.
+     Solo manda el destino elegido (p. ej. paginas/141-leveo.html) y si salió
+     de un clic normal o de un resultado del buscador. No manda el texto
+     buscado ni ningún dato personal. Un mismo destino cuenta una vez por
+     sesión y tipo, para no inflar el total con idas y vueltas. -->
+<script>
+(function () {
+  var API = 'https://dinolegado-visitas.tooniiaviila.workers.dev/uso';
+  var VALIDA = /^(paginas|secciones|mapas)\/[a-z0-9-]+\.html$/;
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (!a) return;
+    var clave;
+    try {
+      clave = new URL(a.href).pathname.replace(/^\//, '');
+    } catch (e) { return; }
+    if (!VALIDA.test(clave)) return;
+    var tipo = a.closest('#res-grid') ? 'busqueda' : 'clic';
+    try {
+      var marca = 'dl_uso_' + tipo + '_' + clave;
+      if (sessionStorage.getItem(marca)) return;
+      sessionStorage.setItem(marca, '1');
+    } catch (e) { /* sin sessionStorage: se cuenta igual */ }
+    var cuerpo = JSON.stringify({ tipo: tipo, clave: clave });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(API, new Blob([cuerpo], { type: 'text/plain' }));
+    } else {
+      fetch(API, { method: 'POST', body: cuerpo, keepalive: true }).catch(function () {});
+    }
+  }, true);
+})();
+</script>
+<script src="assets/dl77-datos.js"></script><script src="assets/dl-marca.js"></script><script src="assets/dl77-nav.js" data-dl-prefijo=""></script>
+<script src="assets/dl99-flotantes.js"></script>
+</body></html>

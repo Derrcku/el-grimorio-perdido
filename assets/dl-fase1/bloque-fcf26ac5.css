@@ -1,0 +1,48 @@
+
+/* DinoLegado v22 — optimización responsive global (solo proporciones y tamaños;
+   no cambia contenido, enlaces, orden ni el diseño Modelo 3).
+   Sistema: móvil <=640px · tablet 641-1023px · escritorio >=1024px.
+   Contenedor único para índice, internas, árboles y mapas. */
+img,video,iframe{max-width:100%}
+html{-webkit-text-size-adjust:100%}
+body{padding-bottom:78px}
+.wrap{margin-left:auto;margin-right:auto}
+.panel .tblwrap{max-width:100%}
+.search input{font-size:16px}
+.arbol12-chip{min-height:40px}
+/* Buzón compacto y seguro: una sola línea, no tapa el contenido como antes
+   (267x68px en móvil) y el body deja espacio al final de la página. */
+#buzon-btn{left:12px;bottom:12px;max-width:min(80vw,292px);min-height:40px;padding:9px 13px;font-size:13.5px;line-height:1.2;border-radius:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#buzon-modal{overflow-y:auto}
+#buzon-card{margin:6vh auto}
+/* Escritorio */
+@media (min-width:1024px){
+  .wrap{max-width:1120px;padding-left:24px;padding-right:24px}
+  footer{max-width:1120px;padding-left:24px;padding-right:24px}
+  h1{font-size:33px}
+  .panel{font-size:16.5px}
+  .hero{height:430px}
+}
+/* Tablet */
+@media (min-width:641px) and (max-width:1023px){
+  .wrap{max-width:860px;padding-left:20px;padding-right:20px}
+  footer{max-width:860px;padding-left:20px;padding-right:20px}
+  h1{font-size:28px}
+  .panel h2{font-size:22px}
+  .hero{height:350px}
+  .logo{font-size:28px}
+}
+/* Móvil */
+@media (max-width:640px){
+  .wrap{max-width:100%;padding-left:12px;padding-right:12px}
+  h1{font-size:24px;line-height:1.2}
+  .panel{font-size:15px}
+  .panel h2{font-size:20px}
+  .logo{font-size:clamp(23px,6.4vw,28px)}
+  .hero{height:290px}
+  .hero .txt{bottom:40px}
+  .tabs{margin-left:-12px;margin-right:-12px;padding-left:12px;padding-right:12px}
+  .arbol12-chip{min-height:40px}
+  .navarboles19 .na19-fila .na19-item{width:40px;height:40px}
+  #buzon-btn{font-size:13px;max-width:78vw}
+}

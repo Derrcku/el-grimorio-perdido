@@ -1,0 +1,1256 @@
+DinoLegado — Dino Archivos preservado
+=====================================
+
+Qué es esto
+-----------
+DinoLegado preserva Dino Archivos, el sitio no oficial de DinoRPG creado
+por Ficachi el 4 de agosto de 2010 (dejó de actualizarse en mayo de 2014).
+Se respeta el orden original del menú: 140 enlaces, mismas secciones.
+Los enlaces abren las páginas originales preservadas en el archivo de la
+web (Wayback Machine, captura del 30 de enero de 2023).
+
+Contenido del paquete
+---------------------
+- index.html : la página de DinoLegado, lista para subir a Cloudflare Pages
+  como proyecto "dinolegado" (dinolegado.pages.dev). Incluye buscador y
+  diseño para teléfono.
+- mapas/ : las 16 páginas de Mapas descargadas en PDF, más el mapa
+  Nivel 1 de Katatumbas. Ojo: en los laberintos (Katatumbas, Cavernas,
+  Cloacas, Templo, Ruinas) los mapas por nivel/piso están enlazados
+  dentro de cada página original, no incrustados; se ven desde los
+  enlaces de DinoLegado.
+
+Créditos
+--------
+Autor original de Dino Archivos: Ficachi.
+DinoRPG es obra de Motion Twin. Sitio no oficial, sin fines comerciales,
+sin afiliación con Motion Twin. Proyecto de preservación de la comunidad.
+
+Versión 8 HTML ligero: las 139 páginas convertidas a HTML (sin PDF) para carga rápida en celular. Diseño Modelo 3 tropical moderno.
+
+Versión 75: logo enlazando a la raíz limpia (sin pasar por index.html),
+logo arriba en la portada y fondo de portada nuevo: paisaje de Dinoland
+sin dinos inventados. Service worker v75 sin precarga de index.html.
+
+Versión 94 (sobre la 93): árbol de Invocaciones (pág. 066) con el retrato
+oficial de cada raza como fondo de su casilla, recortado (cover) y
+centrado en el personaje bajo un velo claro; service worker v94.
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 95 (sobre la 94): las builds de Entrenamientos de fans (pág. 178)
+y el resumen del creador (pág. 176) se presentan como la tabla oficial de
+subida de nivel del juego: por elemento, tabla pergamino con su color y
+logo oficiales, encabezado verde «Competencia · Tipo · Niv.», filas con
+logo, nombre y descripción, tipo y nivel, «+1 desbloqueo» entre niveles
+y línea «Desbloquea N competencias adicionales» con mini logos y nombres.
+Nuevo asset assets/dl-compes-datos.js (datos de competencias generados
+desde los árboles de la guía). Service worker v95.
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 95 (sobre la 94): árboles de competencias (págs. 058–071) con el
+estilo de la pantalla oficial de subida de niveles: tabla pergamino con
+las texturas oficiales table_cell.webp y table_header.webp (en
+assets/oficial/), encabezados verdes, bordes y ramas en marrón del juego,
+panel de detalle con logo, línea «Desbloquea N competencias adicionales»
+y botón dorado «Aprender». Se conservan ramas, simulación con contador
+de desbloqueos por Tier, mini logos del árbol original, fondos por
+elemento y los retratos de Invocaciones de la v94. Service worker v95.
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 96: fusión de los tres paquetes «versión 95» anteriores (portada
+clara con logo de Discord, árboles con el estilo oficial y entrenamientos
+con la tabla oficial) en un solo paquete sobre la base 94. Service
+worker v96 (caché dinolegado-v96).
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 97 (sobre la 96): Invocaciones (pág. 066) corregido — el fondo
+de cada casilla es la imagen de la invocación como protagonista, sin
+velo de color: ilustración oficial de la criatura en Reina del panal
+(Visper), Bendición de Hadas (Gorilos) y Hombre Lobo (Castivore), las
+únicas conservadas por la guía original; en las 17 restantes, el
+retrato oficial de la raza a fondo completo. Nombre en banda oscura al
+pie de la casilla; estados por el borde (naranja seleccionada, verde
+tomada), sin colores planos.  Además: se agrega la invocación Big Mama (Tricerithumps, Madera/Fuego, costo 50 de energía, desbloqueo Amuleto rocoso + Amazonía + Invocador, datos verificados contra el clon del juego) al árbol de Invocaciones y al creador; y el creador de entrenamientos (pág. 176) adopta el mismo estilo oficial de subida de niveles (pergamino, Tier verdes, franja de elemento, botón dorado), incluidos los fondos de imagen en su árbol de Invocaciones.Service worker v97.
+Sin desplegar: paquete preparado a petición de Diego.
+
+
+v98 (auditoría independiente sobre la v97 en vivo): árboles 058-071 y creador 176 con el lenguaje de la tabla oficial de builds — fondo del lienzo en pergamino oficial table_cell sobre #e0b785 (fuera fondos temáticos), lomo de elemento de 30px con el icono oficial a 22px (doble color en Dobles), estados inconfundibles (dorado disponible, naranja seleccionada #d96231, verde tomada #79b127 con sello ✓, bloqueada atenuada al 50%), botón APRENDER con la imagen oficial button.webp de 145x28 y texto #ffeb7a, detalle en #710 oficial y su encabezado de 41px, H1 de los árboles legible (#571f04), y página puente 202-glosario -> 084-diccionario. Corrección sistémica de caché: el sw.js de v97 traía un error de sintaxis (cierre de comentario suelto en la cabecera) y el navegador lo rechazaba entero (verificado: «ServiceWorker script evaluation failed» también contra producción); el SW v98 es sintácticamente válido (node --check OK), sirve HTML y JS/CSS red primero (caché solo sin conexión), borra la caché anterior al activarse y las págs. 176/178 referencian los scripts de builds con ?v=98 para saltar copias HTTP viejas. Verificación local del SW v98: registro OK, active=true, caché dinolegado-v98 creada y controlando. Service worker v98. Sin desplegar.
+
+Versión 101 (sobre la 100): invocaciones recolocadas en los árboles base
+según su cadena de requisitos (mapa: página de Invocaciones y dato del
+juego). La Reina del Panal pasa de Rayo a Aire (cuelga de Viento vivo),
+Yggdrasil de Rayo a Madera (de Guardia forestal), la Ballena blanca de
+Rayo a Agua (de Maestro pescador) y Big Mama de Aire a Madera (elementos
+Madera/Fuego; requisitos Amuleto rocoso y Amazonía, de los árboles +50).
+Las demás invocaciones se acercan a su rama dentro de su columna (Fujin
+junto a Disco Vacuum, Djinn y Hades junto a Aliento fétido, Salamandra
+junto a Palma chalum, etc.). Big Mama: corregidos su mini de raza
+(apuntaba a un archivo inexistente) y su efecto según el código del juego
+(vacía la energía de todos en el combate, aturde al grupo oponente y le
+quita Vuelo e Intangible; el texto anterior, copiado de la descripción
+del clon, era incorrecto). Service worker v101.
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 102 (sobre la 101): invocaciones a la altura de su rama y toque
+único en los árboles. (1) Altura: cada invocación de los árboles base
+queda a la misma y que su competencia requisito, con la regla del árbol
+oficial de «entrena tu dino» (primer hijo en la fila del padre, demás
+apilados hacia abajo): 16 de 21 a dy=0; Buddha sube de 580 a 265
+(intercambio con Waikido, hoja de su misma columna saturada), Fujin a 0
+(intercambio con Agujero negro), Tótem ancestral a 486 (intercambio con
+Profesor), Hombre lobo a 397 (intercambio con Ingeniero) y Gólem a 397
+(intercambio con Mercader). Sin mover: Hades (segunda de Aliento
+fétido, apilada bajo Djinn), Hercolubus (requisito en su misma columna,
+justo debajo) y Raijin (hueco libre más cercano a Rayo). Big Mama no
+tiene requisito dentro de Madera. (2) Toque único: en las páginas de
+árbol (058–071) picar la casilla toma la competencia al instante si
+cumple requisitos y la quita si ya estaba (con cascada), igual que en
+el creador (176); el panel de detalle, el contador con costo de Tier y
+el botón de reiniciar se mantienen. Service worker v102.
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 104 (sobre la 103): las competencias ESFÉRICAS dejan de contar
+en el entrenamiento. Regla señalada por Diego: se aprenden usando
+esferas (un ítem del juego), no subiendo de nivel. Cambios: en el
+creador (176) totalTomadas() excluye el árbol «esfericas» y
+desbloqueosArbol('esfericas') = 0, con conteo aparte y nota en el
+contador, el resumen, el texto para copiar y la lista de guardados (el
+dato guardado no cambia); en el simulador del árbol de Esféricas (065,
+componente dl-arbol.js) el contador va aparte con la misma nota; en
+Entrenamientos de fans (178) el total de cada build en vivo excluye las
+esféricas y las anota aparte, y el pie de la tabla de Esféricas de
+dl-vista-build.js dice «se aprenden con esferas, no cuentan en el
+entrenamiento». Además, el logo de Esféricas queda unificado: nuevo
+archivo assets/icon-esfericas.webp (la esfera de remolino azul/dorado
+del árbol de Esféricas) en los 17 sitios que usaban el planeta morado
+viejo (icon-esfericas.svg, eliminado): selector de árboles del creador,
+menús de árboles de las páginas 058–071, hub de Competencias y tablas
+de builds. Service worker v104 (caché dinolegado-v104).
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 104 (2): sin pastillas «Dobles» ni «Invocaciones» en el
+selector del creador. Las 10 competencias dobles se incrustan en la
+fuente única dentro del árbol base de su primer elemento, en Nivel 4,
+colgando de su requisito de ese árbol (el otro requisito y
+«Competencias Dobles» quedan como externos), con intercambios de
+altura con nodos hoja de la misma columna para quedar junto a su
+rama: Burbuja (de Sabio) e Irrompible (de Clon acuoso) en Agua;
+Electrólisis (de Rayo) en Rayo; Maestro elemental (de Combustión),
+Armadura de basalto (de Waikido), Sprint (de Kamikaze) y Vendetta
+(de Venganza) en Fuego; Sobrecarga (de Elasticidad) y Sacudida (de
+Palmas ejecutables) en Aire; Choque (de Estado primario) en Madera.
+Las páginas 064 (Dobles) y 066 (Invocaciones) quedan como consulta
+de la guía, como pidió Diego para el simulador genérico sin raza.
+
+Versión 104 (3): invocaciones ÚNICAS de su raza en el creador. Con
+una raza elegida, invAjena() bloquea la invocación de cualquier otra
+raza (disponible() la excluye; se pinta atenuada con la clase «ajena»
+y su detalle dice qué raza sí puede tomarla); solo la propia (★,
+clase «propia», ya cableada también en el pintarArbol efectivo) se
+puede tomar si cumple su requisito. Al cambiar de raza (o al cargar
+una build), purgarInvocacionesAjenas() quita en cascada la invocación
+ajena que viniera tomada y avisa por el mensaje del creador. Nota de
+una línea bajo el selector explicando ambas reglas. Sin raza elegida
+no se bloquea ninguna (contexto genérico).
+
+Versión 105 (sobre la 104): dinos raros/demonio con imagen única y
+regla de Vacío en el creador. (1) Página 018 «Dinos raros»: galería
+con la imagen verificada de cada dino raro rescatado (33 imágenes
+únicas en assets/raros/, generadas con la librería oficial de
+animaciones de Eternal Twin con el código display exacto de cada
+variante y comprobadas distintas de la raza normal), cada una con su
+ficha breve (obtención y diferencia). Las 3 variantes de accesorio
+del Castivore raro se renderizan idénticas con los datos actuales:
+se integra una sola imagen y se anota. Se agrega la raza especial
+Polvoron y Polvoron raro (ausentes de la guía). Sin integrar lo no
+verificado: Polvoron raro (idéntico al normal: «sin imagen distinta
+verificada») y Teroz/Hippoclamp/Visper raros (no existen). (2) Página
+019 «Dinos demon»: los retratos de la tabla y una galería nueva usan
+los 7 retratos demonio reales, con costo en bonos y competencia
+exclusiva. (3) Vacío: los 16 nodos de raza del árbol llevan raza y
+variante en la fuente única y se añade el índice DL_VACIO_POR_RAZA;
+en el creador cada habilidad básica de Vacío solo la toma el dino de
+su raza y variante exacta (★ propia / ajena atenuada, con purga al
+cambiar de raza o cargar una build) y NO cuenta en el entrenamiento
+ni en desbloqueos (aparte, con su nota, como las esféricas); los
+totales de fans (178 y dl-vista-build) la excluyen igual. Las tres
+universales de Vacío no llevan raza y no cambian. Service worker
+v105 (caché dinolegado-v105).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v106: (1) Fuera la pastilla «Vacío +50» de los 14 selectores de
+árboles (058–071): era un <span> atenuado sin enlace y sin página
+detrás. Contraste con el dato del juego (skillList.ts del clon
+DinoLegado): los id ABCDE con A=6 (Vacío) solo existen con B=1
+(Vanilla, 23 competencias); el árbol Ether/+50 (B=2) existe solo en
+Fuego (14), Madera (19), Agua (16), Rayo (13) y Aire (17). No hay
+página de Vacío +50 en la guía ni entrada en el buscador: nada que
+puentear y ningún enlace roto. (2) El logo de Invocaciones pasa de
+la estrella (icon-invocaciones.svg, eliminado) a la esfera de
+remolino amarillo/azul indicada por Diego: nuevo archivo
+assets/icon-invocaciones.webp (la mejor definición disponible en el
+paquete, la misma esfera oficial de 22×22), sustituido en los 14
+selectores, el mapa de iconos del creador (176), el hub de
+Competencias y dl-vista-build.js. Vacío conserva su elem_void.webp
+y Esféricas su icon-esfericas.webp. Service worker v106 (caché
+dinolegado-v106).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v107: la página 018 «Dinos raros» pone al día su tabla clásica sin
+tocar el texto de Ficachi (2010–2014). Cada fila lleva ahora la
+miniatura verificada de su dino junto al nombre (las mismas imágenes
+de assets/raros/ de la galería de la v105: 24 imágenes en 17 filas)
+y una nota «Juego actual» con el dato verificado de hoy: Gorilos,
+Moueffe, Planeala y Mahamuti raros YA existen (Ficachi: «No existe
+aún»), Quetzu ya es oficial (Ficachi lo dejó pendiente), el Wanwan
+raro hoy tiene huevo propio y también existe el Wanwan bebé raro,
+y el Kabuki raro de Caushemesh muestra su máscara dorada. Sin
+miniatura, por no verificadas: Polvoron raro (con los datos
+actuales sale idéntico al normal, contra la descripción dorada de
+Ficachi) y Teroz/Hippoclamp/Visper (siguen sin existir; Visper ni
+es raza jugable). Fila nueva: Tricerithumps bebé raro, ausente de la
+tabla original. Service worker v107 (caché dinolegado-v107).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v108: la página 127 «Promociones» pone la imagen oficial de cada
+objeto junto a su mención (rescate verificado desde los assets del
+cliente del juego: enum de objetos e ingredientes y localización
+ES; archivos en assets/promociones/, 30 imágenes). En la columna
+Objeto de la tabla: Huevo de la Bruja Lula, Vela de Aniversario
+(el «Ticket de aniversario» de Ficachi, anotado entre paréntesis),
+Petardo mágico, Ticket de navidad y Ticket de amigo. En los
+Detalles, icono junto a cada objeto citado: ticket taque, huevo
+de polvoron, collar (Karat), Devorosa (anotada como su nombre
+actual, Semilla de Devoradora), las 5 energías, oro, los 5
+ingredientes de pesca, texto antiguo y sílex de excavación, las 4
+plantas, los 3 trofeos de caza y Pelinae (con mero, piel y sílex
+en los ingredientes nivel 1 de la Navideña). Sin imagen, por no
+existir una única verificable: el «huevo raro» genérico (cada
+raza tiene su propio huevo raro) y los ingredientes de nimbao
+(sin objeto ni icono propio); una nota breve en la página lo
+explica. Service worker v108 (caché dinolegado-v108).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v109: los nombres de raza quedan en su forma oficial en español,
+auditados contra la localización ES del juego (raceList +
+locales/ES.json del repo Aethry15/DinoLegado). Correcciones: la
+raza especial de Navidad se llama Polvoron en español («Santaz»
+es el nombre en francés/original y queda solo como nota en su
+ficha de la pág. 018); «Triceragnon» (clave interna) pasa a
+Tricerithumps en la tabla y la galería de la pág. 018 y en los
+textos de invocaciones de dl-datos-compes.js; y la competencia
+«Espíritu Gorilloz» pasa a su nombre oficial ES «Espíritu
+Gorilos» en las págs. 147, 148, 151 y 162. Las demás razas ya
+usaban su nombre español (Feros, Gorilos, Nubeis, Planeala,
+Teroz, Rokky, Visper, Tufufu...). Service worker v109 (caché
+dinolegado-v109).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v110: auditoría completa pedida por Diego, verificada con
+pruebas funcionales (clic y conteo reales) sobre el paquete:
+(1) Contadores de Vacío y Esféricas en los simuladores de sus
+propias páginas (058–071): ya no se presentan como
+«Competencias tomadas» del entrenamiento; Vacío muestra
+«Habilidades de Vacío marcadas» con la nota de habilidad básica
+de la raza/variante que no cuenta como niveles (sin costo de
+Tier: sus nodos no pertenecen a ningún Nivel) y Esféricas
+conserva su contador aparte con su nota. En los demás árboles
+no hay nodos de Vacío/Esféricas incrustados (verificado en la
+fuente única). (2) Invocaciones en TODOS los árboles donde se
+toma alguna de sus previas: 23 casillas-copia añadidas en
+dl-datos-compes.js (Ondina en Fuego desde Venganza, Buddha en
+Rayo y Aire, Big Mama en Fuego +50 y Madera +50, etc.), cada
+una colgando de su previa de ese árbol y alineada a su rama;
+DL_INV_POR_RAZA sigue apuntando solo a la casilla principal.
+(3) Motor del creador (176): los requisitos entre árboles
+(ext) se evalúan sobre el entrenamiento completo (antes
+disponible() nunca evaluaba ext: Ondina se podía tomar sin
+Venganza y el caso reportado por Diego la mostraba bloqueada
+con sus dos previas tomadas); unicidad por nombre de
+invocaciones y dobles en todo el entrenamiento (1 por dino,
+esté donde esté su casilla) y cascada global al quitar.
+Escenarios reales ejecutados en la interfaz: 21 invocaciones
++ 10 dobles, 31/31 (bloqueada sin la última previa,
+disponible con todo, tomada con 1 clic y contada una vez).
+(4) Ramas reforzadas en dl-arbol.js: halo claro + trazo marrón
+oficial #793f1f de 4px (antes color del elemento al 60% y
+2,5px, casi invisibles en el teléfono); espaciado vertical
+×1,25 en los 14 árboles (hueco mínimo entre casillas de una
+columna: de solape a +7px) y nw reducido (122→116 etc.) sin
+scroll horizontal a 360/435/767 (verificado). (5) Vacío: cada
+nodo muestra el retrato de su dino (9 normales desde
+mini-viejo, 7 demon con su retrato demonio real de
+assets/raros; los 3 Universales sin retrato de raza) y las
+tablas clásicas de la pág. 063 quedan completas (faltaban
+Feros, Mahamuti, Tufufu, Visper y los 7 demon). (6) Pág. 018:
+tarjeta del Polvoron de Navidad (sprite rescatado de la
+Enciclopedia DinoRPG, Fandom ES; la localización ES confirma
+santaz=«Polvorón» y santaz_egg_rare=«Huevo raro de
+Polvorón»), miniatura del Polvoron raro en su fila de la
+tabla clásica y notas corregidas (la eclosión sin imagen
+distinta es la del huevo NORMAL; el dorado del Huevo raro de
+Polvorón es la versión rara de la raza y sí tiene imagen
+propia) — esto corrige lo anotado en la v107. Teroz e
+Hippoclamp raros quedan como «no consta en ninguna fuente».
+(7) Cierres de auditoría: 018 con scroll completo, 59
+imágenes, 0 rotas (la alerta anterior era lazy-load);
+ninguna imagen de assets/raros es idéntica a la de su raza
+normal (hash); logos Esféricas/Invocaciones servidos de
+verdad (naturalWidth>0 en 065/066/176); sin pastillas de
+Dobles/Invocaciones en el creador; toque único y build de
+fans re-verificados. Pendiente anotado: Buddha queda a 63px
+de su referencia tras el escalado uniforme (proporcional,
+sin cruce de ramas) y en Fuego dos invocaciones quedan a
+221/265px por saturación de la columna de Nivel 4.
+Service worker v110 (caché dinolegado-v110).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v111: dos frentes. (A) Variantes en el creador (pág. 176): el
+selector «Elige la raza de tu dino» incluye las variantes con
+habilidad básica de Vacío PROPIA según la fuente única
+(DL_VACIO_POR_RAZA): las 7 variantes demonio (Wanwan, Pigmou,
+Gorilos, Winks, Moueffe, Kabuki y Planeala demonio), con su
+retrato demonio de assets/raros y su habilidad exclusiva (la del
+Kabuki demonio es «Origen Chaushemeshiano», la de Caushemesh).
+La elección se guarda como raza + variante y se refleja igual
+al guardar, copiar y publicar la build (el dino se nombra
+«Kabuki demonio»); el modo «¿Qué le falta a tu dino?» usa el
+mismo selector. Excluidas, por no tener habilidad propia en el
+dato del juego: las variantes raras/doradas/de Navidad/bebé
+(Rokky raro, Kabuki raro de Caushemesh, Feros dorado, Smog de
+Navidad…), que se entrenan igual que su raza normal. (B) Fase 1
+de la reestructuración (web más ligera): los bloques <style> y
+<script> inline repetidos en las 207 páginas se extraen a 18
+archivos únicos cacheables en assets/dl-fase1/; el HTML total
+baja de 5,35 MB a 2,17 MB y la visita repetida de una página
+típica pasa de ~90 KB a ~15 KB. Sin cambios de URLs, diseño ni
+textos (verificado con inventario congelado y render en las 3
+vistas). Excepción: el bloque dl79-css queda inline (13 págs.,
+164 B) porque dl77-nav.js inyecta el suyo con el mismo id.
+Service worker v111 (caché dinolegado-v111).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v112: mapas de laberintos en ALTA DEFINICIÓN y en español.
+Las versiones de 1200px de Cloacas, Katatumbas (N1-N4),
+Cavernas (N1-N7), Ruinas (pisos 1, 2, 5, 6, 7, 8, 9 y 10) y
+el Templo de Quetzaco (3000x3480) se sustituyen por las
+ediciones HD de DinoCenter/Thor42 repintadas en español
+desde la edición española de la guía (informe
+informe-laberintos-hd-es.md), con sus marcas de agua y
+firmas conservadas; se sirven en WebP a su resolución real
+y cada mapa se abre a tamaño completo al tocarlo. Sin
+cambios: Ruinas 3, 4, 11 y 12 e Iceberg (sin mapa).
+Service worker v112 (caché dinolegado-v112).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v113: la habilidad de Vacío, INNATA en el creador (pág. 176).
+Al elegir la raza o variante, su habilidad básica de Vacío
+viene ya puesta por defecto: en el juego es una «base skill»
+que el dino conoce desde que nace, así que ya no hay que
+seleccionarla a mano. Se ve en violeta en el árbol de Vacío,
+no se puede quitar (solo se sustituye sola al cambiar de
+raza/variante), entra en el resumen, el guardado, la copia y
+la publicación de la build como habilidad básica y sigue sin
+contar en los niveles. Las builds guardadas antes la reciben
+al cargarlas. Verificado contra el dato del juego
+(skillList.ts del clon DinoLegado): el Kabuki demonio nace
+con DOS habilidades (Origen Chaushemeshiano e Intocable,
+cuyo raceId incluye KABUKI_DEMON); Pigmou y Winks demonio,
+solo con la suya (Carga cornuda y Cáscara son solo de la
+raza normal, aunque el texto clásico de Ficachi diga
+«incluye también…»). El simulador de la pág. de Vacío (063)
+no cambia.
+Service worker v113 (caché dinolegado-v113).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v114: Bigmagnon y personajes con movimiento.
+(1) Bigmagnon: la habilidad básica de Vacío de Tricerithumps
+(dato oficial del juego: BIGMAGNON, «base skill» de la raza
+TRICERAGNON, «El Dino ataca a su oponente y lo aturde durante
+varios turnos») entra en la fuente única de competencias, en
+el árbol de Vacío (pág. 063, con su fila en la tabla clásica)
+y en el creador (pág. 176) como innata de Tricerithumps, sin
+contar en los niveles, igual que las demás habilidades base.
+(2) Personajes con movimiento: 14 personajes reciben su
+animación oficial (el ciclo que se ve al hablar con ellos en
+el juego) en WebP animado, servida desde su archivo canónico
+de img/personajes/ para que se mueva en todas sus apariciones
+sin tocar el HTML: Bao Bob, Maestro elemental, Igor, Ana
+Tomía, Bruja Lula, Guía Michel, Papy Jose, Profesor Eugenio,
+Taurus, Turista chamuscado, Yakuzi y Maestro Zenit. Y dos
+personajes que salían sin retrato en la pág. 035 estrenan el
+suyo, también animado: la Herrera (de las Fraguas GSTQ) y el
+Mercader de vino. Donde no existe animación oficial, cada
+personaje conserva su retrato de siempre.
+(3) Una sola raíz por entidad: los 23 iconos de objeto que
+estaban duplicados en assets/promociones/ se unifican; la
+pág. 127 (Promociones) apunta ahora al archivo canónico de
+cada objeto (img/ingredientes/ y assets/mini/shop.webp) y en
+assets/promociones/ quedan solo sus 7 imágenes propias.
+Service worker v114 (caché dinolegado-v114).
+Sin desplegar: paquete preparado a petición de Diego.
+
+v115: pasada de retratos estáticos.
+Nueve personajes que en la pág. 035 (Personajes) salían con
+el marcador «sin retrato» estrenan el suyo, con el gráfico
+oficial de diálogo del juego, verificado en los datos de
+diálogos del clon (packages/core/src/models/dialogs/data/:
+cada diálogo declara el gfx de su PNJ):
+- Soldado herido: gfx «soldier» (woundedSoldier.dialog.ts);
+  es el mismo gráfico que la guía ya usa para Sto. Pepper.
+- Peleleologo: gfx «spelele» (spelele.dialog.ts).
+- Anunciador: gfx «torga» (forcebrutOrganizer.dialog.ts, el
+  organizador del Torneo de Fuerza Bruta).
+- Aprendiz de monje: gfx «padamoine» (padamoine.dialog.ts).
+- Vendedor de salchichas: gfx «merguez»
+  (merguezSeller.dialog.ts).
+- Ser raro: gfx «alien» (starQuest.dialog.ts, el «Ser
+  Extraño» de la misión de la estrella).
+- Muldero: gfx «moulder» (skully.dialog.ts define el diálogo
+  propio «mouldeur» en las Ruinas de Ashpouk con ese gfx;
+  Mouldeur es un esqueleto con traje, pareja de Calaveri:
+  el aspecto que en la v84 hizo dudar queda confirmado por
+  el dato del juego).
+- Rey Rokky: gfx «rocking» (magnet.dialog.ts, «Rey de los
+  Rokkys»).
+- Jerónimo K.: gfx «trader» (jeromeTrader.dialog.ts; el
+  mismo PNJ usa «trader2» en su segundo diálogo).
+Retratos generados con el pipeline de siempre (render
+oficial de work-v52/render/shots, 160×160 WebP) en
+img/personajes/ con nombre canónico en español. La pág. 035
+pasa de 38 a 47 retratos; sin más cambios.
+Service worker v115 (caché dinolegado-v115).
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 116 (sobre la 115): rescate de gráficos desde el
+archivo oficial WebGamesArchives de Motion Twin (GitHub
+motion-twin/WebGamesArchives, licencia CC BY-NC-SA 4.0), la
+fuente original del juego:
+- Rhubarbapapa: retrato oficial compuesto desde su fuente
+  Flash DinoRPG/gfx/pnj/rhubarbe.fla (SWF de diálogo
+  equivalente de eternaltwin/dinorpg-extra, renderizado con
+  Ruffle, pipeline v52) en img/personajes/rhubarbapapa.webp;
+  puesto en la pág. 035 y en su página de misiones (056).
+- Nox: en los datos originales es un PNJ (gfx/pnj/nox.fla +
+  xml/es/dialogs/nox.xml), no un monstruo. Su retrato oficial
+  de diálogo (nox.swf, mismo pipeline) queda en
+  img/personajes/nox.webp y se muestra en Enemigos U (021)
+  y en Personajes (035).
+- Dinos Sombra (pág. 020): nunca tuvieron arte propio; los
+  datos originales (xml/es/monsters.xml) los definen con
+  código gfx de dinoz y la marca dark="1", y el motor de
+  combate (gfx/fight/src/Fighter.hx, skinDark) los oscurecía
+  con su matriz de color. Renderizados con el motor de dinos
+  de Eternal Twin aplicando ese mismo oscurecimiento, desde
+  los códigos oficiales: Winks 2A0935B1627200000, Gorilloz
+  AA04547L441000000, Moueffe 0A0A03B1917200000, Wanwan
+  BA0180B3141600100, Feross DK07HKYiQA8250000, Kabuki
+  EK02BDTkG90550000, Mahamuti FA00A1RJG90790000, Soufflet
+  (Visper) GJ02EOYoK98650000, Quetzu IJ02BDTkG919H0000.
+  Archivos en img/monstruos/*-sombra.webp.
+- Grampión Sombra y Gupión Sombra (pág. 021): mismo sistema
+  sobre los frames «gropi» (Megapignon Sombre, dark="1") y
+  «goupi». Nota: el frame dedicado «darkgp» que citan los
+  datos para el Gupión Sombra no aparece en ningún SWF
+  compilado conservado (revisados gfx.swf, fight.swf y
+  smonster.swf con FFDec); se aplica el mecanismo oscuro
+  documentado del motor original sobre el frame «goupi».
+- Minimosk (020): los datos originales lo definen como
+  frame="mosqui" size="50": muestra el gráfico canónico de
+  Moskit (img/monstruos/moskit.webp) con nota al pie.
+- Jefe Demyo (021): definido como frame="singmu"
+  size="500": muestra el gráfico canónico de Demyo
+  (img/monstruos/demyo.webp) con nota al pie.
+- Profesor Henderson (pág. 168): nota de que no existe
+  gráfico suyo en los datos originales de Motion Twin.
+Service worker v116 (caché dinolegado-v116).
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 117 (sobre la 116): mapas de zona a definición
+completa desde los originales. Auditoría de registro
+(SIFT) de cada mapa de zona contra el original limpio del
+juego: solo dos venían reducidos de escala y se han
+recompuesto transfiriendo sus anotaciones en español
+(etiquetas, rutas e iconos de la edición clásica) sobre el
+original a resolución nativa, con el mismo nombre de
+archivo (una sola fuente por mapa):
+- Estepas Magnéticas (img/mapa-estepas.webp): 674x334 ->
+  1000x500 (original zone_magnet2; factor de registro
+  1,483).
+- Caushemesh (img/mapa-caushemesh.webp): 667x458 ->
+  850x595 (original zone_caush; factor 1,271).
+- Oeste de Dinovilla (img/mapa-oeste-de-dinovilla.webp):
+  la copia era un recorte a resolución nativa del
+  original (450x550); se restaura el encuadre completo
+  con sus anotaciones: 423x491 -> 450x550
+  (zone_dnwest2).
+El resto de mapas de zona (Dinovilla, Islas Atlanteidas,
+Mundo Sombra, Volcán, Jungla Grumhel, Isla de Monstruos
+y Nimbao) registran a factor 1,000 contra el original:
+ya están a su definición nativa (el juego servía esos
+JPG a ese tamaño) y no existe versión mayor. Los mapas
+de laberintos ya quedaron a su máxima definición en la
+v112 y en el archivo de Motion Twin no existen como
+imagen compuesta (solo los tiles sueltos de las
+mazmorras). Procedencia de los originales de zona: los
+JPG de zona del servidor original, conservados en el
+remake de Eternal Twin (clon dinorpg-hispano); el
+respaldo WebGamesArchives (CC BY-NC-SA 4.0) solo trae
+del mapa los iconos de lugar de 17x17 y el visor.
+Service worker v117 (caché dinolegado-v117).
+Sin desplegar: paquete preparado a petición de Diego.
+
+Versión 118 (sobre la 117): los personajes que faltaban
+en el índice de Personajes (pág. 035), con los datos
+originales de Motion Twin:
+- Curro estrena retrato: es el «Soldado de Grizorg» de
+  los datos originales (gfx «boulo», SWF de diálogo de
+  eternaltwin/dinorpg-extra renderizado). Su fila anota
+  la equivalencia: guardia del puente de Nimbao desde
+  hace 10 años.
+- Hombre estrafalario (entrada nueva, tras Mandrágora):
+  el encuentro del Puerto de Nimbao con gfx «mandragore»;
+  es Mandrágora de incógnito. La fila de Mandrágora
+  estrena el mismo retrato canónico (mandragora.webp).
+- Pin (entrada nueva, tras Saula): diálogo «pin» de los
+  datos originales (lugar ilac, Cataratas del Nirvana);
+  hermano de Saúl, solo habla arborí. Sin SWF compilado
+  en ninguna fuente: su retrato se compone desde la
+  fuente Flash DinoRPG/gfx/pnj/pin.fla (frame «stop2»,
+  el que usa su diálogo) con un renderizador XFL propio.
+- Guardia del Rey (entrada nueva, tras el Consejero
+  del Rey): gfx «garde_dnv» del diálogo del Rey (roi);
+  la guardia real que te aborda en la calle de Dinovilla.
+Los retratos de la pág. 035 pasan de 49 a 54.
+Service worker v118 (caché dinolegado-v118).
+
+Versión 119 (sobre la 118): corrección del contador
+del creador (pág. 176). Los nodos copia de
+invocaciones y dobles que la v110 colgó de los
+árboles elementales llevan «Nivel 5» / «Nivel 4»
+como banda del diagrama, y desbloqueosArbol los
+incluía en el censo por Tier, cobrando un desbloqueo
+fantasma: «Mahamuti bestia» sumaba 31 + 14 = 45 en
+el creador en vez de los 31 + 13 = 44 correctos
+(regla de Diego, pág. 178 y datos originales: la
+invocación es de tipo I, sin Tier, y las dobles se
+cuentan en su árbol propio). Corrección mínima en
+desbloqueosArbol: al construir porTier se saltan
+los datos con flag inv o doble. No se toca
+dl-datos-compes.js (la banda hace falta para el
+diagrama) ni dl-vista-build.js. Desaparece también
+el fantasma latente de las dobles (una build cuyo
+único «Nivel 4» de un árbol fuera una doble cobraba
+1 de más).
+Service worker v119 (caché dinolegado-v119).
+Sin desplegar: paquete preparado para el agente principal.
+
+Versión 120 (sobre la 119): los nueve personajes sin
+identificar entran en el índice de Personajes
+(pág. 035) tal cual venían en el juego original, con
+su nombre clave del archivo de Motion Twin: bemol,
+boomer, chuck, grand, misterfrise, omar, serrurier,
+bodygard y baobabe. En los datos originales ningún
+diálogo los nombra; así los dejó el juego y así se
+suben (decisión de Diego, 2026-12-15).
+Ocho estrenan retrato en img/personajes/<clave>.webp
+(160x160): bemol y boomer salen de las vistas previas
+ya aprobadas; grand y baobabe, de sus SWF compilados
+vía Ruffle (baobabe viene de un gráfico en mapa de
+bits: suavizado ligero al escalar, sin crear detalle
+nuevo); chuck, omar, bodygard y serrurier se han
+vuelto a renderizar desde su fuente XFL con el
+renderizador corregido (render_xfl_v120.py, en
+sinident-work): las coordenadas hexadecimales de
+estos archivos van sin signo, salvo los negativos,
+que se escriben en complemento a dos de 24 bits
+(6 dígitos); la lectura anterior, en complemento a
+dos de ancho variable, convertía valores como #90A
+(2314) en negativos y lanzaba los puntos al otro
+lado del lienzo, produciendo las bandas de chuck,
+las rayas de omar y las barras de bodygard. La
+previa de serrurier conservaba una raya residual:
+se usa el nuevo render de su frame «stop» (106).
+misterfrise entra SIN retrato: su .fla es del
+formato binario antiguo, no extraíble, y no existe
+SWF suyo en ninguna fuente; no se inventa ninguna
+cara ni se usa imagen sustituta (su celda lleva el
+marcador «sin retrato» de la propia guía).
+Los retratos de la pág. 035 pasan de 54 a 62.
+Service worker v120 (caché dinolegado-v120).
+Sin desplegar: paquete preparado para el agente principal.
+
+Versión 121 (sobre la 120): corrección de Bemol y
+retrato original del Fan de Bao (pág. 035).
+La verificación contra los diálogos originales
+(xml/es/dialogs/moine.xml) demuestra que bemol SÍ
+estaba identificado: el diálogo lo declara
+«Aprendiz padamonje» (gfx «bemol») y él mismo se
+presenta: «soy Bemol, el padamonje del Maestro
+Hydargol. Le tengo que llevar estas hojas de
+nenúfar...» (place="port"). Bemol sale del grupo
+«Sin identificar en la fuente:» —que queda con
+ocho filas— y entra en la lista principal, tras
+el «Aprendiz de monje» (padamoine) y junto al
+Maestro Hydargol: son dos aprendices distintos
+y no se fusionan. Su retrato canónico no cambia
+(img/personajes/bemol.webp).
+El Fan de Bao (gfx «baofan»; diálogos wcharm.xml,
+papy.xml y nimbao.xml), el joven discípulo y
+admirador de Bao Bob —el propio Bao Bob lo llama
+«mi joven discípulo»—, ya tenía entrada en la
+lista principal como «Fan bao», pero su retrato
+era un recorte con el fondo de la escena. Se
+sustituye en el mismo archivo canónico
+img/personajes/fan-bao.webp por el render limpio
+y completo desde su fuente Flash original
+(baofan, XFL; 160x160 con transparencia),
+siguiendo la convención de nombres ya existente
+en la carpeta (fan-bao.webp, como bao-bob.webp o
+aprendiz-de-monje.webp); su nombre en la lista
+pasa a «Fan de Bao» y su ficha suma el dato de
+discípulo y admirador.
+Los retratos de la pág. 035 se mantienen en 62:
+no entra ningún retrato nuevo; Bemol conserva el
+suyo en su nueva posición y el del Fan de Bao se
+renueva en su archivo de siempre.
+Service worker v121 (caché dinolegado-v121).
+Sin desplegar: paquete preparado para el agente principal.
+
+Versión 122 (sobre la 121): INTEGRACIÓN TOTAL desde los
+datos originales de Motion Twin.
+(1) Animaciones del staging de la preparación v119:
+146 archivos canónicos sustituidos por su WebP animado
+oficial verificado (83 monstruos, 14 invocaciones,
+16 dinos, 27 raros/demonio en assets/raros —con la
+extensión .webp en lugar de .png y las referencias
+actualizadas— y 6 personajes). Gulom (gfx survivor)
+estrena su retrato animado en su ficha ya existente de
+la pág. 035; el render boulo del Soldado de Grizorg se
+aplica sobre el archivo canónico de Curro (la misma
+entidad que la v118 identificó), sin duplicar fichas.
+Además se renderizaron con la misma tubería, desde la
+librería oficial, las sanguijuelas (saboss/sangsa/
+sangs2), el espagueti volador (stroa) y Dark Smog /
+Mega Dark Smog (sdino + dark, códigos del monsters.xml).
+(2) Contenido faltante del censo: 11 filas nuevas en
+Enemigos U (021) con nota documental (zodíaco y Master
+Cha sin gráfico; el zodíaco figura comentado en la
+fuente); página nueva 188 con las 3 misiones del Guía
+Michel y la misión inicial «Un servicio raro para un
+hombre raro», registrada en el buscador (dl77-datos) y
+enlazada desde la fila de Michel en la 035; variante
+«Carta a los niños» anotada en la 051 (Chen 1); tabla
+nueva con 40 objetos de objects.xml en la 027; 5 altas
+de escenario en la 023; 7 ingredientes con icono en la
+028 (y «Viejo anillo» pasa a su nombre oficial «Viejo
+anillo valioso»); raza Kump como artículo documental
+en la 017 con sus datos de dinoz.xml (ficha comentada
+TODO, precio 0, gfx provisional), su descripción
+oficial y la ilustración de Dinoparc rotulada como
+referencia histórica, no como gráfico del RPG.
+(3) Pág. 024: tarjetas recolocadas (Quetzu→su fila,
+Aura Kabuki→su fila, PDA→la fila de los 3 Laberintos),
+fila partida del Rokky oscuro fusionada, nombres de
+épicos completados (firmes desde las tarjetas; el
+resto como «identificación probable» desde rewardList
+del remake), 29 iconos collec_* rescatados del remake
+y alojados en img/objetos/, y tabla de altas con los
+épicos que Ficachi no listó (las familias Guerra y
+Campeones se enlazan a las págs. 025/026, no se vuelcan).
+Portada: el aviso de novedad anuncia la v122.
+Service worker v122 (caché dinolegado-v122).
+Sin desplegar: paquete preparado para el agente principal.
+
+v123 — PROPUESTAS: lo recuperado de Dinoparc y Dinocard.
+Nueva página 189 de propuestas de la comunidad (rotulada
+como propuestas; nada está en el juego actual): las 7
+razas de Dinoparc (Cargou, Gluon, Kump, Ouistiti, Picori,
+Serpantin, Korgon jugable) con arte de referencia en
+img/propuestas/, datos originales, tabla propuesta,
+habilidad única documentada, huevo (el oficial nº 18 del
+Serpantin, icono de Twinpedia) e historia inventada
+marcada; Dinocard con las 4 cartas del Kump (artworks
+originales del respaldo de Dinocard) y la Poción Sombre.
+Cierre de datos: Chimachouille y Alquimista de acero
+renderizados desde la librería oficial (img/monstruos/),
+Poupoule solo con datos, en la 021; nombres de Pignuit y
+formas de Piglus/bandas en la 020/021; anexo de
+competencias de monstruos en la 174.
+Service worker v123 (caché dinolegado-v123).
+Sin desplegar: paquete preparado para el agente principal.
+
+Versión 124 (sobre la 123): crédito a LuciKa0s en
+la guía de leveo (pág. 141).
+La ruta de leveo de dinos del nivel 1 al 70 fue
+creada por LuciKa0s; la página la cita ahora como
+su autora en una nota junto a la introducción,
+con el mismo estilo de las notas de atribución
+de la guía: «Ruta de leveo creada por LuciKa0s».
+No se afirma nada más sobre ella: solo la autoría
+de esta ruta, que es lo acreditado por Diego.
+Service worker v124 (caché dinolegado-v124).
+Sin desplegar: paquete preparado para el agente principal.
+
+Versión 125 (sobre la 124): boomer y chuck
+coloreados por la guía como creación nueva.
+Sus fuentes de Motion Twin son máscaras sin
+color (boomer en verdes; chuck en blanco y
+malva) pensadas para teñirse por código: no
+existe color original que recuperar. La guía
+los colorea con tonos afines (dino verde;
+anciano de piel cálida, pelo y barba plateados
+y chaqueta marrón), conservando el dibujo y
+las sombras, y lo rotula en sus fichas de la
+pág. 035, con la máscara original enlazada
+como referencia (boomer-fuente.webp y
+chuck-fuente.webp). Además, Enemigos (020)
+suma el anexo con los 15 códigos gfx
+originales de los dinos sombra del
+monsters.xml: la única pieza del paquete de
+retratos y datos rescatados que aún no estaba
+en la guía (los retratos de Rhubarbapapa y Nox
+y los renders sombra ya estaban, y animados
+desde la v122). Hadacadabra, Piernudo y
+Masticador se quedan como están.
+Service worker v125 (caché dinolegado-v125).
+Sin desplegar: paquete preparado para el agente principal.
+
+Versión 126 (sobre la 125): página privada «Builds
+sugeridas lvl 25 por Titi» (pág. 203). 28 builds a
+nivel 25 exacto —una por raza (21) y una por
+variante demonio (7)—, diseñadas solo con los
+datos de la propia guía (caídas por raza, árboles
+del creador y rutas de entrenamiento) y contadas
+con la lógica del creador (pág. 176, con el
+arreglo de la v119: los nodos copia de invocación
+y dobles no cobran desbloqueo; Esféricas y la
+habilidad básica de Vacío no cuentan). 27 builds
+llevan la invocación de su raza; la del
+Tricerithumps no, porque Big Mama pide Amuleto
+rocoso y Amazonía, que viven en los árboles +50.
+La página NO está enlazada en el menú, ni en el
+índice del buscador, ni en «Más consultadas» ni
+en ninguna otra página: se llega solo por su URL
+directa. No se registró nada en el Worker de
+builds de la comunidad ni en la pág. 178.
+Service worker v126 (caché dinolegado-v126).
+Sin desplegar: paquete preparado para el agente principal.
+
+Versión 127 (sobre la 126): página privada «Builds
+sugeridas lvl 30 por Titi» (pág. 204). 28 builds a
+nivel 30 exacto —una por raza (21) y una por
+variante demonio (7)—, continuación de las de
+nivel 25 de la pág. 203: cada build extiende su
+versión de nivel 25 con el mismo criterio,
+diseñadas solo con los datos de la propia guía
+(caídas por raza, árboles del creador y rutas de
+entrenamiento) y contadas con la lógica del
+creador (pág. 176, con el arreglo de la v119: los
+nodos copia de invocación y dobles no cobran
+desbloqueo; Esféricas y la habilidad básica de
+Vacío no cuentan). 27 builds llevan la invocación
+de su raza; la del Tricerithumps no, porque Big
+Mama pide Amuleto rocoso y Amazonía, que viven en
+los árboles +50, y tampoco a nivel 30 hay camino
+válido hasta ella. La página NO está enlazada en
+el menú, ni en el índice del buscador, ni en «Más
+consultadas» ni en ninguna otra página: se llega
+solo por su URL directa. No se registró nada en
+el Worker de builds de la comunidad ni en la
+pág. 178.
+La misma versión corrige la pág. 203 (builds de
+nivel 25) por la regla nueva de Diego: nada de
+habilidades de utilidad (tipo U: Líder, Ingeniero,
+Tendero y similares) en las builds sugeridas,
+salvo que una sea prerrequisito necesario de una
+competencia doble o de la invocación de la build.
+Auditadas las 28: ninguna U era prerrequisito de
+nada de eso, así que salen Ingeniero (Castivore),
+Mercader (Rokky), Cocinero (Sirain) y Líder
+(Tufufu y Gorilos demonio), y entran en su lugar
+Guardia forestal (Castivore y Tufufu), Vía de
+Gaïa (Rokky), Entrenamiento submarino avanzado
+(Sirain) y Simpatía (Gorilos demonio), volviendo
+a 25 exactos. Las otras 23 builds no llevaban
+ninguna U y quedan intactas.
+Y por el segundo criterio de Diego (efectividad
+en combate): Golpe Fatal y Combustión quedan
+fuera de las builds sugeridas, rellenando a los
+totales exactos con competencias acordes a cada
+raza y dando preferencia a Sangre Caliente y a
+las que dan iniciativa, velocidad o más vida.
+Salen Golpe Fatal de Mahamuti, Nubeis, Sirain,
+Winks y Winks demonio, y Combustión de Feros,
+Hippoclamp, Moueffe, Pigmou, Quetzu, Teroz y las
+variantes demonio de Pigmou y Moueffe (en las de
+Madera de Fuego, Antorcha cae en cascada porque
+su único prerrequisito era Combustión). Solo dos
+excepciones, comprobadas copia a copia: Golpe
+Fatal se queda en el Feros porque su invocación
+Salamandra lo exige en sus dos copias (en Fuego
+como requisito externo y en Agua como
+prerrequisito), y Combustión se queda en Kabuki
+y Kabuki demonio porque Tótem ancestral la exige
+igual en sus dos copias; sin ellas no hay ruta
+válida a esas invocaciones. Las builds de nivel
+30 de la pág. 204 nacen ya con las dos reglas:
+ninguna lleva habilidades U ni las dos
+prohibidas, salvo las mismas excepciones.
+Service worker v127 (caché dinolegado-v127).
+Sin desplegar: paquete preparado para el agente principal.
+
+Versión 128 (sobre la 127): fuera Golpe Socarrón
+de las builds sugeridas de las páginas privadas
+203 (nivel 25) y 204 (nivel 30), por el tercer
+criterio de Diego: Golpe Socarrón tampoco sirve
+y se suma a Golpe Fatal y Combustión como
+habilidad fuera de las builds. (En su nota de
+voz se transcribió «golpe sacaron»; en los datos
+de la guía la habilidad consta como «Golpe
+Socarrón», árbol Agua, Nivel 2.)
+Estaba en 7 builds por nivel. Sale, con la
+cascada de lo que colgaba de ella (Entrenamiento
+submarino, Entrenamiento submarino avanzado y,
+donde lo había, Maestro nadador), de Mahamuti,
+Nubeis, Sirain, Winks y Winks demonio, y se
+rellena a los totales exactos (25 y 30) con
+competencias acordes a cada raza y su caída,
+con la prioridad de siempre a Sangre Caliente
+y a las que dan iniciativa, velocidad o más
+vida. Las 21 builds restantes de cada nivel no
+la llevaban y quedan intactas.
+Dos excepciones, comprobadas copia a copia con
+la misma prueba de la v127: Golpe Socarrón se
+queda en el Feros, porque es el único camino
+hasta Golpe fatal (su única copia lo tiene como
+prerrequisito) y Salamandra exige Golpe fatal
+en todas sus copias; y se queda en el Polvoron,
+porque su invocación Hades la exige en todas
+sus copias (como prerrequisito en Agua y como
+requisito externo en Aire, Madera e
+Invocaciones). Sin ella no hay ruta válida a
+esas dos invocaciones.
+Doble validación como en la v127: motor del
+creador y reconstrucción independiente desde
+los strings publicados en cada página; 28/28 a
+25 exactos en la 203 y 28/28 a 30 exactos en
+la 204, con las tres reglas (sin U no
+esenciales; fuera Golpe Fatal, Combustión y
+Golpe Socarrón salvo las excepciones
+documentadas). Las páginas siguen ocultas: sin
+enlaces en el menú, fuera del buscador y de
+«Más consultadas».
+Service worker v128 (caché dinolegado-v128).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v149: corrección de retratos (aviso de Diego, 2026-12-16): maestro-zenit.webp vuelve a ser el retrato ANIMADO que la guía tenía hasta la v143 (204×204, 3 frames, con su fondo; crédito DinoRPG Wiki ES en la pág. 167) — la v145 lo había sustituido por el render estático desde zenit.fla y se veía peor. El archivo es la fuente única: se corrigen a la vez la pág. 167, la fila de la 035 y la miniatura del índice de Misiones. Pistache estrena retrato oficial animado (204×204, 20 frames) rescatado del SWF que el juego actualizado sirve en vivo (dinolegado.com/swf/pistache.swf, render Ruffle de la casa); su fila de la 035 pierde el marcador «sin retrato» (quedan 54). Revisión de la clase de error en los demás cambios de imagen de la v145: solo 3 archivos cambiaron; Master Cha y Poupoule NO se restauran — su versión v143 era una propuesta inventada y la v145 los puso con el render desde su código de apariencia oficial de monsters.xml (correcto, aunque estático). Los otros 21 archivos de la v145 eran retratos nuevos sin versión anterior.
+— v148: reestructuración del código base (auditoría completa tras el corte a Netlify): 82 archivos huérfanos eliminados (sin referencia en código ni petición en el recorrido de las 203 páginas), imagen del Kump unificada a una sola copia (img/propuestas/dinoparc-kump.png, enlazada desde la 017) y orbe neutro único (assets/elem_void.webp) para Dobles/Esféricas/Invocaciones (borrados los alias icon-dobles/icon-esfericas/icon-invocaciones). Verificado sin cambios: pares personaje/monstruo (artes distintos), secciones gemelas (ya redirecciones «Sección movida»), índices del buscador (dl77-datos y dl83-contenido, derivados generados). Recorrido Playwright 1280/767/360: 0 fallos, 0 errores JS, 0 referencias rotas nuevas. Peso: −0,85 MB aprox. (62,0 → 61,1 MB), archivos 1.314 → 1.228.
+— v147: búsquedas de ítems clave paso a paso desde los datos (págs. 211–214: éter y límites rotos 50→70, vía del Templo Celeste/Medallón de 3 ojos, Mundo Sombra y Torre Sombra, Nimbao completo con la Torre de Karinbao) + correcciones (recompensa Trofeo Quetzu en la 086, origen del Guante en la 175, Orbe en mapas/01) + Henderson identificado: su gráfico oficial es el archivo «grand», ya presente sin identificar en la 035; propuesta v143 retirada en la 168. Cruce FR↔ES de personajes: ningún exclusivo del francés (gfx de diálogo idénticos).
+— v146: misión de Gulom «Cuidado de urgencia» (id remed) rescatada de los datos originales: nunca traducida en el fichero ES (nombre y texto en francés, «Soin d'urgence») ni listada en la guía clásica; añadida como misión 1 de la pág. 053 con mini-guía desde los datos (Caídas Mutantes, 1 Elixir, 30 XP). Auditoría completa: 149 misiones XML × 4 idiomas + 88 del remake contra la guía; es la única ausente.
+— v145: rescates del cruce FR/EN
+  (encargo de Diego, 2026-12-16): se
+  integra el arte oficial encontrado
+  por la auditoría de las 88 filas
+  «sin retrato» de la pág. 035 contra
+  las fuentes FR/EN. 36 filas estrenan
+  retrato: 19 renderizados desde los
+  .fla originales (entre ellos Morg,
+  Palmer, Sabio Menthos, Isabela y
+  Spileberk, rescatados al corregir
+  en la copia de trabajo el
+  renderizador XFL: pintaba la capa
+  de máscara sobre el personaje y no
+  resolvía los símbolos en carpetas
+  de la biblioteca), 4 enlazando su
+  imagen canónica ya presente (Don
+  fuego=serrurier, Huachi=bodygard,
+  Grotox, Belius) y 13 con el modelo
+  oficial asignado por el juego
+  (Antraxov=muking, recolor oficial
+  del Mugard; brig3 para los buscados
+  de Caravias y Bandidos; modelos
+  genéricos de Forjar, Mercaderes y
+  Mineros). Master Cha y Poupoule
+  (021) sustituyen su propuesta por
+  el render desde su código de
+  apariencia oficial (motor ET).
+  Maestro Zénith: maestro-zenit.webp
+  pasa a ser el render desde
+  zenit.fla (sustituye la copia de
+  Fandom) y la pág. 167 lo acredita.
+  La pág. 188 muestra el retrato
+  oficial del Guía Michel. De las 88
+  auditadas quedan 52 «sin retrato»
+  (32 sin arte en ninguna fuente +
+  20 compartidos sin asignación
+  individual probada); la tabla
+  conserva 55 marcadores en total
+  (Rey, Capitana y Escolta, fuera de
+  la auditoría, incluidos).
+  misterfrise sigue como propuesta:
+  su .fla es binario OLE antiguo (no
+  XFL) y no existe SWF suyo en las
+  fuentes locales.
+Service worker v149 (caché dinolegado-v149).
+
+— v143: propuestas de íconos perdidos
+  (encargo de Diego, 2026-12-16): las
+  entidades sin gráfico en ninguna
+  fuente reciben una imagen creada
+  como PROPUESTA por DinoLegado:
+  11 renders en el estilo clásico,
+  animados (idle suave, WebP animado
+  160×160) y rotulados en su página
+  como «Propuesta · ícono perdido»
+  (NO son arte oficial): Profesor
+  Henderson (img/personajes/
+  profesor-henderson.webp; figura en
+  la pág. 168), misterfrise (035),
+  Hadacadabra, Piernudo y Masticador
+  (020), Master Cha (como el Wanwan
+  infernal que indica la fuente),
+  Poupoule (entrada «tigor3») y los
+  jefes del zodíaco Géminis, Acuario
+  y Sagitario (021) y el Gluon
+  (img/propuestas/gluon.webp, 189).
+  Además, 8 filas enlazan la imagen
+  canónica que la entidad ya tenía
+  en otra sección: 5 retratos de la
+  035 (G. Frutox, G. Vegetox,
+  Hippoclamp sombra, Rokky sombra,
+  Teroz sombra) y los 3 colosos de
+  la 022 (Serpether, Behemotin y
+  Arquelion adulto enano, con su
+  imagen canónica de la pág. 021;
+  la tabla de la 022 no la mostraba).
+  Quedan 88 filas de la 035 con el
+  marcador «sin retrato»: son PNJ
+  menores de la lista de Ficachi que
+  ningún censo ha auditado contra
+  las fuentes (pueden tener gráfico
+  oficial sin renderizar); no se les
+  inventó cara — ver informe v143.
+Service worker v143 (caché dinolegado-v143).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v142: builds sugeridas a nivel 70
+  (página privada 210, oculta como la
+  203/204/205/206/207/208/209) — ÚLTIMO
+  nivel de la serie: serie de builds
+  sugeridas completa: niveles 25, 30,
+  35, 40, 45, 50, 60 y 70. Las 28
+  builds contienen enteras a sus
+  builds de 60 de la v141 (vanilla 50
+  más el primer tramo éter de 10) y
+  añaden solo competencias del árbol
+  éter hasta 70 exactos (segundo tramo
+  éter de coste 10 por build: tramo
+  éter completo de coste 20,
+  competencias éter más los
+  desbloqueos de sus subárboles, con
+  la lógica del creador adaptada al
+  árbol éter) y la raza primero en el
+  título de cada tarjeta, que además
+  distingue su tramo éter completo.
+  Diseño del tramo propio (no hay
+  ruta publicada 50→70): reforzar el
+  elemento principal y las caídas de
+  la build; sin tipo U y las S del
+  éter solo como peaje estructural.
+  Prueba de combates todos contra
+  todos con el motor real (91.800
+  combates, cuatro rondas): diez
+  builds conservan su ajuste del
+  tramo 60 → 70 (Pigmou demonio del
+  26,2 % al 65,4 % del campo final;
+  Rokky del 22,1 % al 49,0 %); los
+  ajustes de Rokky con Rayo y de
+  Planeala con Agua empeoraron y se
+  revirtieron.
+Service worker v142 (caché dinolegado-v142).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v141: builds sugeridas a nivel 60
+  (página privada 209, oculta como la
+  203/204/205/206/207/208) y el ÁRBOL
+  ÉTER en la fuente única: DL_ETER en
+  assets/dl-datos-compes.js, con las
+  79 competencias éter del skillList
+  del juego (nombres y efectos de su
+  localización ES), sin restricciones
+  de raza; DL_COMPES.arboles no cambia
+  y el creador queda intacto. Las 28
+  builds contienen enteras a sus
+  builds de 50 de la v140 y añaden
+  solo competencias éter hasta 60
+  exactos (tramo éter de coste 10 por
+  build: competencias éter más los
+  desbloqueos de sus subárboles, con
+  la lógica del creador adaptada al
+  árbol éter) y la raza primero en el
+  título de cada tarjeta, que además
+  distingue su tramo éter. Diseño del
+  tramo propio (no hay ruta publicada
+  50→70): reforzar el elemento
+  principal y las caídas de la build
+  de 50; sin tipo U y las S del éter
+  solo como peaje estructural.
+  Prueba de combates todos contra
+  todos con el motor real (94.500
+  combates, cinco rondas): Castivore,
+  Rokky, Smog, Wanwan, Wanwan demonio
+  y Planeala conservan su ajuste de
+  tramo éter; los de Hippoclamp
+  empeoraron y se revirtieron.
+— v140: builds sugeridas a nivel 50
+  (página privada 208, oculta como la
+  203/204/205/206/207): las 28 builds
+  extienden enteras a sus builds de 45
+  de la v139 hasta la ruta sugerida a
+  nivel 50 de cada raza, con total
+  exacto 50 y la raza primero en el
+  título de cada tarjeta. Siete builds
+  contienen la ruta de 50 completa de
+  su raza; en las demás no cabe entera
+  junto a lo heredado o choca con las
+  adjudicaciones vigentes, y el relleno
+  sale de los árboles con caída de la
+  raza, sin dobles ni invocaciones
+  fuera de ruta. Prueba de combates
+  todos contra todos con el motor real
+  (37.800 combates por ronda, tres
+  rondas): Wanwan y Wanwan demonio
+  conservan su ajuste; los de Rokky,
+  Smog, Winks demonio y Nubeis
+  empeoraron y se revirtieron, y el de
+  Winks no se pudo aplicar sin romper
+  la paridad vitrina/creador.
+— v139: builds sugeridas a nivel 45
+  (página privada 207, oculta como la
+  203/204/205/206): las 28 builds
+  extienden enteras a sus builds de 40
+  de la v138 hacia la ruta sugerida a
+  nivel 50 de cada raza, con total
+  exacto 45 y la raza primero en el
+  título de cada tarjeta. Cuando la
+  ruta de 50 se agota antes del 45, el
+  relleno sale de los árboles con
+  caída de la raza, sin dobles ni
+  invocaciones fuera de ruta. Prueba
+  de combates todos contra todos con
+  el motor real (37.800 combates por
+  ronda, tres rondas): Kabuki, Kabuki
+  demonio, Wanwan, Rokky y Wanwan
+  demonio conservan su ajuste; los de
+  Smog, Tufufu y Winks demonio
+  empeoraron y se revirtieron.
+— v138: builds sugeridas a nivel 40
+  (página privada 206, oculta como la
+  203/204/205): las 28 builds extienden
+  enteras a sus builds de 35 de la v137
+  (con el estudio de Sumo ya aplicado)
+  hacia la ruta sugerida a nivel 50 de
+  cada raza, con total exacto 40 y la
+  raza primero en el título de cada
+  tarjeta. Prueba de combates todos
+  contra todos con el motor real (37.800
+  combates por ronda, tres rondas):
+  Teroz, Smog y Wanwan conservan su
+  ajuste; los de Hippoclamp, Rokky y
+  Tufufu empeoraron y se revirtieron.
+— v137: el estudio de Sumo, aplicado a
+las builds sugeridas de las páginas
+privadas 203 (nivel 25), 204 (nivel 30)
+y 205 (nivel 35). Diego pidió probar si
+Sumo (Agua, pasiva: +100 PV máximos
+permanentes; cierre Sumo ← Saco ventral
+← Mutación) valía la pena en las builds
+que no lo llevaban: el estudio peleó
+las 69 builds sin Sumo contra su
+versión actual y contra el campo de su
+nivel con el motor real del juego
+(174.000 combates, con la supervivencia
+medida en tiempo y turnos). Resultado:
+44 builds con Sumo aplicado tras el
+estudio (supervivencia +3–57 %; el
+campo mejora de media +11 a +13,5
+puntos en las aplicadas); 16 variantes
+no valían (el hueco costaba curación,
+iniciativa o el daño propio de la
+raza) y 9 builds no lo pueden llevar
+sin romper su ruta de 50 o su núcleo
+(Tricerithumps en los tres niveles):
+esas 25 quedan intactas. Totales
+exactos por nivel, prerrequisitos y
+reglas de raíz verificados build a
+build desde las propias páginas.
+Service worker v141 (caché dinolegado-v141).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v136: fusión de la v135 en vivo (árbol
+compacto por altura + página privada 205
+de builds a nivel 35, que se conservan
+intactos) con las tres correcciones de
+Diego (2026-12-16) preparadas como v134
+en el componente único
+assets/dl-arbol.js. (1) Los árboles con
+niveles se re-administran según el
+ejemplo clásico que mandó Diego: bandas
+horizontales por competencia raíz (línea
+fina entre bandas), columnas por Tier y
+celdas empaquetadas y más anchas — el
+árbol entero se ve de una vez ocupando
+todo el ancho del panel (89–99 % medido)
+y con las celdas más grandes y legibles;
+conectores mínimos entre celdas vecinas.
+Sin cambiar modelos, colores ni datos:
+todas las celdas están (conteo por árbol
+idéntico) y el tope de altura y el suelo
+de legibilidad de la v133 se conservan.
+(2) Los listados de Dobles, Invocaciones
+y Vacío pasan a rejilla fluida a todo el
+ancho: más tarjetas por fila en
+escritorio y sin el hueco de la derecha.
+(3) El logo de sección de «Dobles» es
+ahora la esfera neutra (icon-dobles.webp),
+la misma de Esféricas e Invocaciones;
+fuera el icono bicolor. Los minilogos de
+elemento de cada tarjeta doble no se
+tocan. Sin cambios funcionales: mismos
+conteos («Mahamuti bestia» = 44) y reglas.
+Service worker v136 (caché dinolegado-v136).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v135: fusión de la v133 (ya en vivo) con
+la página privada 205 de builds a nivel 35
+(preparada como v132). (1) El árbol de
+competencias se ajusta también por altura
+en el componente único assets/dl-arbol.js:
+el árbol entero se ve de una vez a ≈ la
+mitad del alto de antes (tope de 560 px o
+75 % de la ventana; suelo de legibilidad
+0,65: Fuego queda en 678 px). Sin cambios
+de contenido: mismos datos, conteos y
+reglas. (2) Página privada nueva 205:
+builds sugeridas a nivel 35 (28, una por
+raza y variante demonio); cada una
+contiene entera a su build de nivel 30 de
+la v131 y crece hacia la ruta de 50 de su
+raza; suma exacta 35 con la lógica del
+creador. Sin habilidades U ni R nuevas,
+sin las prohibidas de Diego (excepción:
+la Combustión del Quetzu, peaje de su
+doble de ruta), sin Irrompible ni Maestro
+elemental fuera de ruta, y Burbuja solo
+donde ya estaba a nivel 30. Prueba de
+combates con el motor real del juego,
+todos contra todos (1.350 combates por
+build): 6 builds ajustadas y re-probadas;
+6 ajustes revertidos por empeorar. El
+título de cada tarjeta lleva la raza
+primero. La página sigue oculta: sin
+enlaces en el menú, fuera del buscador y
+de «Más consultadas» (builds-v132.json).
+Service worker v135 (caché dinolegado-v135).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v133: el árbol de competencias se ajusta
+también por altura (petición de Diego,
+2026-12-16: «esta muy alto, la info se
+pierde»). El cambio va en el componente
+único assets/dl-arbol.js (función
+ajustarLienzo), así que vale para las 14
+páginas de árbol y para el creador (176):
+la escala del lienzo se topa para que el
+árbol entero quepa de una vez (máx. 560 px
+de lienzo visible o el 75 % de la ventana),
+≈ la mitad del alto de antes (Aire medía
+929 px y Fuego 1.184 px a 1280 de ancho;
+Aire queda en 572 px). Con suelo de
+legibilidad expreso de Diego (sin perder
+calidad): la escala nunca baja de 0,65;
+Fuego, el más alto, queda en 678 px (57 %
+de su alto anterior) en vez de forzarlo.
+En el móvil manda el
+ancho de siempre. Sin cambios de contenido:
+mismos datos, conteos y reglas.
+Service worker v133 (caché dinolegado-v133).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v131: builds sugeridas ajustadas tras la
+prueba de combates con el motor real del
+juego (petición de Diego, 2026-12-15) y
+«Vuelo» impuesto desde la raíz. Cada build
+de la v129 peleó 1.550 combates contra las
+publicadas de la v128; las que no pasaron
+se ajustaron desde la ruta de 50 de su
+raza y se re-probaron con el mismo arnés
+(28 de 56 cambian; Rokky, Wanwan y Wanwan
+demonio, hundidos al 4-9 %, se rediseñan
+hacia el sostén). Sabio solo queda donde
+sostiene a la doble Burbuja (Sirain,
+Mahamuti, Kabuki y Kabuki demonio); donde
+quedaba huérfano sale con su Burbuja.
+«Vuelo» (Aire) lleva «soloRazas» en la
+fuente única: solo Teroz, Planeala,
+Planeala demonio, Nubeis y Visper; el
+creador lo bloquea y purga con aviso, y el
+detalle del árbol lo dice. Auditoría sin
+violaciones en builds ni en entrenamientos
+por raza (builds-v131.json). Las páginas
+siguen ocultas.
+Service worker v131 (caché dinolegado-v131).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v130: corrección desde la raíz (regla de
+Diego, 2026-12-15): las competencias
+exclusivas del Quetzu —«Propulsión divina» y
+«Garras infernales» (Fuego), «Escamas
+luminosas» y «Piel de serpiente» (Agua) y
+«Quetzalcoatl» (Rayo), las cinco con raceId
+de Quetzu en el motor del juego— no las
+puede tomar ninguna otra raza. La fuente
+única de datos (dl-datos-compes.js) les
+marca «soloRaza» y de ahí lo leen el creador
+(pág. 176: no tomables con otro dino, purga
+con aviso al cambiar de raza o al cargar
+una build) y el detalle de los árboles
+(dl-arbol.js). Auditoría: las builds en vivo
+de la v128 las traían fuera de Quetzu
+(«Propulsión divina» en 8 builds por nivel,
+«Garras infernales» en 1/3, «Escamas
+luminosas» en 5 y «Piel de serpiente» en
+4/5), como rellenos de correcciones
+anteriores; las builds v129 no traen
+ninguna y quedan revalidadas contra la raíz
+nueva (builds-v130.json). Ninguna página de
+entrenamiento por raza ni la build fija de
+la 178 las traían mal.
+Service worker v130 (caché dinolegado-v130).
+Sin desplegar: paquete preparado para el agente principal.
+
+— v129: builds re-derivadas desde los
+entrenamientos sugeridos a nivel 50 (criterio
+de Diego, 2026-12-15). Las páginas privadas
+203 (lvl 25) y 204 (lvl 30) se rehacen: cada
+build adapta la ruta de lvl 50 de su raza al
+presupuesto del nivel conservando su núcleo
+(árboles principales según la caída, la
+invocación solo si la ruta la trae y cabe, sus
+dobles y competencias clave) y recortando lo
+menos importante. La de 30 contiene entera a
+la de 25 y crece hacia la ruta de 50. Reglas
+vigentes: sin U salvo prerrequisito de doble o
+invocación; fuera Golpe Fatal, Combustión y
+Golpe Socarrón, con una sola excepción
+documentada: la Combustión de Quetzu, escalón
+obligado de su doble Maestro elemental. Solo
+9 razas llevan invocación a estos niveles (las
+cuyas rutas de 50 la incluyen); Tricerithumps
+sigue sin Big Mama (árboles +50). En empates
+de diseño se prefirió la habilidad de mayor
+disponibilidad en combate (pasivas y activas
+de menor gasto de energía).
+Service worker v129 (caché dinolegado-v129).
+Sin desplegar: paquete preparado para el agente principal.

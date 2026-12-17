@@ -1,0 +1,31 @@
+{
+ "name": "El Grimorio Perdido del Venerable — Guía de fans de DinoRPG",
+ "short_name": "El Grimorio Perdido del Venerable",
+ "description": "El Grimorio Perdido del Venerable: la guía de fans de DinoRPG que preserva Dino Archivos (Ficachi, 2010–2014): mapas, competencias, personajes, misiones y trucos.",
+ "lang": "es",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fff3d6",
+ "theme_color": "#0B141C",
+ "icons": [
+  {
+   "src": "assets/favicon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/favicon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/favicon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

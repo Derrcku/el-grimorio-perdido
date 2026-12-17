@@ -1,0 +1,6 @@
+
+.inv-reja{display:flex;gap:14px;align-items:center;background:linear-gradient(180deg,#fff3cf,#ffe1a1);border:2.5px solid #ffb300;border-radius:14px;padding:12px 14px;margin:10px 0 16px;box-shadow:0 3px 0 #b97e0e}
+.inv-reja img{width:110px;height:110px;object-fit:contain;flex:none}
+.inv-reja p{margin:2px 0}
+.inv-reja .inv-nombre{font-size:19px;font-weight:900;color:#8a5a00}
+@media (max-width:640px){.inv-reja{flex-direction:column;text-align:center}}
