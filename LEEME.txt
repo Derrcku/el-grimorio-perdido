@@ -1,9 +1,9 @@
-DinoLegado — Dino Archivos preservado
+El Grimorio Perdido del Venerable: Escritos ancestrales — Dino Archivos preservado
 =====================================
 
 Qué es esto
 -----------
-DinoLegado preserva Dino Archivos, el sitio no oficial de DinoRPG creado
+El Grimorio Perdido del Venerable preserva Dino Archivos, el sitio no oficial de DinoRPG creado
 por Ficachi el 4 de agosto de 2010 (dejó de actualizarse en mayo de 2014).
 Se respeta el orden original del menú: 140 enlaces, mismas secciones.
 Los enlaces abren las páginas originales preservadas en el archivo de la
@@ -11,14 +11,14 @@ web (Wayback Machine, captura del 30 de enero de 2023).
 
 Contenido del paquete
 ---------------------
-- index.html : la página de DinoLegado, lista para subir a Cloudflare Pages
+- index.html : la página de El Grimorio Perdido del Venerable, lista para subir a Cloudflare Pages
   como proyecto "dinolegado" (dinolegado.pages.dev). Incluye buscador y
   diseño para teléfono.
 - mapas/ : las 16 páginas de Mapas descargadas en PDF, más el mapa
   Nivel 1 de Katatumbas. Ojo: en los laberintos (Katatumbas, Cavernas,
   Cloacas, Templo, Ruinas) los mapas por nivel/piso están enlazados
   dentro de cada página original, no incrustados; se ven desde los
-  enlaces de DinoLegado.
+  enlaces del Grimorio.
 
 Créditos
 --------

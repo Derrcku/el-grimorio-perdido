@@ -350,7 +350,8 @@
         ['secciones/inicio-el-juego.html', 'El juego'],
         ['secciones/enciclopedia-inventarios.html', 'Enciclopedia'],
         ['secciones/personajes.html', 'Personajes'],
-        ['secciones/tiendas.html', 'Tiendas'],
+        ['secciones/tiendas.html', 'Tiendas y mercado'],
+        ['secciones/servicios.html', 'Servicios'],
         ['secciones/guerras-eventos.html', 'Guerras / Eventos'],
         ['secciones/promociones.html', 'Promociones']
       ];

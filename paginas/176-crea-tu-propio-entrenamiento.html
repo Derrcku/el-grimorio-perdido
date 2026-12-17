@@ -715,7 +715,7 @@ function textoEntrenamiento(){
     var m=0;
     est.orden.forEach(function(o){if(o.a!=="esfericas")return;var d=ARBOLES[o.a].datos[o.i];m++;lineas.push(m+". "+d.nombre+" ("+ARBOLES[o.a].titulo+" · "+d.grupo+")");});
   }
-  lineas.push("Creado en DinoLegado — https://dinolegado.pages.dev");
+  lineas.push("Creado en El Grimorio Perdido del Venerable — https://dinolegado.pages.dev");
   return lineas.join("\n");
 }
 $("cr-copiar").addEventListener("click",function(){
@@ -743,7 +743,7 @@ $("cr-compartir").addEventListener("click",function(){
   if(totalTomadas()===0){msg("Primero toma al menos una competencia en el árbol (paso 3) para poder compartir tu entrenamiento.");return;}
   var autor=$("cr-autor").value.trim();
   var nombre=est.nombre.trim()||"Sin nombre";
-  var asunto="Buzón DinoLegado: Entrenamiento de fan — "+nombre;
+  var asunto="Buzón El Grimorio Perdido del Venerable: Entrenamiento de fan — "+nombre;
   var cuerpo="Tipo: Entrenamiento de fan, para publicar en la sección «Entrenamientos de fans»\n"
     +"Autor: "+(autor||"(sin nombre)")+"\n\n"
     +textoEntrenamiento();

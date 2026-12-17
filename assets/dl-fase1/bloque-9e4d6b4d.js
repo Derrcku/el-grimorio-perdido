@@ -11,7 +11,7 @@
   var pag=pagina.value.trim()||document.title;
   var texto=document.getElementById('buzon-texto').value.trim();
   if(!texto){alert('Escribe tu corrección o sugerencia, por favor.');return;}
-  var asunto='Buzón DinoLegado: '+pag;
+  var asunto='Buzón El Grimorio Perdido del Venerable: '+pag;
   var cuerpo='Nombre: '+nombre+'\nPágina/sección: '+pag+'\nCorrección o sugerencia:\n'+texto;
   window.location.href='mailto:titi-3643@muse.ai?subject='+encodeURIComponent(asunto)+'&body='+encodeURIComponent(cuerpo);
  };
