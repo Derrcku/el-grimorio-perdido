@@ -59,7 +59,25 @@
    ejemplo (solo entre celdas vecinas de la misma banda); la relación
    de prerrequisitos se sigue leyendo por bandas/columnas y por el
    detalle de cada competencia. El tope de altura y el suelo de
-   legibilidad de la v133 se conservan. */
+   legibilidad de la v133 se conservan.
+   v161 (petición de Diego, 2026-12-18): las páginas de árbol de la
+   sección Competencias se montan en MODO REFERENCIA ILUMINADO
+   (montar, opción «iluminado», activa por defecto solo ahí): el
+   árbol nace COMPLETO —todas las competencias con la clase
+   «tomada» de siempre y los conectores en el verde de tomada
+   (#4c7a06, el del borde de la casilla tomada)— para que las ramas
+   y qué desbloquea cada competencia se lean de un vistazo, sin
+   tener que simular la ruta paso a paso (con el arranque anterior
+   casi todo nacía «bloqueada», atenuado al 50 %, y las ramas se
+   perdían). La simulación NO cambia: tocar una tomada la quita
+   con su cascada de dependientes (que se apagan), tocar una
+   disponible la toma, el detalle y el contador funcionan igual y
+   «Reiniciar» vuelve a dejar el árbol completo. El creador (176)
+   NO pasa por montar: llama a pintarNodos sin la opción y su
+   selección (tocar para tomar/quitar, iluminar lo seleccionado)
+   queda exactamente como estaba. Sin cambios de dimensiones: la
+   administración compacta de la v134 y el conteo de celdas por
+   árbol son los mismos. */
 (function () {
   'use strict';
   function prefijo() {
@@ -282,13 +300,16 @@
   }
 
   /* Pintor de nodos compartido (páginas de árbol y creador).
-     opts: {banda, alClic(i), claseDe(i)->{tomada,disponible,bloqueada,sel}} */
+     opts: {banda, alClic(i), claseDe(i)->{tomada,disponible,bloqueada,sel},
+     iluminado (v161: solo lo pide montar — conectores en verde de
+     tomada y marca de modo en el lienzo; el creador no lo pasa)} */
   function pintarNodos(lienzo, arb, opts) {
     opts = opts || {};
     if (!PREF) PREF = prefijo();
     var baseElem = (arb.icono || 'vacio');
     lienzo.innerHTML = '';
     lienzo.classList.remove('dl-grid');
+    lienzo.classList.toggle('dl-iluminado', !!opts.iluminado);
     lienzo.style.display = ''; lienzo.style.gridTemplateColumns = ''; lienzo.style.gap = '';
     lienzo.style.transform = ''; lienzo.style.marginLeft = '';
     /* v134: la administración (bandas/columnas o rejilla) la calcula
@@ -328,7 +349,10 @@
         svg.appendChild(ln);
       });
       /* Conectores mínimos entre celdas vecinas de la misma banda
-         (el trazo es el de la v110: halo claro y marrón oficial). */
+         (el trazo es el de la v110: halo claro y marrón oficial).
+         v161: en modo referencia iluminado el trazo va en el verde
+         de «tomada» (#4c7a06, el del borde de la casilla tomada):
+         las rutas de desbloqueo se leen como caminos activos. */
       lay.enlaces.forEach(function (par) {
         var a = lay.pos[par[0]], n2 = lay.pos[par[1]], d;
         if (n2.x > a.x) {
@@ -349,7 +373,7 @@
         var path = document.createElementNS(NS, 'path');
         path.setAttribute('d', d);
         path.setAttribute('fill', 'none');
-        path.setAttribute('stroke', '#793f1f');
+        path.setAttribute('stroke', opts.iluminado ? '#4c7a06' : '#793f1f');
         path.setAttribute('stroke-width', '4');
         path.setAttribute('stroke-linecap', 'round');
         svg.appendChild(path);
@@ -380,7 +404,7 @@
       var elems = n.elems || [baseElem];
       var lomo = '';
       if (n.inv && n.raza) {
-        lomo = '<span class="dl-lomo" style="background:' + (COLORES[elems[0]] || '#5e4b8b') + '"><img class="dl-mini-dino" src="' + PREF + 'assets/mini-viejo/dino-' + n.raza + '.png" alt=""></span>';
+        lomo = '<span class="dl-lomo" style="background:' + (COLORES[elems[0]] || '#5e4b8b') + '"><img class="dl-mini-dino" src="' + PREF + 'assets/mini-viejo/dino-' + n.raza + '.webp" alt=""></span>';
       } else if (n.raza && n.variante) {
         /* v110 (petición de Diego): los nodos de Vacío son la habilidad
            básica de una raza o variante concreta: su casilla muestra el
@@ -388,11 +412,10 @@
            real de assets/raros), no el icono genérico del elemento. */
         /* v122: los retratos demonio de wanwan, pigmou, gorilos, moueffe
            y kabuki pasaron a WebP animado (staging v119); planeala y
-           winks conservan su PNG fijo. */
-        var DEMON_WEBP = { wanwan: 1, pigmou: 1, gorilos: 1, moueffe: 1, kabuki: 1 };
+           winks conservan su PNG fijo (en v160 pasaron también a WebP). */
         var srcDino = n.variante === 'demon'
-          ? 'assets/raros/dino-' + n.raza + '-demon.' + (DEMON_WEBP[n.raza] ? 'webp' : 'png')
-          : 'assets/mini-viejo/dino-' + n.raza + '.png';
+          ? 'assets/raros/dino-' + n.raza + '-demon.webp'
+          : 'assets/mini-viejo/dino-' + n.raza + '.webp';
         lomo = '<span class="dl-lomo" style="background:' + (COLORES[elems[0]] || '#5e4b8b') + '"><img class="dl-mini-dino" src="' + PREF + srcDino + '" alt="">';
         lomo += '</span>';
       } else if (elems.length === 2) {
@@ -444,12 +467,20 @@
     if (!arb) return null;
     var T = window.DL.t;
     var tomadas = {}, sel = -1;
+    /* v161 — MODO REFERENCIA ILUMINADO (petición de Diego): montar
+       solo lo usan las páginas de árbol de la sección Competencias
+       (058–071); en ellas el árbol nace completo, con todo tomado,
+       para que se vea iluminado como cuando se selecciona. Se puede
+       pedir lo contrario con {iluminado:false}. El creador (176) no
+       usa montar y no se entera del cambio. */
+    var iluminado = opts.iluminado !== false;
+    if (iluminado) arb.datos.forEach(function (n, i) { tomadas[i] = 1; });
     var desbloquea = {};
     arb.datos.forEach(function (n, i) { (n.prereqs || []).forEach(function (p) { (desbloquea[p] = desbloquea[p] || []).push(i); }); });
     section.classList.add('dl-arbol');
     section.innerHTML =
       '<h2 class="dl-arbol-titulo"><img src="' + iconoElem(arb.icono) + '" alt="">' + esc(T('arbolDe')) + ' — ' + esc(arb.titulo) + '</h2>' +
-      '<p class="dl-arbol-ayuda">' + esc(clave === 'esfericas' ? T('ayudaEsfericas') : clave === 'vacio' ? T('ayudaVacio') : T('ayuda')) + '</p>' +
+      '<p class="dl-arbol-ayuda">' + esc(clave === 'esfericas' ? T('ayudaEsfericas') : clave === 'vacio' ? T('ayudaVacio') : iluminado ? T('ayudaIluminada') : T('ayuda')) + '</p>' +
       '<div class="dl-arbol-barra"><button type="button" class="dl-btn-reiniciar">' + esc(T('reiniciar')) + '</button>' +
       '<span class="dl-arbol-contador" data-contador></span>' +
       '<span class="dl-arbol-leyenda">🟡 ' + esc(T('disponible')) + ' · 🟢✓ ' + esc(T('tomada')) + '</span></div>' +
@@ -471,7 +502,7 @@
         while (cambio) { cambio = false; arb.datos.forEach(function (m, j) { if (tomadas[j] && !prereqsOk(m)) { delete tomadas[j]; cambio = true; } }); }
       } else if (prereqsOk(arb.datos[i])) tomadas[i] = 1;
     }
-    var pintor = pintarNodos(lienzo, arb, { banda: true, claseDe: claseDe, alClic: function (i) { sel = i; alternar(i); pintar(); } });
+    var pintor = pintarNodos(lienzo, arb, { banda: true, iluminado: iluminado, claseDe: claseDe, alClic: function (i) { sel = i; alternar(i); pintar(); } });
     function costoTotal() {
       var idxs = Object.keys(tomadas).map(Number);
       var tiers = {};
@@ -523,7 +554,7 @@
         (n.inv && clave !== 'invocaciones' ? '<a class="dl-chip" href="066-invocaciones.html">✨ Ver su ficha en Invocaciones →</a>' : '') +
         (n.doble && clave !== 'dobles' ? '<a class="dl-chip" href="064-dobles.html">🔀 Ver su ficha en Dobles →</a>' : '') + '</div>' +
         (n.invDe ? '<p class="dl-rama">✨ Invocación que habilita: ' + n.invDe.map(function (src) { return '<img src="' + PREF + src + '" alt="" style="width:30px;height:30px;object-fit:contain;vertical-align:middle">'; }).join(' ') + '</p>' : '') +
-        (n.soloRaza ? '<p class="dl-rama"><img src="' + PREF + 'assets/mini-viejo/dino-' + n.soloRaza + '.png" alt="" style="width:30px;height:30px;object-fit:contain;vertical-align:middle"> <b>Exclusiva de la raza ' + esc(nombreRaza(n.soloRaza)) + ':</b> solo ese dino puede tomarla.</p>' : '') +
+        (n.soloRaza ? '<p class="dl-rama"><img src="' + PREF + 'assets/mini-viejo/dino-' + n.soloRaza + '.webp" alt="" style="width:30px;height:30px;object-fit:contain;vertical-align:middle"> <b>Exclusiva de la raza ' + esc(nombreRaza(n.soloRaza)) + ':</b> solo ese dino puede tomarla.</p>' : '') +
         (n.soloRazas ? '<p class="dl-rama">🪽 <b>Restringida a los dinos voladores:</b> solo pueden tomarla ' + n.soloRazas.map(function (k) { return esc(nombreRaza(k.replace(/-demon$/, ''))) + (/-demon$/.test(k) ? ' demonio' : ''); }).join(', ') + '.</p>' : '') +
         '<p class="dl-rama"><b>' + esc(T('desbloquea')) + ':</b> ' + (desb.length ? desb.map(esc).join(', ') : esc(T('nada'))) + '<br>' +
         '<b>' + esc(T('seDesbloqueaCon')) + ':</b> ' + (reqs.length ? reqs.map(esc).join(', ') : esc(T('nada'))) + '</p>' +
@@ -531,7 +562,7 @@
         '<button type="button" class="dl-btn-aprender" ' + (!puede && !tomadas[sel] ? 'disabled' : '') + '>' + esc(tomadas[sel] ? T('olvidar') : T('aprender')) + '</button>';
       panel.querySelector('.dl-btn-aprender').addEventListener('click', function () { alternar(sel); pintar(); });
     }
-    section.querySelector('.dl-btn-reiniciar').addEventListener('click', function () { tomadas = {}; sel = -1; pintar(); });
+    section.querySelector('.dl-btn-reiniciar').addEventListener('click', function () { tomadas = {}; if (iluminado) arb.datos.forEach(function (n, i) { tomadas[i] = 1; }); sel = -1; pintar(); });
     function ajustar() { ajustarLienzo(scroll, lienzo, arb.w, arb.h + YB); }
     if (window.ResizeObserver) new ResizeObserver(ajustar).observe(scroll);
     window.addEventListener('resize', ajustar);

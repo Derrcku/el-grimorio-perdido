@@ -5,6 +5,7 @@ window.DL_I18N = {
   es: {
     arbolDe: 'Árbol de competencias',
     ayuda: 'Toca una competencia para tomarla al instante si cumples sus requisitos; tócala de nuevo para quitarla. Debajo ves su detalle y la simulación suma su costo y el de desbloquear cada nuevo nivel (Tier).',
+    ayudaIluminada: 'El árbol se muestra completo e iluminado, para leer de un vistazo sus ramas y qué desbloquea cada competencia: todo viene tomado y las rutas de desbloqueo van en verde. Toca una competencia para ver su detalle; si la quitas, se apagan también las que dependen de ella, y con REINICIAR SIMULACIÓN el árbol vuelve a verse completo.',
     reiniciar: '↺ REINICIAR SIMULACIÓN',
     contador: 'Competencias tomadas',
     costoTier: 'costo con desbloqueo de niveles',

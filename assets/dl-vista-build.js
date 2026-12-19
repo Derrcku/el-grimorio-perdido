@@ -211,7 +211,7 @@ function vistaHTML(items,opts){
       var iconos='';
       if(baseDe(g.titulo)==='Invocaciones'){
         var raza=norm(r.nombre.split('·')[0]).replace(/[^a-z]/g,'');
-        if(raza)iconos='<img class="dlvt-ico dlvt-ico-dino" src="'+prefijo+'assets/mini-viejo/dino-'+raza+'.png" alt="">';
+        if(raza)iconos='<img class="dlvt-ico dlvt-ico-dino" src="'+prefijo+'assets/mini-viejo/dino-'+raza+'.webp" alt="">';
         /* v99: la fila de invocación lleva ADEMÁS la imagen de la invocación
            misma y los minilogos de sus elementos (dato único DLCompesDatos). */
         if(d&&d.imgInv)iconos+='<img class="dlvt-ico dlvt-ico-inv" src="'+prefijo+d.imgInv+'" alt="">';

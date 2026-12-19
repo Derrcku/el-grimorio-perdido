@@ -191,7 +191,7 @@
     'html[data-tema="oscuro"] .dl79-mapa{background:linear-gradient(180deg,#35250f,#2a1c0a);border-color:#b0822f;border-bottom-color:#8a5a1e}' +
     'html[data-tema="oscuro"] .dl79-mapa p{color:#dec99c}' +
     'html[data-tema="oscuro"] .dl79-mapa img{border-color:#96702c}' +
-    'html[data-tema="oscuro"] body .dl79-franja{background-image:url(' + prefijo + 'assets/hero-dinoland-noche.jpg)}' +
+    'html[data-tema="oscuro"] body .dl79-franja{background-image:url(' + prefijo + 'assets/hero-dinoland-noche.webp)}' +
     'html[data-tema="oscuro"] body .dl79-franja-in{background:linear-gradient(180deg,rgba(8,5,2,.55),rgba(8,5,2,.78))}' +
     'html[data-tema="oscuro"] .dl79-izq{scrollbar-color:#e8a81c rgba(0,0,0,.3)}' +
     'html[data-tema="oscuro"] .dl79-izq::-webkit-scrollbar-thumb{background:#e8a81c}' +
@@ -340,20 +340,21 @@
     }
     if (anclaMenu) {
       var seccionesMenu = [
-        ['secciones/busquedas.html', 'Búsquedas'],
-        ['secciones/competencias-arboles.html', 'Competencias'],
-        ['secciones/consejos.html', 'Consejos'],
-        ['secciones/entrenamiento-dinos.html', 'Entrenamientos'],
-        ['secciones/laberintos.html', 'Laberintos'],
-        ['secciones/mapas.html', 'Mapas'],
-        ['secciones/misiones.html', 'Misiones'],
         ['secciones/inicio-el-juego.html', 'El juego'],
         ['secciones/enciclopedia-inventarios.html', 'Enciclopedia'],
         ['secciones/personajes.html', 'Personajes'],
+        ['secciones/competencias-arboles.html', 'Competencias'],
+        ['secciones/misiones.html', 'Misiones'],
+        ['secciones/busquedas.html', 'Búsquedas'],
+        ['secciones/mapas.html', 'Mapas'],
+        ['secciones/laberintos.html', 'Laberintos'],
         ['secciones/tiendas.html', 'Tiendas y mercado'],
         ['secciones/servicios.html', 'Servicios'],
         ['secciones/guerras-eventos.html', 'Guerras / Eventos'],
-        ['secciones/promociones.html', 'Promociones']
+        ['secciones/promociones.html', 'Promociones'],
+        ['secciones/consejos.html', 'Consejos'],
+        ['secciones/entrenamiento-dinos.html', 'Entrenamientos'],
+        ['secciones/entrenamientos-sugeridos.html', 'Entrenamientos sugeridos']
       ];
       var envoltura = document.createElement('span');
       envoltura.className = 'dl82-wrap';
@@ -758,6 +759,120 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dl84Cerrar(); });
 
   /* --- Lupita --- */
+  /* --- v165: capa visual «más Ficachi», desde esta única raíz:
+         - migas de pan en las páginas de contenido (Inicio › Sección ›
+           Página), con la sección y el título del índice único;
+         - tira de color por sección (la franja superior y el borde de
+           las tarjetas de portada), evocando las tiras del menú lateral
+           del Dino Archivos original;
+         - tablas de datos con la cabecera arena y los bordes finos de
+           Ficachi, y un separador gráfico (línea con rombo) bajo los
+           títulos de bloque, como el separador del original.
+         El logo clásico, el modo oscuro, el buscador y los árboles no
+         se tocan. --- */
+  (function () {
+    var SECCIONES = {
+      'El juego': ['secciones/inicio-el-juego.html', '#5FA80E'],
+      'Enciclopedia': ['secciones/enciclopedia-inventarios.html', '#E8862E'],
+      'Personajes': ['secciones/personajes.html', '#B44A12'],
+      'Competencias': ['secciones/competencias-arboles.html', '#7A4FD0'],
+      'Misiones': ['secciones/misiones.html', '#C99700'],
+      'Búsquedas': ['secciones/busquedas.html', '#8A5A1E'],
+      'Mapas': ['secciones/mapas.html', '#2E8BC9'],
+      'Laberintos': ['secciones/laberintos.html', '#4A6B8A'],
+      'Tiendas y mercado': ['secciones/tiendas.html', '#C78F04'],
+      'Servicios': ['secciones/servicios.html', '#3FA7A3'],
+      'Guerras / Eventos': ['secciones/guerras-eventos.html', '#C23B1B'],
+      'Promociones': ['secciones/promociones.html', '#D6336C'],
+      'Consejos': ['secciones/consejos.html', '#6B8E23'],
+      'Entrenamientos': ['secciones/entrenamiento-dinos.html', '#8A3B1E'],
+      'Entrenamientos sugeridos': ['secciones/entrenamientos-sugeridos.html', '#A67C00']
+    };
+    var POR_ARCHIVO = {
+      'inicio-el-juego.html': 'El juego', 'enciclopedia-inventarios.html': 'Enciclopedia',
+      'personajes.html': 'Personajes', 'competencias-arboles.html': 'Competencias',
+      'misiones.html': 'Misiones', 'busquedas.html': 'Búsquedas', 'mapas.html': 'Mapas',
+      'laberintos.html': 'Laberintos', 'tiendas.html': 'Tiendas y mercado',
+      'servicios.html': 'Servicios', 'guerras-eventos.html': 'Guerras / Eventos',
+      'promociones.html': 'Promociones', 'consejos.html': 'Consejos',
+      'entrenamiento-dinos.html': 'Entrenamientos',
+      'entrenamientos-sugeridos.html': 'Entrenamientos sugeridos'
+    };
+    var POR_TARJETA = {
+      'el-juego': '#5FA80E', 'enciclopedia': '#E8862E', 'personajes': '#B44A12',
+      'competencias': '#7A4FD0', 'misiones': '#C99700', 'busquedas': '#8A5A1E',
+      'mapas': '#2E8BC9', 'laberintos': '#4A6B8A', 'tiendas': '#C78F04',
+      'servicios': '#3FA7A3', 'guerras': '#C23B1B', 'promociones': '#D6336C',
+      'consejos': '#6B8E23', 'entrenamientos': '#8A3B1E',
+      'entrenamientos-sugeridos': '#A67C00'
+    };
+    var sep = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='10' viewBox='0 0 220 10'%3E%3Cline x1='0' y1='5' x2='98' y2='5' stroke='%23b98d4f' stroke-width='1'/%3E%3Crect x='105' y='0.7' width='8.6' height='8.6' transform='rotate(45 109.3 5)' fill='%23e9c87e' stroke='%23a97e35'/%3E%3Cline x1='122' y1='5' x2='220' y2='5' stroke='%23b98d4f' stroke-width='1'/%3E%3C/svg%3E";
+    var css = document.createElement('style');
+    css.id = 'dl-ficachi-css';
+    var reglas =
+      '.tblwrap table:not(.elem-table) th{background:linear-gradient(180deg,#f2d98c,#e9c87e);color:#4a2f14;border:1px solid #a97e35}' +
+      '.tblwrap table:not(.elem-table) th:hover{background:linear-gradient(180deg,#f2d98c,#e9c87e);color:#4a2f14}' +
+      '.tblwrap table:not(.elem-table) td{border-left:1px solid #d9b878;border-right:1px solid #d9b878}' +
+      '.tblwrap table:not(.elem-table){border:1px solid #a97e35}' +
+      'html[data-tema="oscuro"] .tblwrap table:not(.elem-table) th{background:linear-gradient(180deg,#8a6d2f,#6e5620);color:#ffe9b0;border-color:#54400f}' +
+      'body[data-dl-seccion] .goldstrip{background:var(--dl-sec,#8a5a1e);border-bottom:2px solid rgba(74,47,20,.45)}' +
+      '.panel h2{padding-bottom:13px;background:url("' + sep + '") bottom center/220px 10px no-repeat}' +
+      '.dl-ficachi-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:14px 0 2px;font-size:14px;font-weight:700}' +
+      '.dl-ficachi-crumbs a{color:#b44a12;text-decoration:none;background:#fffdf4;border:1.5px solid #e3c98f;border-radius:999px;padding:8px 14px}' +
+      '.dl-ficachi-crumbs .sep{color:#c85a17;font-weight:900}' +
+      '.dl-ficachi-crumbs .aqui{color:#4a2f14;background:linear-gradient(180deg,#f5c451,#e8a81c);border:1.5px solid #c9a45c;border-radius:999px;padding:8px 14px;max-width:52vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}';
+    for (var idT in POR_TARJETA) {
+      reglas += '.hubcard#' + idT + '{border-bottom-color:' + POR_TARJETA[idT] + '}';
+    }
+    css.textContent = reglas;
+    (document.head || document.body).appendChild(css);
+
+    var mm = location.pathname.match(/\/(paginas|mapas|secciones)\/([a-z0-9-]+\.html)$/);
+    var clave = mm ? mm[1] + '/' + mm[2] : null;
+    var seccion = null, titulo = null;
+    if (clave && clave.indexOf('secciones/') === 0) {
+      seccion = POR_ARCHIVO[clave.split('/')[1]] || null;
+    } else if (clave && window.DL77_DATOS) {
+      for (var i = 0; i < window.DL77_DATOS.length; i++) {
+        if (window.DL77_DATOS[i].h === clave) {
+          seccion = window.DL77_DATOS[i].s;
+          titulo = window.DL77_DATOS[i].t;
+          break;
+        }
+      }
+    }
+    if (seccion && SECCIONES[seccion]) {
+      document.body.setAttribute('data-dl-seccion', seccion);
+      document.body.style.setProperty('--dl-sec', SECCIONES[seccion][1]);
+    }
+    if (seccion && titulo && SECCIONES[seccion] && !esPortada && !document.querySelector('.crumbs')) {
+      var wrap = document.querySelector('.wrap');
+      var logo = wrap ? wrap.querySelector('.logo') : null;
+      if (wrap && logo) {
+        var nav = document.createElement('nav');
+        nav.className = 'crumbs dl-ficachi-crumbs';
+        nav.setAttribute('aria-label', 'Migas de pan');
+        var aIni = document.createElement('a');
+        aIni.href = prefijo || './';
+        aIni.textContent = 'Inicio';
+        var sep1 = document.createElement('span');
+        sep1.className = 'sep'; sep1.textContent = '›';
+        var aSec = document.createElement('a');
+        aSec.href = prefijo + SECCIONES[seccion][0];
+        aSec.textContent = seccion;
+        var sep2 = document.createElement('span');
+        sep2.className = 'sep'; sep2.textContent = '›';
+        var aqui = document.createElement('span');
+        aqui.className = 'aqui';
+        aqui.textContent = titulo.replace(/^\s*>?\s*↳\s*/, '');
+        nav.appendChild(aIni); nav.appendChild(sep1);
+        nav.appendChild(aSec); nav.appendChild(sep2);
+        nav.appendChild(aqui);
+        logo.parentNode.insertBefore(nav, logo.nextSibling);
+      }
+    }
+  })();
+
   var lupa = document.createElement('button');
   lupa.id = 'dl77-lupa';
   lupa.type = 'button';
